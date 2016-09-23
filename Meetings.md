@@ -7,4 +7,4 @@ Building Simulation 2017 conference (Friday and Saturday before, or Friday and S
 
 * GENSIM Scientific School, October 24 to 28, 2016, Porticcio, Corsica (France)
   
-  [Agenda](Meetings/2016-10-24-gensim.md)
+  [Agenda](https://ibpsa.github.io/project1/downloads/2016-10-24-gensim-flyer.pdf)
