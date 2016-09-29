@@ -11,4 +11,4 @@ Workshops
   
   `Agenda <https://ibpsa.github.io/project1/downloads/2016-10-24-gensim-flyer.pdf>`_
 
-  `Software installation <Meetings/2016-10-24-gensim-software.rest>`_
+  `Software installation <Meetings/2016-10-24-gensim-software>`_
