@@ -1,3 +1,6 @@
+Due to limited bandwidth that we may have at the workshop location,
+the software below should be downloaded and installed prior to the workshop.
+
 Dymola 2017
 ===========
 
@@ -22,8 +25,7 @@ To install the Linux 64 bit version of Dymola, proceed as follows:
 #. Follow the `installation instructions <http://simulationresearch.lbl.gov/modelica/installDymolaLinux.html>`_.
 
 Other software needed for the workshop
---------------------------------------
+======================================
 
-By October 20, we will provide a link for download of other software and library
-that is needed for the workshop. This should be downloaded prior to the workshop
-as the internet bandwidth may not be high at the workshop location.
+By October 20, we will provide a link for download of other software and libraries
+that are needed for the workshop.
