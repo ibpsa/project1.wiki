@@ -34,7 +34,7 @@ See also the [[software installation|GENSIM-software-installation]] page.
   <td></td>
 </tr>
 <tr valign="top">
-  <td>14:30 </td>
+  <td>14:00 </td>
   <td>Continuation of Modelica training</td>
   <td>Michael Wetter, LBNL</td>
   <td></td>
@@ -95,7 +95,7 @@ See also the [[software installation|GENSIM-software-installation]] page.
   <td>10:30 </td>
   <td><ul>
       <li>TEASER workshop for ROM modeling.</li>
-      <li>Coupled building and HVAC modeling, hands-on using Annex 60 library.</li>
+      <li>Coupled building and HVAC modeling, hands-on training using Annex 60 library.</li>
       </ul>
 </td>
   <td>Moritz Lauster, RWTH Aachen</td>
@@ -121,14 +121,14 @@ See also the [[software installation|GENSIM-software-installation]] page.
 </tr>
 <tr valign="top">
   <td>16:00 </td>
-  <td>Hands-on example for how to build a system model, following
+  <td>Hands-on training for how to build a system model, following
       <a href="http://simulationresearch.lbl.gov/modelica/releases/latest/help/ Buildings_Examples_Tutorial_Boiler.html">Boiler model tutorial</a>.</td>
   <td>Michael Wetter, LBNL</td>
   <td></td>
 </tr>
 <tr valign="top">
   <td>17:00</td>
-  <td>Continue Annex 60 library hands-on training, drawing examples from some libraries (IDEAS for use of advanced concepts)</td>
+  <td>Continue Annex 60 library hands-on training, drawing examples from some libraries, such as IDEAS for use of advanced concepts.</td>
   <td>Filip Jorissen, KU Leuven</td>
   <td></td>
 </tr>
@@ -225,7 +225,6 @@ See also the [[software installation|GENSIM-software-installation]] page.
        <li>Benefits and challenges of building design evaluation on a district level.</li>
        <li>Stochastic occupant behavior and energy flexibility.</li>
        </ul>
-       Discussion.
   </td>
   <td>Glenn Reynders, KU Leuven</td>
   <td></td>
@@ -252,7 +251,7 @@ See also the [[software installation|GENSIM-software-installation]] page.
 </tr>
 <tr valign="top">
   <td>14:00</td>
-  <td>Modelica model use in building operations: Lessons from Annex 60.</td>
+  <td>Modelica model use in building operation: Lessons from Annex 60.</td>
   <td>Raymond Sterling, Nat. Univ. of Ireland</td>
   <td></td>
 </tr>
