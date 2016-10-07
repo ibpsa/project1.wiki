@@ -126,7 +126,7 @@
 </tr>
 <tr valign="top">
   <td>18:00</td>
-  <td>Adjourn</td>
+  <td>Break</td>
   <td></td>
   <td></td>
 </tr>
