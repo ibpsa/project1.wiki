@@ -1,3 +1,8 @@
+# Agenda for GENSIM Workshop, October 2016
+
+Files for download will be posted here as the workshop preparation proceeds,
+with the latest file being posted by October 20, 2016.
+
 # Monday, October 24, 2016
 
 <table class="table_with_header">
