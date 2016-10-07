@@ -143,3 +143,171 @@
   <td></td>
 </tr>
 </table>
+
+
+# Wednesday, October 26, 2016
+
+<table class="table_with_header">
+  <thead>
+  <th>Time</th>
+  <th>Description</th>
+  <th>Presenter</th>
+  <th>Downloads</th>
+  </thead>
+<tr valign="top">
+  <td> 8:30 </td>
+  <td> Modelica Library presentation (15 min. each):<br/>
+       <ul>
+       <li>Buildings (LBNL)</li>
+       <li>AixLib (RWTH Aachen)</li>
+       <li>IDEAS (KU Leuven)</li>
+       <li>BuildingSystems (Universitaet der Kuenste Berlin)</li>
+       <li>BuildSysPro (EdF)</li>
+       </ul>
+       Discussion.
+  </td>
+  <td></td>
+  <td></td>
+</tr>
+<tr valign="top"><td> 10:00 </td>
+  <td>Break
+  </td>
+  <td></td>
+  <td></td>
+</tr>
+<tr valign="top">
+  <td>10:30 </td>
+  <td><ul>
+      <li>BIM/GIS presentation.</li>
+      <li>BIM training or demonstration.</li>
+      </ul>
+  </td>
+  <td>Matthis Thorade, Universitaet der Kuenste Berlin</td>
+  <td></td>
+</tr>
+<tr valign="top">
+  <td>12:30 </td>
+  <td>Lunch</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr valign="top">
+  <td>14:00</td>
+  <td>Hike/walk, until around 18:00.</td>
+  <td></td>
+  <td></td>
+</tr>
+</table>
+
+
+# Thursday, October 27, 2016
+
+<table class="table_with_header">
+  <thead>
+  <th>Time</th>
+  <th>Description</th>
+  <th>Presenter</th>
+  <th>Downloads</th>
+  </thead>
+<tr valign="top">
+  <td> 8:30 </td>
+  <td> From building to district energy assessment - stochasticity and flexibility
+       in a bottom-up approach.<br/>
+       <ul>
+       <li>Benefits and challenges of building design evaluation on a district level.</li>
+       <li>Stochastic occupant behavior and energy flexibility.</li>
+       </ul>
+       Discussion.
+  </td>
+  <td>Glenn Reynders, KU Leuven</td>
+  <td></td>
+</tr>
+<tr valign="top"><td> 10:00 </td>
+  <td>Break
+  </td>
+  <td></td>
+  <td></td>
+</tr>
+<tr valign="top">
+  <td>10:30 </td>
+  <td>Workshop/training on district energy modeling.<br/>
+      Neighborhood case study simulated with IDEAS library.
+  </td>
+  <td>Glenn Reynders, KU Leuven</td>
+  <td></td>
+</tr>
+<tr valign="top">
+  <td>12:30 </td>
+  <td>Lunch</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr valign="top">
+  <td>14:00</td>
+  <td>Modelica model use in building operations: Lessons from Annex 60.</td>
+  <td>Raymond Sterling, Nat. Univ. of Ireland</td>
+  <td></td>
+</tr>
+<tr valign="top">
+  <td>15:30 </td>
+  <td>Break</td>
+  <td></td>
+  <td></td>
+</tr>
+<tr valign="top">
+  <td>16:00</td>
+  <td>Workshop: applications and case studies.<br/>
+      <ul>
+      <li>DACCOSIM, open-source co-simulation master platform.</li>
+      <li>Application of co-simulation for modeling of novel innovative cooling systems.</li>
+      <li>Workflow automation tool.</li>
+      </ul>
+  </td>
+  <td><br/>
+      <ul>
+      <li>Jean-Philippe Tavella, EdF</li>
+      <li>Guilian Leroux, LOCIE/CEA</li>
+      <li>Simon Roucher, LOCIE</li>
+      </ul>
+  </td>
+  <td></td>
+</tr>
+</table>
+
+
+# Friday, October 28, 2016
+
+<table class="table_with_header">
+  <thead>
+  <th>Time</th>
+  <th>Description</th>
+  <th>Presenter</th>
+  <th>Downloads</th>
+  </thead>
+<tr valign="top">
+  <td> 9:00 </td>
+  <td> Continuation of IEA EBC Annex 60 as IBPSA Project 1.
+  </td>
+  <td>Michael Wetter, LBNL</td>
+  <td></td>
+</tr>
+<tr valign="top"><td> 10:00 </td>
+  <td>Break
+  </td>
+  <td></td>
+  <td></td>
+</tr>
+<tr valign="top">
+  <td>10:30 </td>
+  <td>Poster session.
+  </td>
+  <td></td>
+  <td></td>
+</tr>
+<tr valign="top">
+  <td>12:30 </td>
+  <td>Adjourn</td>
+  <td></td>
+  <td></td>
+</tr>
+</table>
