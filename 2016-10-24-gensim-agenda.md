@@ -16,8 +16,9 @@ See also the [[software installation|GENSIM-software-installation]] page.
   </thead>
 <tr valign="top">
   <td> 10:30 </td>
-  <td> Modelica overview<br/>
-       Modelica training, following http://book.xogeny.com
+  <td> <ul>
+       <li>Modelica overview</li>
+       <li>Modelica training, following <a href="http://book.xogeny.com">http://book.xogeny.com</a></li>
   </td>
   <td>
     Michael Wetter, LBNL
