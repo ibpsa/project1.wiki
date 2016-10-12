@@ -36,30 +36,27 @@ It will show how to use Python scripts to set up series of simulations (such as 
 
 Participants are advised to install the following resources to participate in the workshop.
 
-Python
-......
+* **Python**
 
 A Python distribution is necessary to use the automation tools.
 The `Anaconda Python distribution <https://www.continuum.io/downloads>`_ is a cross-platform integrated
 development environment which provides all the necessary framework for scientific computing. The standard installer is free.
 
-BuildingsPy
-...........
+* **BuildingsPy**
 
 The `BuildingsPy package <http://simulationresearch.lbl.gov/modelica/buildingspy/index.html>`_ provides functions
 to run Modelica simulations using Dymola and process their output files. Participants can follow installation
 instructions on the webpage.
 
-PyFMI
-.....
+* **PyFMI**
 
 `PyFMI <https://pypi.python.org/pypi/PyFMI>`_ is a Python package for loading
 and interacting with Functional Mock-Up Units (FMUs). It allows exchange of dynamic models with any
 Modelica simulation platform.
 
-**Warning**: PyFMI is only compatible with Python 2.7. If your IDE is a 3.5 Python installation, you will need
+*Warning*: PyFMI is only compatible with Python 2.7. If your IDE is a 3.5 Python installation, you will need
 a separate 2.7 distribution.  The `JModelica <http://www.jmodelica.org/>`_ platform includes one, along with
- the PyFMI package and all its requirements.
+the PyFMI package and all its requirements.
 
 Other software needed for the workshop
 ======================================
