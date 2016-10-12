@@ -61,8 +61,7 @@ Modelica simulation platform.
 a separate 2.7 distribution.  The `JModelica <http://www.jmodelica.org/>`_ platform includes one, along with
  the PyFMI package and all its requirements.
 
-Other required installation
-===========================
+Other software needed for the workshop
+======================================
 
-By October 20, we will provide a link for download of other software and libraries
-that are needed for the workshop.
+By October 20, we will provide a link for download of other software and libraries that are needed for the workshop.
