@@ -277,7 +277,10 @@ See also the [[software installation|GENSIM-software-installation]] page.
       <li>Simon Roucher, LOCIE</li>
       </ul>
   </td>
-  <td></td>
+  <td>Workflow automation exercises:
+<li> <a href="https://nbviewer.jupyter.org/github/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/WorkflowAutomation_Ex1.ipynb">Ex 1</a> </li>
+
+  </td>
 </tr>
 </table>
 
