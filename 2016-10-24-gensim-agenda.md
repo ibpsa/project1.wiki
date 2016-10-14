@@ -278,9 +278,11 @@ See also the [[software installation|GENSIM-software-installation]] page.
       </ul>
   </td>
   <td>Workflow automation exercises:
+<ul>
 <li> <a href="https://nbviewer.jupyter.org/github/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/WorkflowAutomation_Ex1.ipynb">Ex 1</a> </li>
 <li> <a href="https://nbviewer.jupyter.org/github/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/WorkflowAutomation_Ex2.ipynb">Ex 2</a> </li>
-<li> <a href="https://nbviewer.jupyter.org/github/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/WorkflowAutomation_Ex3.ipynb">Ex 3</a> </li>
+<li> <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/WorkflowAutomation_Ex3.ipynb">Ex 3</a> </li>
+</ul>
   </td>
 </tr>
 </table>
