@@ -17,14 +17,21 @@ See also the [[software installation|GENSIM-software-installation]] page.
 <tr valign="top">
   <td> 10:30 </td>
   <td> <ul>
-       <li>Modelica overview</li>
-       <li>Modelica training, following <a href="http://book.xogeny.com">http://book.xogeny.com</a></li>
+       <li>Modelica overview.</li>
+       <li>Modelica training, following <a href="http://book.xogeny.com">http://book.xogeny.com</a>.</li>
   </td>
   <td>
     Michael Wetter, LBNL
   </td>
   <td>
-     To be posted in mid Oct.
+     <ul>
+     <li>
+     <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/monday/modelica-intro-wetter.pdf">Overview slides.</a>
+     </li>
+     <li>
+     <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/monday/modelica-principles-and-design-wetter.pdf">Training slides.</a>
+     </li>
+     </ul>
   </td>
 </tr>
 <tr valign="top"><td> 12:30 </td>
@@ -109,9 +116,11 @@ See also the [[software installation|GENSIM-software-installation]] page.
 </tr>
 <tr valign="top">
   <td>14:30</td>
-  <td>FMI and co-simulation presentation.</td>
+  <td>FMI and co-simulation presentation and hands-on training.</td>
   <td>Michael Wetter, LBNL</td>
-  <td></td>
+  <td>
+    <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/tuesday/fmi-wetter.pdf">Slides.
+  </td>
 </tr>
 <tr valign="top">
   <td>15:30 </td>
