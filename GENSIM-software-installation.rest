@@ -62,3 +62,7 @@ Other software needed for the workshop
 ======================================
 
 By October 20, we will provide a link for download of other software and libraries that are needed for the workshop.
+
+* **FZKViewer**
+
+The `FZKViewer <http://iai-typo3.iai.fzk.de/www-extern/index.php?id=1931&L=1>`_ is used to visualize the sematic data models IFC, CityGML und gbXML.
