@@ -33,7 +33,7 @@ To install the Linux 64 bit version of Dymola, proceed as follows:
 Modelica libraries
 ==================
 
-Buildings library `version 3.0.0 <https://github.com/lbl-srg/modelica-buildings/releases/download/v3.0.0/Buildings-v3.0.0.zip>`_, or the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_ will also work. 
+Buildings library `version 3.0.0 <https://github.com/lbl-srg/modelica-buildings/releases/download/v3.0.0/Buildings-v3.0.0.zip>`_, or the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_ will also work. Installation instructions can be found `here <http://simulationresearch.lbl.gov/modelica/download.html>`_.
 
 Workflow automation tools
 =========================
