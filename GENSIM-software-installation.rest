@@ -4,6 +4,8 @@ the software below should be downloaded and installed prior to the workshop.
 Dymola 2017
 ===========
 
+As this is a very large download, it is important to download and install Dymola and the compiler prior to the workshop.
+
 Windows
 -------
 
@@ -27,6 +29,11 @@ To install the Linux 64 bit version of Dymola, proceed as follows:
 #. Register at the link at `Dassault <http://www.3ds.com/products-services/catia/products/dymola/trial-version/>`_.
 #. Download Dymola 64 bit.
 #. Follow the `installation instructions <http://simulationresearch.lbl.gov/modelica/installDymolaLinux.html>`_.
+
+Modelica libraries
+==================
+
+Buildings library `version 3.0.0 <https://github.com/lbl-srg/modelica-buildings/releases/download/v3.0.0/Buildings-v3.0.0.zip>`_, or the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_ will also work. 
 
 Workflow automation tools
 =========================
