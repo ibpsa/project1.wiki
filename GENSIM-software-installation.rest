@@ -30,6 +30,14 @@ To install the Linux 64 bit version of Dymola, proceed as follows:
 #. Download Dymola 64 bit.
 #. Follow the `installation instructions <http://simulationresearch.lbl.gov/modelica/installDymolaLinux.html>`_.
 
+Test your installation
+----------------------
+
+Once you have completed, you should be able to open Dymola, go to the Simulation setup, Compiler tab and test your compiler as shown in the following screenshot:
+[[https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/monday/TestDymolaCompiler.png|alt=Dymola Compiler Test]]
+
+
+
 Modelica libraries
 ==================
 
