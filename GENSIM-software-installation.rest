@@ -35,9 +35,11 @@ Modelica libraries
 
 Buildings library `version 3.0.0 <https://github.com/lbl-srg/modelica-buildings/releases/download/v3.0.0/Buildings-v3.0.0.zip>`_, or the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_ will also work. Installation instructions can be found `here <http://simulationresearch.lbl.gov/modelica/download.html>`_.
 
-BuildingSystems latest `development master <https://github.com/UdK-VPT/BuildingSystems/archive/master.zip>`_, no official release has been published yet.
+AixLib is released in `version 0.3.2 <https://github.com/RWTH-EBC/AixLib/tree/v0.3.2.zip>`_. Using the `development master <https://github.com/RWTH-EBC/archive/master.zip>`_ is also fine.
 
 The latest version of IDEAS may be downloaded from `IDEAS develop <https://github.com/open-ideas/IDEAS/tree/develop>`_.
+
+BuildingSystems latest `development master <https://github.com/UdK-VPT/BuildingSystems/archive/master.zip>`_, no official release has been published yet.
 
 Workflow automation tools
 =========================
