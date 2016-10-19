@@ -42,6 +42,13 @@ The latest version of IDEAS may be downloaded from `IDEAS develop <https://githu
 Workflow automation tools
 =========================
 
+* **TEASER**
+
+A workshop using TEASER in combination with Reduced Order Models will be given on Tuesday, Oct. 25th. TEASER is a Python package for model parameterization and model generation. It allows the option to integrate statistical data if only sparse data is available. TEASER's documentation including installation instructions be found `here <http://pythonhosted.org/teaser/>`_. The project itself is hosted at https://github.com/RWTH-EBC/TEASER. For the workshop it is not mandatory to have TEASER installed, but you could follow the software's presentation while playing around with your own installation. TEASER is developed in Python 3.4, it is not guaranteed that all functionalities will work with Python 2.7.
+
+Workflow automation workshop
+-----
+
 The workshop on workflow automation tools will be held on Thursday, Oct. 27th.
 It will show how to use Python scripts to set up series of simulations (such as parametric studies) and process their results.
 
