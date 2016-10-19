@@ -4,7 +4,9 @@ the software below should be downloaded and installed prior to the workshop.
 Dymola 2017
 ===========
 
-As this is a very large download, it is important to download and install Dymola and the compiler prior to the workshop.
+As this is a very large download, it is important to download and install Dymola and the compiler prior to the workshop.  
+As the Download and installation take very long, here is a video you should watch during that time:  
+https://www.youtube.com/watch?v=-mvEUuc-sWE
 
 Windows
 -------
