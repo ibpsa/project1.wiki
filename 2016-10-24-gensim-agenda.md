@@ -188,6 +188,7 @@ See also the [[software installation|GENSIM-software-installation]] page.
        Discussion.
   </td>
   <td>
+      <br/>
       <ul>
       <li>Michael Wetter, LBNL</li>
       <li>Moritz Lauster, RWTH Aachen</li>
