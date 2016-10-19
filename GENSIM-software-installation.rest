@@ -37,7 +37,7 @@ Buildings library `version 3.0.0 <https://github.com/lbl-srg/modelica-buildings/
 
 BuildingSystems latest `development master <https://github.com/UdK-VPT/BuildingSystems/archive/master.zip>`_, no official release has been published yet.
 
-The most up to date version of IDEAS may be downloaded from `IDEAS develop <https://github.com/open-ideas/IDEAS/tree/develop>'_.
+The latest version of IDEAS may be downloaded from `IDEAS develop <https://github.com/open-ideas/IDEAS/tree/develop>`_.
 
 Workflow automation tools
 =========================
