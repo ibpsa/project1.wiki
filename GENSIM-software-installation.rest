@@ -50,7 +50,7 @@ A workshop using TEASER in combination with Reduced Order Models will be given o
 
 * **ModelicaRes**
 
-For analyzing results within the TEASER workshop, we rely on `ModelicaRes <http://kdavies4.github.io/ModelicaRes/>`_, a Python package to load and plot Modelica results files. See `ModelicaRes <http://kdavies4.github.io/ModelicaRes/>`_for installation instructions.
+For analyzing results within the TEASER workshop, we rely on `ModelicaRes <http://kdavies4.github.io/ModelicaRes/>`_, a Python package to load and plot Modelica results files. For installation instructions see `ModelicaRes <http://kdavies4.github.io/ModelicaRes/>`_.
 
 Workflow automation workshop
 -----
