@@ -131,7 +131,7 @@ See also the [[software installation|GENSIM-software-installation]] page.
 <tr valign="top">
   <td>16:00 </td>
   <td>Hands-on training for how to build a system model, following
-      <a href="http://simulationresearch.lbl.gov/modelica/releases/latest/help/ Buildings_Examples_Tutorial_Boiler.html">Boiler model tutorial</a>.</td>
+      <a href="http://simulationresearch.lbl.gov/modelica/releases/latest/help/Buildings_Examples_Tutorial_Boiler.html">Boiler model tutorial</a>.</td>
   <td>Michael Wetter, LBNL</td>
   <td></td>
 </tr>
