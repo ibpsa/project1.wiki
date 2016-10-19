@@ -106,7 +106,7 @@ See also the [[software installation|GENSIM-software-installation]] page.
       </ul>
 </td>
   <td>Moritz Lauster, RWTH Aachen</td>
-  <td></td>
+  <td><a href="https://github.com/ibpsa/project1/tree/master/meetings/2016-10-24-gensim/tuesday/Teaser">Models and more.</td>
 </tr>
 <tr valign="top">
   <td>12:30 </td>
