@@ -35,7 +35,7 @@ Modelica libraries
 
 Buildings library `version 3.0.0 <https://github.com/lbl-srg/modelica-buildings/releases/download/v3.0.0/Buildings-v3.0.0.zip>`_, or the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_ will also work. Installation instructions can be found `here <http://simulationresearch.lbl.gov/modelica/download.html>`_.
 
-AixLib is released in `version 0.3.2 <https://github.com/RWTH-EBC/AixLib/archive/v0.3.2.zip>`_. Using the `development master <https://github.com/RWTH-EBC/AixLib/archive/master.zip>`_ is also fine.
+AixLib is released in `version 0.3.2 <https://github.com/RWTH-EBC/AixLib/archive/v0.3.2.zip>`_. Using the `development master <https://github.com/RWTH-EBC/AixLib/archive/master.zip>`_ is also fine. The library is hosted at https://github.com/RWTH-EBC/AixLib.
 
 The latest version of IDEAS may be downloaded from `IDEAS develop <https://github.com/open-ideas/IDEAS/tree/develop>`_.
 
