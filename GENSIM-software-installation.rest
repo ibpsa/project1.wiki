@@ -87,4 +87,4 @@ Other software needed for the workshop
 ======================================
 
 FZKViewer
-  The `FZKViewer <http://iai-typo3.iai.fzk.de/www-extern/index.php?id=1931&L=1>`_ is used to visualize the sematic data models IFC, CityGML und gbXML. Please also download some example files. CityGML examples are here: http://www.citygml.org/?id=1539
+  The `FZKViewer <http://iai-typo3.iai.fzk.de/www-extern/index.php?id=1931&L=1>`_ is used to visualize the sematic data models IFC, CityGML und gbXML. Please also download some example files. From the `list of CityGML example files <http://www.citygml.org/?id=1539>`_ please download the `Ettenheim v0.4.0 example <http://www.citygml.org/fileadmin/count.php?f=fileadmin%2Fcitygml%2Fdocs%2FStadt-Ettenheim-LoD3_edited_v0.4.0.zip>`_. From the `list of IFC example files <http://www.ifcwiki.org/index.php/Examples>`_ please download the `Schependomlaan example <https://github.com/openBIMstandards/DataSetSchependomlaan/blob/master/Design%20model%20IFC/IFC%20Schependomlaan.ifc>`_. 
