@@ -43,60 +43,46 @@ Once you have completed, you should be able to open Dymola, go to the Simulation
 Modelica libraries
 ==================
 
-Buildings library `version 3.0.0 <https://github.com/lbl-srg/modelica-buildings/releases/download/v3.0.0/Buildings-v3.0.0.zip>`_, or the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_ will also work. Installation instructions can be found `here <http://simulationresearch.lbl.gov/modelica/download.html>`_.
+Buildings library 
+  Please download `version 3.0.0 <https://github.com/lbl-srg/modelica-buildings/releases/download/v3.0.0/Buildings-v3.0.0.zip>`_, or the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_ will also work. Installation instructions can be found `here <http://simulationresearch.lbl.gov/modelica/download.html>`_.
 
-AixLib is released in `version 0.3.2 <https://github.com/RWTH-EBC/AixLib/archive/v0.3.2.zip>`_. Using the `development master <https://github.com/RWTH-EBC/AixLib/archive/master.zip>`_ is also fine. The library is hosted at https://github.com/RWTH-EBC/AixLib.
+AixLib 
+  Please download `version 0.3.2 <https://github.com/RWTH-EBC/AixLib/archive/v0.3.2.zip>`_. Using the `development master <https://github.com/RWTH-EBC/AixLib/archive/master.zip>`_ is also fine. The library is hosted at https://github.com/RWTH-EBC/AixLib.
 
-The latest version of IDEAS may be downloaded from `IDEAS develop <https://github.com/open-ideas/IDEAS/tree/develop>`_.
+IDEAS
+  The latest version of IDEAS may be downloaded from `IDEAS develop <https://github.com/open-ideas/IDEAS/tree/develop>`_.
 
-BuildingSystems latest `development master <https://github.com/UdK-VPT/BuildingSystems/archive/master.zip>`_, no official release has been published yet.
+BuildingSystems 
+  Please download the latest `development master <https://github.com/UdK-VPT/BuildingSystems/archive/master.zip>`_, no official release has been published yet.
 
-Workflow automation tools
-=========================
 
-* **TEASER**
 
-A workshop using TEASER in combination with Reduced Order Models will be given on Tuesday, Oct. 25th. TEASER is a Python package for model parameterization and model generation. It allows the option to integrate statistical data if only sparse data is available. TEASER's documentation including installation instructions be found `here <http://pythonhosted.org/teaser/>`_. The project itself is hosted at https://github.com/RWTH-EBC/TEASER. For the workshop it is not mandatory to have TEASER installed, but you could follow the software's presentation while playing around with your own installation. TEASER is developed in Python 3.4, it is not guaranteed that all functionalities will work with Python 2.7.
+Python and Python based workflow automation tools
+=================================================
 
-* **ModelicaRes**
+Python
+  A Python distribution is necessary to use the automation tools. Some of the tools need Python 3.x and some need 2.7.x, so please install both.
+  A Python 2.7 distribution is included in the JModelica platform. 
+  For Python 3.5 we recommend the `Anaconda Python distribution <https://www.continuum.io/downloads>`_, it is a cross-platform integrated development environment which provides all the necessary framework for scientific computing. The standard installer is free.
+  For Windows users, `WinPython <https://winpython.github.io/>`_ should also work well. WinPython can be used a portable app, no installation required.
 
-For analyzing results within the TEASER workshop, we rely on `ModelicaRes <http://kdavies4.github.io/ModelicaRes/>`_, a Python package to load and plot Modelica results files. For installation instructions see `ModelicaRes <http://kdavies4.github.io/ModelicaRes/>`_.
+BuildingsPy (Python 2.7)
+  The `BuildingsPy package <http://simulationresearch.lbl.gov/modelica/buildingspy/index.html>`_ provides functions to run Modelica simulations using Dymola and process their output files. Participants can follow installation instructions on the webpage.
 
-Workflow automation workshop
------
+PyFMI (Python 2.7)
+  `PyFMI <https://pypi.python.org/pypi/PyFMI>`_ is a Python package for loading and interacting with Functional Mock-Up Units (FMUs). It allows exchange of dynamic models with any Modelica simulation platform.
+  *Warning*: PyFMI is only compatible with Python 2.7. If your IDE is a 3.5 Python installation, you will need a separate 2.7 distribution.  The `JModelica <http://www.jmodelica.org/>`_ platform includes one, along with the PyFMI package and all its requirements.
 
-The workshop on workflow automation tools will be held on Thursday, Oct. 27th.
-It will show how to use Python scripts to set up series of simulations (such as parametric studies) and process their results.
+TEASER (Python 3.5)
+  TEASER is a Python package for model parameterization and model generation. It allows the option to integrate statistical data if only sparse data is available. TEASER's documentation including installation instructions be found `here <http://pythonhosted.org/teaser/>`_. The project itself is hosted at https://github.com/RWTH-EBC/TEASER. For the workshop it is not mandatory to have TEASER installed, but you could follow the software's presentation while playing around with your own installation. 
 
-Participants are advised to install the following resources to participate in the workshop.
+ModelicaRes (Python ??)
+  For analyzing results within the TEASER workshop, we rely on `ModelicaRes <http://kdavies4.github.io/ModelicaRes/>`_, a Python package to load and plot Modelica results files. For installation instructions see `ModelicaRes <http://kdavies4.github.io/ModelicaRes/>`_.
 
-* **Python**
 
-A Python distribution is necessary to use the automation tools.
-The `Anaconda Python distribution <https://www.continuum.io/downloads>`_ is a cross-platform integrated
-development environment which provides all the necessary framework for scientific computing. The standard installer is free.
-
-* **BuildingsPy**
-
-The `BuildingsPy package <http://simulationresearch.lbl.gov/modelica/buildingspy/index.html>`_ provides functions
-to run Modelica simulations using Dymola and process their output files. Participants can follow installation
-instructions on the webpage.
-
-* **PyFMI**
-
-`PyFMI <https://pypi.python.org/pypi/PyFMI>`_ is a Python package for loading
-and interacting with Functional Mock-Up Units (FMUs). It allows exchange of dynamic models with any
-Modelica simulation platform.
-
-*Warning*: PyFMI is only compatible with Python 2.7. If your IDE is a 3.5 Python installation, you will need
-a separate 2.7 distribution.  The `JModelica <http://www.jmodelica.org/>`_ platform includes one, along with
-the PyFMI package and all its requirements.
 
 Other software needed for the workshop
 ======================================
 
-By October 20, we will provide a link for download of other software and libraries that are needed for the workshop.
-
-* **FZKViewer**
-
-The `FZKViewer <http://iai-typo3.iai.fzk.de/www-extern/index.php?id=1931&L=1>`_ is used to visualize the sematic data models IFC, CityGML und gbXML.
+FZKViewer
+  The `FZKViewer <http://iai-typo3.iai.fzk.de/www-extern/index.php?id=1931&L=1>`_ is used to visualize the sematic data models IFC, CityGML und gbXML. Please also download some example files. CityGML examples are here: http://www.citygml.org/?id=1539
