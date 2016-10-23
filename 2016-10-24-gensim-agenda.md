@@ -7,6 +7,8 @@ See also the [[software installation|GENSIM-software-installation]] page.
 
 # Monday, October 24, 2016
 
+The meeting is at the Salle de Spectacle, which is behind the bar.
+
 <table class="table_with_header">
   <thead>
   <th>Time</th>
