@@ -96,4 +96,4 @@ IFC example files
   From the `list of IFC example files <http://www.ifcwiki.org/index.php/Examples>`_ please download the `Schependomlaan example <https://github.com/openBIMstandards/DataSetSchependomlaan/raw/master/Design%20model%20IFC/IFC%20Schependomlaan.ifc>`_ as well as the `EnEff-BIM Usecase 5.0 <https://github.com/EnEff-BIM/EnEffBIM_UseCases/raw/master/BIM/5.0%20BIGboy/IFC/IfcDistributionSystem/5_BIGboy_ARC%2BMEP.ifc>`_. 
 
 XML Notepad
-  The `XML Notepad <https://github.com/microsoft/xmlnotepad>`_ provides a simple intuitive User Interface for browsing and editing XML documents. Any other XML Viewer should work as well, e.g. `Mindfusion XML Viewer <http://www.mindfusion.eu/xml-viewer.html>`_.
+  The `XML Notepad <https://github.com/Microsoft/XmlNotepad/wiki>`_ provides a simple intuitive User Interface for browsing and editing XML documents. Any other XML Viewer should work as well, e.g. `Mindfusion XML Viewer <http://www.mindfusion.eu/xml-viewer.html>`_.
