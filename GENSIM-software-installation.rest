@@ -45,6 +45,9 @@ Once you have completed, you should be able to open Dymola, go to the Simulation
 Modelica libraries
 ==================
 
+Annex60
+  Please download the `latest master <https://github.com/iea-annex60/modelica-annex60/archive/master.zip>`_ of the Annex60 library. The library is hosted at https://github.com/iea-annex60/modelica-annex60 .
+
 Buildings library 
   Please download `version 3.0.0 <https://github.com/lbl-srg/modelica-buildings/releases/download/v3.0.0/Buildings-v3.0.0.zip>`_, or the latest version from the `development master <https://github.com/lbl-srg/modelica-buildings/archive/master.zip>`_ will also work. Installation instructions can be found `here <http://simulationresearch.lbl.gov/modelica/download.html>`_.
 
