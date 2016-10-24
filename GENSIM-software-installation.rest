@@ -84,7 +84,8 @@ TEASER (Python 3.5)
 ModelicaRes (Python ??)
   For analyzing results within the TEASER workshop, we rely on `ModelicaRes <http://kdavies4.github.io/ModelicaRes/>`_, a Python package to load and plot Modelica results files. For installation instructions see `ModelicaRes <http://kdavies4.github.io/ModelicaRes/>`_.
 
-
+CoTeTo
+  The Code Templating Tool is used to read information from various sources and print out code using a templating engine. It is written in Python and has a GUI based on pyQt4. CoTeTo is developed at https://github.com/UdK-VPT/CoTeTo .
 
 Other software needed for the workshop
 ======================================
