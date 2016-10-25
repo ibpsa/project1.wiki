@@ -97,7 +97,7 @@ FZKViewer
   The `FZKViewer <http://iai-typo3.iai.fzk.de/www-extern/index.php?id=1931&L=1>`_ is used to visualize the sematic data models IFC, CityGML und gbXML. IF FZKViewer complains about missing files, install the `Visual Studio C++ Redistributable Package <https://www.microsoft.com/en-us/search/result.aspx?q=Visual+C%2B%2B+Redistributable+Packages>`_ from Microsoft. Any other IFC viewer is also fine, e.g. the `Constructivity Model Viewer <http://www.constructivity.com/>`_ or the `Solibri Model Viewer <https://www.solibri.com/products/solibri-model-viewer/>`_.
 
 CityGML example files
-  From the `list of CityGML example files <http://www.citygml.org/?id=1539>`_ please download the `Ettenheim v0.4.0 example <http://www.citygml.org/fileadmin/count.php?f=fileadmin%2Fcitygml%2Fdocs%2FStadt-Ettenheim-LoD3_edited_v0.4.0.zip>`_. 
+  From the `list of CityGML example files <http://www.citygml.org/?id=1539>`_ please download the `Ettenheim v0.4.0 example <http://www.citygml.org/fileadmin/count.php?f=fileadmin%2Fcitygml%2Fdocs%2FStadt-Ettenheim-LoD3_edited_v0.4.0.zip>`_. Please also download the `single house LoD3 sample file <https://github.com/cstb/citygml-energy/blob/master/samples/Building_LOD3-EPSG25832.gml>`_.
 
 IFC example files
   From the `list of IFC example files <http://www.ifcwiki.org/index.php/Examples>`_ please download the `Schependomlaan example <https://github.com/openBIMstandards/DataSetSchependomlaan/raw/master/Design%20model%20IFC/IFC%20Schependomlaan.ifc>`_ as well as the `EnEff-BIM Usecase 5.0 <https://github.com/EnEff-BIM/EnEffBIM_UseCases/raw/master/BIM/5.0%20BIGboy/IFC/IfcDistributionSystem/5_BIGboy_ARC%2BMEP.ifc>`_. 
