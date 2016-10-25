@@ -60,6 +60,9 @@ IDEAS
 BuildingSystems 
   Please download the latest `development master <https://github.com/UdK-VPT/BuildingSystems/archive/master.zip>`_, no official release has been published yet.
 
+ExternData
+  The library ExternData can be used to read values from XML, JSON, INI, XLSX or MAT files. Please download the `latest master <https://github.com/modelica-3rdparty/ExternData/archive/master.zip>`_.
+
 
 
 Python and Python based workflow automation tools
