@@ -92,7 +92,10 @@ The meeting is at the Salle de Spectacle, which is behind the bar.
   <td>
     Filip Jorissen, KU Leuven
   </td>
-  <td></td>
+  <td>
+  <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/tuesday/AdvancedConcepts-Jorissen.pdf">
+  Slides</a>.
+  </td>
 </tr>
 <tr valign="top"><td> 10:00 </td>
   <td>Break
@@ -109,8 +112,10 @@ The meeting is at the Salle de Spectacle, which is behind the bar.
 </td>
   <td>Moritz Lauster, RWTH Aachen</td>
   <td><ul>
-      <li><a href="https://github.com/ibpsa/project1/tree/master/meetings/2016-10-24-gensim/tuesday/Teaser">Models and more.</li>
-      <li><a href="https://github.com/ibpsa/project1/tree/master/meetings/2016-10-24-gensim/tuesday/BuildingAndHVAC/Models">Models.</li>
+      <li><a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/tuesday/TeaserAndBuildingHVAC.pdf">Slides.</a>
+      </li>
+      <li><a href="https://github.com/ibpsa/project1/tree/master/meetings/2016-10-24-gensim/tuesday/Teaser">Models and more.</a></li>
+      <li><a href="https://github.com/ibpsa/project1/tree/master/meetings/2016-10-24-gensim/tuesday/BuildingAndHVAC/Models">Models.</a></li>
       </ul>
 </td>
 </tr>
@@ -197,7 +202,19 @@ The meeting is at the Salle de Spectacle, which is behind the bar.
       <li>Moritz Lauster, RWTH Aachen</li>
       </ul>
   </td>
-  <td></td>
+  <td>
+  <ul>
+  <li>
+  <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/wednesday/Buildings-LBNL.pdf">Buildings slides.</a>
+  </li>
+  <li>
+  <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/wednesday/BuildingSystems_Annex60_Corsica.pdf">BuildingSystems slides.</a>
+  </li>
+  <li>
+  <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/wednesday/IDEAS.pdf">IDEAS slides.</a>
+  </li>
+  </ul>
+  </td>
 </tr>
 <tr valign="top"><td> 10:00 </td>
   <td>Break
@@ -213,7 +230,10 @@ The meeting is at the Salle de Spectacle, which is behind the bar.
       </ul>
   </td>
   <td>Matthis Thorade, Universitaet der Kuenste Berlin</td>
-  <td></td>
+  <td>
+  <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/wednesday/2016_Gensim_BIMGIS.pdf">
+  BIM/GIS slides</a>.
+</td>
 </tr>
 <tr valign="top">
   <td>12:30 </td>
@@ -249,7 +269,9 @@ The meeting is at the Salle de Spectacle, which is behind the bar.
        </ul>
   </td>
   <td>Glenn Reynders, KU Leuven</td>
-  <td></td>
+  <td>
+    <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/thursday/District/Gensim2016-Districts.pdf">Slides</a>.
+  </td>
 </tr>
 <tr valign="top"><td> 10:00 </td>
   <td>Break
