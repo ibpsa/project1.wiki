@@ -303,7 +303,7 @@ The meeting is at the Salle de Spectacle, which is behind the bar.
   <ul>
 <li> <a href="http://nbviewer.jupyter.org/github/ibpsa/project1/tree/master/meetings/2016-10-24-gensim/thursday/">Workflow automation tools</a>
 </li>
-<li> <a href="xxxx">xxx (To be added)</a>
+<li> <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/thursday/FMU.md">Instructions</a>
 </li>
 </ul>
   </td>
