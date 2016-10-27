@@ -353,7 +353,7 @@ can also be accessed at https://github.com/ibpsa/project1/tree/master/meetings/2
   <th>Downloads</th>
   </thead>
 <tr valign="top">
-  <td> 9:45 </td>
+  <td> 9:00 </td>
   <td> Continuation of IEA EBC Annex 60 as IBPSA Project 1.
   </td>
   <td>Michael Wetter, LBNL</td>
