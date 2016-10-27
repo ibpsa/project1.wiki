@@ -272,38 +272,47 @@ The meeting is at the Salle de Spectacle, which is behind the bar.
   <td></td>
 </tr>
 <tr valign="top">
-  <td>14:00</td>
+  <td>15:00</td>
   <td>Modelica model use in building operation: Lessons from Annex 60.</td>
   <td>Raymond Sterling, Nat. Univ. of Ireland</td>
   <td></td>
 </tr>
 <tr valign="top">
-  <td>15:30 </td>
+  <td>16:30 </td>
   <td>Break</td>
   <td></td>
   <td></td>
 </tr>
 <tr valign="top">
-  <td>16:00</td>
+  <td>17:00</td>
   <td>Workshop: applications and case studies.<br/>
       <ul>
       <li>DACCOSIM, open-source co-simulation master platform.</li>
-      <li>Application of co-simulation for modeling of novel innovative cooling systems.</li>
       <li>Workflow automation tool.</li>
+      <li>Exporting and importing FMUs.</li>
       </ul>
   </td>
   <td><br/>
       <ul>
       <li>Jean-Philippe Tavella, EdF</li>
-      <li>Guilian Leroux, LOCIE/CEA</li>
       <li>Simon Roucher, LOCIE</li>
+      <li>Michael Wetter, LBNL</li>
       </ul>
   </td>
   <td>
   <ul>
-<li> <a href="http://nbviewer.jupyter.org/github/ibpsa/project1/tree/master/meetings/2016-10-24-gensim/thursday/">Workflow automation tools</a> </li>
+<li> <a href="http://nbviewer.jupyter.org/github/ibpsa/project1/tree/master/meetings/2016-10-24-gensim/thursday/">Workflow automation tools</a>
+</li>
+<li> <a href="xxxx">xxx (To be added)</a>
+</li>
 </ul>
   </td>
+</tr>
+<tr valign="top">
+  <td>19:00</td>
+  <td>Adjourn</td>
+  <td></td>
+  <td></td>
 </tr>
 </table>
 
