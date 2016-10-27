@@ -329,7 +329,7 @@ can also be accessed at https://github.com/ibpsa/project1/tree/master/meetings/2
   <ul>
 <li> <a href="http://nbviewer.jupyter.org/github/ibpsa/project1/tree/master/meetings/2016-10-24-gensim/thursday/">Workflow automation tools</a>
 </li>
-<li> <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/thursday/FMU/README.md">Instructions for FMU exercise.</a>
+<li> <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/thursday/FMU">Instructions for FMU exercise.</a>
 </li>
 </ul>
   </td>
