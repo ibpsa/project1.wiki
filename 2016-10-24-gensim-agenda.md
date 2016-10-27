@@ -7,7 +7,11 @@ See also the [[software installation|GENSIM-software-installation]] page.
 
 # Monday, October 24, 2016
 
-The meeting is at the Salle de Spectacle, which is behind the bar.
+The meeting is at the Salle de Spectacle.
+
+Slides are linked from the agenda below, and all slides,
+instructions for hands-on examples and models
+can also be accessed at https://github.com/ibpsa/project1/tree/master/meetings/2016-10-24-gensim.
 
 <table class="table_with_header">
   <thead>
