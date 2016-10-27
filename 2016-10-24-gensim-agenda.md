@@ -200,22 +200,27 @@ can also be accessed at https://github.com/ibpsa/project1/tree/master/meetings/2
   </td>
   <td>
       <br/>
-      <br/>
       <ul>
       <li>Michael Wetter, LBNL</li>
       <li>Moritz Lauster, RWTH Aachen</li>
+      <li>Filip Jorissen, KU Leuven</li>
+      <li>Matthis Thorade, UdK Berlin</li>
+      <li>Mathieu Schumann, EDF</li>
       </ul>
   </td>
   <td>
+  <br/>
   <ul>
   <li>
   <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/wednesday/Buildings-LBNL.pdf">Buildings slides.</a>
   </li>
   <li>
-  <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/wednesday/BuildingSystems_Annex60_Corsica.pdf">BuildingSystems slides.</a>
-  </li>
+  <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/wednesday/AixLib.pdf">AixLib slides.</a>
   <li>
   <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/wednesday/IDEAS.pdf">IDEAS slides.</a>
+  </li>
+  <li>
+  <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/wednesday/BuildingSystems_Annex60_Corsica.pdf">BuildingSystems slides.</a>
   </li>
   </ul>
   </td>
