@@ -362,7 +362,9 @@ can also be accessed at https://github.com/ibpsa/project1/tree/master/meetings/2
   <td> Continuation of IEA EBC Annex 60 as IBPSA Project 1.
   </td>
   <td>Michael Wetter, LBNL</td>
-  <td></td>
+  <td>
+  <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/friday/2016-10-29-gensim-ibpsa-project-1.pdf">Slides</a>.
+  </td>
 </tr>
 <tr valign="top"><td> 9:45 </td>
   <td>Round table discussion about Project 1, GENSIM and the Modelica/FMI ecosystem.
