@@ -1,17 +1,15 @@
 # Agenda for GENSIM Workshop, October 2016
 
-Files for download will be posted here as the workshop preparation proceeds,
-with the latest file being posted by October 20, 2016.
+This page contains the agenda and links to slides for the GENSIM workshop.
+Slides are linked from the agenda below, and all slides,
+instructions for hands-on examples and models
+can also be accessed at https://github.com/ibpsa/project1/tree/master/meetings/2016-10-24-gensim.
 
 See also the [[software installation|GENSIM-software-installation]] page.
 
 # Monday, October 24, 2016
 
 The meeting is at the Salle de Spectacle.
-
-Slides are linked from the agenda below, and all slides,
-instructions for hands-on examples and models
-can also be accessed at https://github.com/ibpsa/project1/tree/master/meetings/2016-10-24-gensim.
 
 <table class="table_with_header">
   <thead>
