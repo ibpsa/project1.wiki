@@ -304,7 +304,10 @@ The meeting is at the Salle de Spectacle.
   <td>15:00</td>
   <td>Modelica model use in building operation: Lessons from Annex 60.</td>
   <td>Raymond Sterling, Nat. Univ. of Ireland</td>
-  <td></td>
+  <td>
+    <a href="https://github.com/ibpsa/project1/blob/master/meetings/2016-10-24-gensim/thursday/ModelUseInOperation.pdf">
+    Slides</a>.
+  </td>
 </tr>
 <tr valign="top">
   <td>16:30 </td>
