@@ -16,7 +16,7 @@ Registration will be open soon.
   <th>Presenter</th>
   </thead>
 <tr valign="top">
-  <td> 9:00 </td>
+  <td> 8:00 </td>
   <td> Introductions
   </td>
   <td>
@@ -25,7 +25,7 @@ Registration will be open soon.
   </tr>
 
 <tr valign="top">
-  <td> 9:20 </td>
+  <td> 8:20 </td>
   <td> Project and team structure
   </td>
   <td>
@@ -34,7 +34,7 @@ Registration will be open soon.
 </tr>
 
 <tr valign="top">
-  <td> 9:30 </td>
+  <td> 8:30 </td>
   <td> Overview of each subtask
     <ul>
       <li>
@@ -54,7 +54,7 @@ Registration will be open soon.
 </tr>
 
 <tr valign="top">
-  <td> 10:20 </td>
+  <td> 9:20 </td>
   <td> Workplan review and committment of participants
   </td>
   <td>
@@ -63,7 +63,7 @@ Registration will be open soon.
 </tr>
   
 <tr valign="top">
-  <td> 11:20 </td>
+  <td> 10:20 </td>
   <td> Update about current activities
   </td>
   <td>
@@ -72,7 +72,7 @@ Registration will be open soon.
 </tr>
 
 <tr valign="top">
-  <td> 11:40 </td>
+  <td> 10:40 </td>
   <td> Dissemination strategy
   </td>
   <td>
@@ -81,7 +81,7 @@ Registration will be open soon.
 </tr>
 
 <tr valign="top">
-  <td> 12:40 </td>
+  <td> 11:40 </td>
   <td> Next meetings
   </td>
   <td>
@@ -90,7 +90,7 @@ Registration will be open soon.
 </tr>
 
 <tr valign="top">
-  <td> 12:50 </td>
+  <td> 11:50 </td>
   <td> Wrap-up
   </td>
   <td>
@@ -99,7 +99,7 @@ Registration will be open soon.
 </tr>
 
 <tr valign="top">
-  <td> 13:00 </td>
+  <td> 12:00 </td>
   <td> Adjourn
   </td>
   <td>
