@@ -4,6 +4,8 @@ Date: Saturday, August 5, 2017
 
 Location: Hyatt Regency, San Francisco, CA
 
+Registration will be open soon.
+
 
 ## Draft Agenda (time may change)
 
