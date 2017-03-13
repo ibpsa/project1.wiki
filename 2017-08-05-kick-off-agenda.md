@@ -7,7 +7,7 @@ Location: Hyatt Regency, San Francisco, CA
 Registration will be open soon.
 
 
-## Draft Agenda (time may change)
+## Draft Agenda
 
 <table class="table_with_header">
   <thead>
