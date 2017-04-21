@@ -1,10 +1,12 @@
 # Project 1 Kick-Off Meeting
 
-Date: Saturday, August 5, 2017
+Date: Saturday, August 5, 2017, 8-12.
 
 Location: Hyatt Regency, San Francisco, CA
 
-Registration will be open soon.
+Registration is required [here](https://docs.google.com/forms/d/1ENjv5t42OtozcxxGnWc43K4Kzg_fOHX0bazbPU9p5EI/viewform) by July 30, 2017.
+
+*Who should attend?* Developers and users of building and district energy simulation programs who intent to actively contribute to the IBPSA Project 1. See https://ibpsa.github.io/project1/participants.html for membership levels and https://ibpsa.github.io/project1/ for tasks and workplan.
 
 
 ## Draft Agenda
