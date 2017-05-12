@@ -11,3 +11,7 @@ Workshops
   `Agenda <2016-10-24-gensim-agenda>`_ -  `Software Installation <GENSIM-software-installation>`_ -
   `Flyer <https://ibpsa.github.io/project1/downloads/2016-10-24-gensim-flyer.pdf>`_
 
+Coordination Meetings
+=====================
+
+* `Modelica library development, May 30, 2017 <2017-05-30-library-development>`_
