@@ -23,8 +23,9 @@ Agenda
 ------
 
 1. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-2. Open issues
-3. Kick-off meeting
+2. License change to MIT or BSD
+3. Open issues
+4. Kick-off meeting
 
 Participants
 ============
