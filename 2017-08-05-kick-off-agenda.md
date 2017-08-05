@@ -2,7 +2,7 @@
 
 Date: Saturday, August 5, 2017, 8-12.
 
-Location: Hyatt Regency, San Francisco, CA
+Location: Hyatt Regency, Room Bayview B, San Francisco, CA
 
 Registration is required [here](https://docs.google.com/forms/d/1ENjv5t42OtozcxxGnWc43K4Kzg_fOHX0bazbPU9p5EI/viewform) by July 30, 2017.
 
