@@ -14,11 +14,13 @@ Workshops
 =========
 
 * GENSIM Scientific School, October 24 to 28, 2016, Porticcio, Corsica (France)
-  
+
   `Agenda <2016-10-24-gensim-agenda>`_ -  `Software Installation <GENSIM-software-installation>`_ -
   `Flyer <https://ibpsa.github.io/project1/downloads/2016-10-24-gensim-flyer.pdf>`_
 
 Coordination Meetings
 =====================
 
+* `Modelica library development, Nov. 3, 2017 <2017-11-03-library-development>`_
+* `Modelica library development, Oct. 5, 2017 <2017-10-05-library-development>`_
 * `Modelica library development, May 30, 2017 <2017-05-30-library-development>`_
