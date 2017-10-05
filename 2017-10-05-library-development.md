@@ -24,9 +24,10 @@ Agenda
 
 1. License update to BSD 3-clause
 2. New models (Pipe)
-3. Simulation of large models with discrete time control
-4. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-5. Open issues at https://github.com/ibpsa/modelica-ibpsa/issues
+3. Update of reference results to Dymola 2018
+4. Simulation of large models with discrete time control
+5. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
+6. Open issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
 
 Participants
