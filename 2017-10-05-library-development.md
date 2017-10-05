@@ -24,8 +24,8 @@ Agenda
 
 1. License update to BSD 3-clause
 2. New models (Pipe)
-3. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-4. License change to MIT or BSD
+3. Simulation of large models with discrete time control
+4. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
 5. Open issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
 
