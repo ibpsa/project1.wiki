@@ -33,11 +33,11 @@ Agenda
 Participants
 ============
 
-| Moritz Lauster
-| Massimo Cimmino
-| Filip Jorissen
-| Mathis Thorade
-| Michael Wetter
+- Moritz Lauster
+- Massimo Cimmino
+- Filip Jorissen
+- Mathis Thorade
+- Michael Wetter
 
 Minutes
 =======
