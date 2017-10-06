@@ -33,8 +33,11 @@ Agenda
 Participants
 ============
 
-| xxx
-| xxx
+| Moritz Lauster
+| Massimo Cimmino
+| Filip Jorissen
+| Mathis Thorade
+| Michael Wetter
 
 Minutes
 =======
@@ -42,32 +45,35 @@ Minutes
 License update
 --------------
 
-xxxx
+License to be updated when MA updates the MSL license.
 
 New models
 ----------
 
-xxxx
+Pipe revision is in progress by Bram and Michael.
 
 Library restructuring
 ---------------------
 
-xxxx
+On hold due to other ongoing work.
 
-License change
---------------
+Update of reference results to Dymola 2018
+------------------------------------------
 
-xxx
+Michael will update travis directly to Dymola 2018 FD01 when it is released
+rather than using Dymola 2018 in the interim.
+This is fine with the other library developers.
 
 Open issues
 -----------
-xxx
+
+None.
 
 
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
