@@ -22,5 +22,6 @@ Coordination Meetings
 =====================
 
 * `Modelica library development, Nov. 3, 2017 <2017-11-03-library-development>`_
+* `WP3 Meeting, Oct. 16, 2017 <2017-10-16-WP3>`_
 * `Modelica library development, Oct. 5, 2017 <2017-10-05-library-development>`_
 * `Modelica library development, May 30, 2017 <2017-05-30-library-development>`_
