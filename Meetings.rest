@@ -1,7 +1,11 @@
 Expert Meetings
 ===============
 
-* 1st expert meeting is planned around Feb/Mar 2018, hosted by UdK Berlin, Christoph Nytsch-Geusen
+* 1st expert meeting, Feb. 27 and 28, 2018 in Berlin, hosted by Christoph Nytsch-Geusen
+
+  * `Agenda (to be developed) <2018-02-27-expert-meeting-agenda>`_
+  * `Travel information (to be added) <2018-02-27-travel-information>`_
+
 * `Kick-off meeting, August 5, 2017 <2017-08-05-kick-off-agenda>`_, San Francisco, CA
 
 Future expert meetings are intended
