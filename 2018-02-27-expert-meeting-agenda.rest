@@ -1,0 +1,79 @@
+Draft Agenda
+============
+
+Location: xxx
+
+---------------------------------
+
+Tuesday, Feb. 27, 2018
+----------------------
+
+8:30 Welcome coffee.
+
+9:00 Brief overview (MW and CvT)
+
+9:10 Introduction of participants (all)
+
+9:20 Project 1 publications
+
+* Upcoming conferences (SimBuild 2018, others).
+* BS'19 call
+* Joint paper web site and process for adding papers.
+* Text for acknowledgement section.
+
+9:45 Coffee Break
+
+10:15 xxx
+
+12:00 Lunch
+
+13:30 xxx
+
+15:00 Coffee break
+
+15:30 *Presentations from activities*
+ Slides at https://github.com/ibpsa/project1/tree/master/meetings/2018-02-27-expert-meeting-berlin
+
+ * Task 1.1 (10 min, xxx)
+ * Task 1.2 (10 min, xxx)
+ * xxx
+
+17:00 Adjourn
+
+19:00 Dinner?
+
+-------------------------------------------------------------------------------------------------------------
+
+Tuesday, Feb. 28, 2018
+----------------------
+
+Location: As previous day.
+
+8:30 Welcome Coffee
+
+9:00 xxx
+
+10:15 Coffee break
+
+10:30 xxx
+
+12:00 Lunch
+
+13:30 *Breakout groups*
+
+15:00 Coffee break
+
+15:30 *Breakout groups*
+
+16:50 Closing remarks and next expert meeting (MW, CvT)
+
+17:00 Adjourn
+
+
+-------------------------------------------------------------------------------------------------------------
+
+
+Programs for breakout groups
+----------------------------
+
+TBD
