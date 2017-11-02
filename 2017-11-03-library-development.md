@@ -22,8 +22,6 @@ Or Telephone:
 Agenda
 ------
 
-*To be updated*
-
 1. License update to BSD 3-clause
 2. Topics for Berlin meeting
 3. Use of top-level configuration block (e.g., for time-sampling certain equations, to enable verification tests)
