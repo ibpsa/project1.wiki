@@ -25,10 +25,11 @@ Agenda
 *To be updated*
 
 1. License update to BSD 3-clause
-2. New models (Pipe)
-3. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-4. License change to MIT or BSD
-5. Open issues at https://github.com/ibpsa/modelica-ibpsa/issues
+2. Topics for Berlin meeting
+3. Use of top-level configuration block (e.g., for time-sampling certain equations, to enable verification tests)
+4. New models (Pipe)
+5. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
+6. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
 
 Participants
