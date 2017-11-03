@@ -59,6 +59,15 @@ Possible topics
 - geothermal systems and heat pumps
   (Carlos and Damien developed geothermal models)
 
+Topics contributed from Filip:
+- Development of commonly used sub-circuits?
+- Records for valves
+- Inverting causality of pumps/valves (this is for MPC – so more suited for 1.2 meeting)
+- Usability: cleaning up parameters – moving them to other tabs
+- Common exercises?
+- Question to others: are our models sufficiently stable: no divisions by zero, Newton solver fails, etc?
+- What are bottlenecks for the use of Modelica: documentation/speed/translation time/ etc
+
 Use of top-level configuration block
 ------------------------------------
 
