@@ -33,8 +33,11 @@ Agenda
 Participants
 ============
 
-| xxx
-| xxx
+| Massimo Cimmino
+| Matthis Thorade
+
+(Low attendance also because there was some confusion regarding
+time changes as the US switches daylight savings time later than Europe.)
 
 Minutes
 =======
@@ -42,34 +45,54 @@ Minutes
 License update
 --------------
 
-xxxx
+Wait for MSL to update its license, then update the IBPSA library license
+and add a CLA agreement.
+
+Topics for Berlin
+-----------------
+
+Possible topics
+
+- DHC substation models
+- modeling of controls and verification tests
+- geothermal systems and heat pumps
+  (Carlos and Damien developed geothermal models)
+
+Use of top-level configuration block
+------------------------------------
+
+BuildingSystems does not yet use an outer block.
+
+Use cases could be declare in an outer block whether
+to sample models and whether to enable verification tests
+(such as fro Modelica_Requirements).
+
 
 New models
 ----------
 
-xxxx
+No new activities, pipe model review and revisions are close to be finished,
+now waiting feedback from Bram.
 
 Library restructuring
 ---------------------
 
-xxxx
-
-License change
---------------
-
-xxx
+No activity, json parsing is still ongoing.
 
 Open issues
 -----------
-xxx
+
+Keep working on open issues and in particular clean up old tickets.
 
 
 New action items
 ================
 
-xxx
+Send suggestions about topics for the break-out group
+for the Berlin meeting to Michael.
+See also above item.
 
 Previous action items
 =====================
 
-xxx
+None.
