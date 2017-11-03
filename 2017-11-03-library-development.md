@@ -33,8 +33,9 @@ Agenda
 Participants
 ============
 
-| Massimo Cimmino
-| Matthis Thorade
+- Massimo Cimmino
+- Matthis Thorade
+- Michael Wetter
 
 (Low attendance also because there was some confusion regarding
 time changes as the US switches daylight savings time later than Europe.)
