@@ -25,6 +25,7 @@ Workshops
 Coordination Meetings
 =====================
 
+* `WP leaders for organization of expert meeting, Nov. 13, 2017 <2017-11-13-wp-leaders>`_
 * `Modelica library development, Nov. 3, 2017 <2017-11-03-library-development>`_
 * `WP3 Meeting, Oct. 16, 2017 <2017-10-16-WP3>`_
 * `Modelica library development, Oct. 5, 2017 <2017-10-05-library-development>`_
