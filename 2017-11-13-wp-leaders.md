@@ -47,4 +47,8 @@ xxx
 Previous action items
 =====================
 
-None.
+Christoph Nytsch-Geusen to give an estimate about any costs that need to be covered. In the past, some required registration fee for rooms and food, others covered it from their research funds. We also have moderate funds from the corporate sponsors that could be used if you can present a budget that shows what needs to be covered.
+
+Christoph Nytsch-Geusen to organize a dinner place (and whether you need to collect costs upfront). We could do it on Tu or We, but Tu would be preferred in case some leave Wed night already.
+
+Christoph Nytsch-Geusen to organize registration with deadlines, costs if any etc. (From the project point of view, we just like first name, last name, and institution).
