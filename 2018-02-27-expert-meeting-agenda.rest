@@ -25,7 +25,7 @@ Tuesday, Feb. 27, 2018
 
 9:40 *Presentations from activities, recent work and presentation of work plans, list of institutes who committed to contribute*
 
- Slides posted at https://github.com/ibpsa/project1/tree/master/meetings/2018-02-27-expert-meeting-berlin
+  Slides posted at https://github.com/ibpsa/project1/tree/master/meetings/2018-02-27-expert-meeting-berlin
 
 * WP 1.1 Modelica library for design and operation (10 min, MW)
 * WP 1.2 Model Predictive Control (10 min, Lieve)
@@ -42,26 +42,26 @@ Tuesday, Feb. 27, 2018
 
 11:10 Plenary discussion about the above presentations (60 min).
 
- * Dissemination
- * Overlap and synergies
- * What expertize is missing?
+* Dissemination
+* Overlap and synergies
+* What expertize is missing?
 
 12:10 Lunch
 
 13:40 Project 1 publications (20 min)
 
- * Upcoming conferences (SimBuild 2018, others).
- * BS'19 call
- * Joint paper web site and process for adding papers.
- * Text for acknowledgement section.
+* Upcoming conferences (SimBuild 2018, others).
+* BS'19 call
+* Joint paper web site and process for adding papers.
+* Text for acknowledgement section.
 
 14:00 Organization of break-out groups (10 min)
 
-14:10 Break-out groups
+14:10 Break-out groups (50 min)
 
 15:00 Coffee break (30 min)
 
-15:30 Continue break-out groups
+15:30 Continue break-out groups (90 min)
 
 17:00 Adjourn
 
@@ -81,16 +81,15 @@ Location: As previous day.
  * Modeling of the roof-top building. Approach and limitations (Christoph Nytsch-Geusen)
  * Debate about approach (Christoph Nytsch-Geusen and MW)
 
-9:30 Break-out groups
+9:30 Break-out groups (45 min)
 
 10:15 Coffee break (30 min)
 
-10:45 Break-out groups
+10:45 Break-out groups (75 min)
 
 12:00 Lunch
 
-13:15 Visiting tour to the Rooftop building
--> 15 min walking distance from location of the project meeting
+13:15 Visiting tour of the Rooftop building (15 min walking distance)
 
 14:45 Coffee break (30 min)
 
@@ -98,12 +97,12 @@ Location: As previous day.
 
 16:20 Summary and action items of break-out groups (each activity leader 5 min each)
 
- * WP 1.1 Modelica library for design and operation (MW)
- * WP 1.2 Model Predictive Control (Lieve)
- * WP 2.1 City Quarter Information Modeling (CvT)
- * WP 2.2 BIM (CvT)
- * WP 3.1 Application
- * WP 3.1 District energy DESTEST
+* WP 1.1 Modelica library for design and operation (MW)
+* WP 1.2 Model Predictive Control (Lieve)
+* WP 2.1 City Quarter Information Modeling (CvT)
+* WP 2.2 BIM (CvT)
+* WP 3.1 Application
+* WP 3.1 District energy DESTEST
 
 16:50 Closing remarks and next expert meeting (MW, CvT)
 
