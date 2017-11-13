@@ -78,8 +78,8 @@ Location: As previous day.
 
 9:00 Keynote (30 min)
 
- * Modeling of the roof-top building. Approach and limitations (Christoph Nytsch-Geusen)
- * Debate about approach (Christoph Nytsch-Geusen and MW)
+* Modeling of the roof-top building. Approach and limitations (Christoph Nytsch-Geusen)
+* Debate about approach (Christoph Nytsch-Geusen and MW)
 
 9:30 Break-out groups (45 min)
 
