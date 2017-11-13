@@ -17,9 +17,9 @@ Tuesday, Feb. 27, 2018
 
 9:00 Brief overview (MW and CvT)
 
- * Summary about Annex 60
- * Goals of Project 1
- * Software license and IP
+* Summary about Annex 60
+* Goals of Project 1
+* Software license and IP
 
 9:20 Introduction of participants (all, 20 min)
 
