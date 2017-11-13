@@ -3,6 +3,11 @@ Draft Agenda
 
 Location: Hardenbergstrasse 33, Berlin (https://www.udk-berlin.de/service/standorte-der-udk-berlin/hardenbergstrasse-33/)
 
+
+Registration required at
+https://docs.google.com/forms/d/e/1FAIpQLSc_vqT8wUgkOt_LE9CeVzziBjYBRo-82Ay_CmhXXCg6NA14jA/viewform
+by February 1, 2018.
+
 ---------------------------------
 
 Tuesday, Feb. 27, 2018
@@ -12,59 +17,92 @@ Tuesday, Feb. 27, 2018
 
 9:00 Brief overview (MW and CvT)
 
-9:10 Introduction of participants (all)
+ * Summary about Annex 60
+ * Goals of Project 1
+ * Software license and IP
 
-9:20 Project 1 publications
+9:20 Introduction of participants (all, 20 min)
 
-* Upcoming conferences (SimBuild 2018, others).
-* BS'19 call
-* Joint paper web site and process for adding papers.
-* Text for acknowledgement section.
-
-9:45 Coffee Break
-
-10:15 xxx
-
-12:00 Lunch
-
-13:30 xxx
-
-15:00 Coffee break
-
-15:30 *Presentations from activities*
+9:40 *Presentations from activities, recent work and presentation of work plans, list of institutes who committed*
  Slides at https://github.com/ibpsa/project1/tree/master/meetings/2018-02-27-expert-meeting-berlin
 
- * Task 1.1 (10 min, xxx)
- * Task 1.2 (10 min, xxx)
- * xxx
+ * WP 1.1 Modelica library for design and operation (10 min, MW)
+ * WP 1.2 Model Predictive Control (10 min, Lieve)
+
+10:00 Coffee Break (30 min)
+
+10:30 Continue with presentations
+
+ * WP 2.1 City Quarter Information Modeling (10 min, CvT)
+ * WP 2.2 BIM (10 min, CvT)
+ * WP 3.1 Application (10 min, TBD)
+ * WP 3.1 District energy DESTEST (10 min, Dirk)
+ * (Dissemination to be discussed in plenary)
+
+11:10 Plenary discussion about the above presentations (60 min).
+
+ * Dissemination
+ * Overlap and synergies
+ * What expertize is missing?
+
+12:10 Lunch
+
+13:40 Project 1 publications (20 min)
+
+ * Upcoming conferences (SimBuild 2018, others).
+ * BS'19 call
+ * Joint paper web site and process for adding papers.
+ * Text for acknowledgement section.
+
+14:00 Organization of break-out groups (10 min)
+
+14:10 Break-out groups
+
+15:00 Coffee break (30 min)
+
+15:30 Continue break-out groups
 
 17:00 Adjourn
 
-19:00 Dinner?
+19:00 Dinner (organized by Christoph Nytsch-Geusen)
 
 -------------------------------------------------------------------------------------------------------------
 
-Tuesday, Feb. 28, 2018
+Wednesday, Feb. 28, 2018
 ----------------------
 
 Location: As previous day.
 
 8:30 Welcome Coffee
 
-9:00 xxx
+9:00 Keynote (30 min)
 
-10:15 Coffee break
+ * Modeling of the roof-top building. Approach and limitations (Christoph Nytsch-Geusen)
+ * Debate about approach (Christoph Nytsch-Geusen and MW)
 
-10:30 Visiting tour to the Rooftop building 
--> 15 min walking distance from location of the project meeting
+9:30 Break-out groups
+
+10:15 Coffee break (30 min)
+
+10:45 Break-out groups
 
 12:00 Lunch
 
-13:30 *Breakout groups*
+13:15 Visiting tour to the Rooftop building
+-> 15 min walking distance from location of the project meeting
 
-15:00 Coffee break
+14:45 Coffee break (30 min)
 
-15:30 *Breakout groups*
+15:15 *Breakout groups*
+
+16:20 Summary and action items of break-out groups (each activity leader 5 min each)
+
+ * WP 1.1 Modelica library for design and operation (MW)
+ * WP 1.2 Model Predictive Control (Lieve)
+ * WP 2.1 City Quarter Information Modeling (CvT)
+ * WP 2.2 BIM (CvT)
+ * WP 3.1 Application
+ * WP 3.1 District energy DESTEST
 
 16:50 Closing remarks and next expert meeting (MW, CvT)
 
@@ -76,6 +114,9 @@ Location: As previous day.
 
 Programs for breakout groups
 ----------------------------
+
+WP leaders to list their topics.
+Michael will set up google sheet.
 
 WP 1.1:
 .......

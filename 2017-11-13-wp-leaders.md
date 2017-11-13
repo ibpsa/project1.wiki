@@ -22,27 +22,57 @@ Or Telephone:
 Agenda
 ------
 
-1. Organize agenda https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda
-2. Structure common sessions
-3. Breakout groups and topics
-4. Registration site
+1. Registration site
+2. Organize agenda https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda
+3. Structure common sessions
+4. Breakout groups and topics
 5. Acknowledgement text for joint publication
 
 Participants
 ============
 
-xxx
+ * Lieve Helsen
+ * Dirk Saelens
+ * Christoph Nytsch-Geusen
+ * Michael Wetter
+
+Christoph van Treeck on travel.
 
 Minutes
 =======
 
-xxx
+Meeting organization
+--------------------
+Rooms are for free.
+Coffee could be sponsored by UdK or else in cafeteria.
+Lunch will be in cafeteria, self-paid.
+
+Main room has 80 people, 5 break-out rooms.
+
+Registration site
+-----------------
+
+Link to agenda on github.
+Add organization name.
 
 
 New action items
 ================
 
-xxx
+Michael to further develop agenda.
+
+Michael to set up registration (no cost involved).
+
+Michael to write in project plan (and revise with Christoph) that host
+will provide at no cost
+
+ * rooms,
+ * wireless for guest (not only Eduroam as we have non-academics),
+ * AV, and
+ * coffee etc for the breaks,
+
+unless the meeting is co-located with an IBPSA conference (which may make
+rooms more expensive if hosted at a hotel). Then it is negotiable.
 
 Previous action items
 =====================
