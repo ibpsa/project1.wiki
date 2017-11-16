@@ -53,7 +53,7 @@ Tuesday, Feb. 27, 2018
 * Upcoming conferences (SimBuild 2018, others).
 * BS'19 call
 * Joint paper web site and process for adding papers.
-* Text for acknowledgement section.
+* Text for `acknowledgement <Acknowledgement>`_ section.
 
 14:00 Organization of break-out groups (10 min)
 
