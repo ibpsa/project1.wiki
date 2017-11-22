@@ -8,8 +8,8 @@ Where
 
 Adobe Connect-Meeting "IBPSA Project 1 WP2 Coordination Meeting"
 
-Intention of the meeting
-========================
+Agenda
+======
 
 * Finalize draft work plan
 * Assign WP/Activity leaders
@@ -29,4 +29,4 @@ Resources
 =========
 
 Google spreadsheet with WP draft at
-https://docs.goole.com/spreadsheets/d/1yYpHnc6C7-V6wP_Pcqd56bvYpM81TCHGUOOy4W3E_Gc/edit?usp=sharing
+https://docs.google.com/spreadsheets/d/1yYpHnc6C7-V6wP_Pcqd56bvYpM81TCHGUOOy4W3E_Gc/edit?usp=sharing
