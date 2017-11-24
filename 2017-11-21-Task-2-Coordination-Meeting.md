@@ -37,6 +37,11 @@ Agenda and Minutes
       * An existing IFC CityGML Server can be contributed to Project 1
       * 2 full time PhD Students available for contributing to Project 1
    * Jiarui Lin
+      * Department of Civil Engineering, Tsinghua University, China
+      * semantic data modeling based on IFC
+      * spatial/geometric data conversion and sensing data integration
+      * cloud based data service
+      * own resources, 1 PhD and 1 master student for contributing to Project 1
    * Karl-Heinz Häfele
       * KIT Karlsruhe
       * Small group working on semantic data modelling, focussing on spatial data: IFC, CityGML, gbXML…
