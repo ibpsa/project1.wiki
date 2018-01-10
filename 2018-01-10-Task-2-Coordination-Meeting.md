@@ -1,7 +1,8 @@
 Task 2 Coordination Meeting
 ===========================
 
-Date: January 8, 2018, 5pm CET/German time (UTC+1)
+Date: January 10, 2018, 5pm CET/German time (UTC+1)
+(Postponed from January 8, 2018)
 
 Purpose of this meeting 
 - quick review of the latest achievements concerning Task 2
