@@ -25,8 +25,10 @@ Workshops
 Coordination Meetings
 =====================
 
-* `WP2 Meeting, Feb. 8, 2017 <2018-02-08-Task-2-Coordination-Meeting>`_
-* `WP2 Meeting, Jan. 10, 2017 <2018-01-10-Task-2-Coordination-Meeting>`_
+* `Modelica library development, Feb. 16, 2018 <2018-02-16-library-development>`_
+* `WP2 Meeting, Feb. 8, 2018 <2018-02-08-Task-2-Coordination-Meeting>`_
+* `Modelica library development, Jan. 30, 2018 <2018-01-30-library-development>`_
+* `WP2 Meeting, Jan. 10, 2018 <2018-01-10-Task-2-Coordination-Meeting>`_
 * `WP2 Meeting, Nov. 21, 2017 <2017-11-21-Task-2-Coordination-Meeting>`_
 * `WP leaders for organization of expert meeting, Nov. 13, 2017 <2017-11-13-wp-leaders>`_
 * `Modelica library development, Nov. 3, 2017 <2017-11-03-library-development>`_
