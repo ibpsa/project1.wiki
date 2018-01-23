@@ -129,6 +129,7 @@ Suggested topics for whole team meeting
 
 Suggested topics for breakout groups
 
+* for each library, what are the goals in 2-3 sentences, what is preventing the library from achieving these goals, how can we get around the main issues.
 * DHC substation models
 * geothermal systems and heat pumps (Carlos and Damien developed geothermal models)
 * Development of commonly used sub-circuits?
