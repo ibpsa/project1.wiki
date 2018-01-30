@@ -50,7 +50,7 @@ Tuesday, Feb. 27, 2018
 
 13:40 Project 1 publications (20 min)
 
-* Upcoming conferences (SimBuild 2018, others).
+* Upcoming conferences (SimBuild 2018, `American Modelica Conference 2018 <https://www.eventbrite.com/e/the-american-modelica-conference-2018-tickets-39188362447>`_, others).
 * BS'19 call
 * Joint paper web site and process for adding papers.
 * Text for `acknowledgement <Acknowledgement>`_ section.
