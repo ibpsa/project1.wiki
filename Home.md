@@ -4,3 +4,4 @@ The public web site is at https://ibpsa.github.io/project1/
 # Wiki-starting pages
 
 * [Meetings](Meetings) - Meeting information, agendas
+* [Acknowledgement](Acknowledgement) - Acknowledgement text for publications that emerged from Project 1
