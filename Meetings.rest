@@ -3,7 +3,7 @@ Expert Meetings
 
 * 1st expert meeting, Feb. 27 and 28, 2018 in Berlin, hosted by Christoph Nytsch-Geusen
 
-  * `Draft agenda <2018-02-27-expert-meeting-agenda>`_
+  * `Agenda <2018-02-27-expert-meeting-agenda>`_
   * `Travel information <2018-02-27-expert-meeting-travel-information>`_
 
 * `Kick-off meeting, August 5, 2017 <2017-08-05-kick-off-agenda>`_, San Francisco, CA
