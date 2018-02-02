@@ -124,7 +124,7 @@ WP 1.1:
 Suggested topics for whole team meeting
 
 * Question to others: are our models sufficiently stable: no divisions by zero, Newton solver fails, etc?
-* What are bottlenecks for the use of Modelica: documentation/speed/translation time/ etc
+* What are bottlenecks for the use of Modelica: documentation/speed/translation time/ease of use/model availability/cost for software/‘portability’ etc
 * modeling of controls and verification tests
 
 Suggested topics for breakout groups
@@ -133,7 +133,7 @@ Suggested topics for breakout groups
 * DHC substation models
 * Massimo and Filip (for Damien): geothermal systems and heat pumps (Carlos and Damien developed geothermal models)
 * Development of commonly used sub-circuits?
-* Records for valves
+* Records for valves, valve motors (https://github.com/ibpsa/modelica-ibpsa/issues/883)
 * Inverting causality of pumps/valves (this is for MPC – so more suited for 1.2 meeting)
 * Usability: cleaning up parameters – moving them to other tabs
 * Michael: IBPSA.{Water,Air} packages
