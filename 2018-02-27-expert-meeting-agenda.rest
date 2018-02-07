@@ -57,11 +57,13 @@ Tuesday, Feb. 27, 2018
 
 14:00 Organization of break-out groups (10 min)
 
-14:10 Break-out groups (50 min)
+14:10 Break-out group session 1-1 (50 min)
 
 15:00 Coffee break (30 min)
 
-15:30 Continue break-out groups (90 min)
+15:30 Continue break-out group session 1-2 (60 min)
+
+16:30 Keynote: Hubertus Tummescheit, Chief Strategy Officer and co-founder Modelon, "The Adoption of MPC in the Power Industry – Lessons learned and ideas for the Buildings Industry"
 
 17:00 Adjourn
 
@@ -81,11 +83,11 @@ Location: As previous day.
 * Modeling of the roof-top building. Approach and limitations (Christoph Nytsch-Geusen)
 * Debate about approach (Christoph Nytsch-Geusen and MW)
 
-9:30 Break-out groups (45 min)
+9:30 Break-out groups 2-1 (45 min)
 
 10:15 Coffee break (30 min)
 
-10:45 Break-out groups (75 min)
+10:45 Break-out groups 2-2 (75 min)
 
 12:00 Lunch
 
@@ -93,7 +95,7 @@ Location: As previous day.
 
 14:45 Coffee break (30 min)
 
-15:15 *Breakout groups*
+15:15 *Breakout groups* 2-3
 
 16:20 Summary and action items of break-out groups (each activity leader 5 min each)
 
@@ -110,6 +112,9 @@ Location: As previous day.
 
 
 -------------------------------------------------------------------------------------------------------------
+
+Agenda for break-out groups is in development at
+https://docs.google.com/spreadsheets/d/1XOoNhrldrCOdAGpj-FFNVK8lW9gpcczSnliOjXCcyxk/edit#gid=0
 
 
 Programs for breakout groups
