@@ -15,15 +15,15 @@ Tuesday, Feb. 27, 2018
 
 8:30 Welcome coffee.
 
-9:00 Brief overview (MW and CvT)
+9:00 Brief overview (MW and CvT, Room Ha 310)
 
 * Summary about Annex 60
 * Goals of Project 1
 * Software license and IP
 
-9:20 Introduction of participants (all, 20 min)
+9:20 Introduction of participants (all, 20 min, Room Ha 310)
 
-9:40 *Presentations from activities, recent work and presentation of work plans, list of institutes who committed to contribute*
+9:40 *Presentations from activities, recent work and presentation of work plans, list of institutes who committed to contribute* (Room Ha 310)
 
   Slides posted at https://github.com/ibpsa/project1/tree/master/meetings/2018-02-27-expert-meeting-berlin
 
@@ -32,7 +32,7 @@ Tuesday, Feb. 27, 2018
 
 10:00 Coffee Break (30 min)
 
-10:30 Continue with presentations
+10:30 Continue with presentations (Room Ha 310)
 
 * WP 2.1 City Quarter Information Modeling (10 min, CvT)
 * WP 2.2 BIM (10 min, CvT)
@@ -40,30 +40,30 @@ Tuesday, Feb. 27, 2018
 * WP 3.1 District energy DESTEST (10 min, Dirk)
 * (Dissemination to be discussed in plenary)
 
-11:10 Plenary discussion about the above presentations (60 min).
+11:10 Plenary discussion about the above presentations (60 min, Room Ha 310).
 
 * Dissemination
 * Overlap and synergies
 * What expertize is missing?
 
-12:10 Lunch
+12:10 Lunch (Mensa TU Berlin, Hardenbergstrasse 34)
 
-13:40 Project 1 publications (20 min)
+13:40 Project 1 publications (20 min, Room Ha 310)
 
 * Upcoming conferences (SimBuild 2018, `American Modelica Conference 2018 <https://www.eventbrite.com/e/the-american-modelica-conference-2018-tickets-39188362447>`_, others).
 * BS'19 call
 * Joint paper web site and process for adding papers.
 * Text for `acknowledgement <Acknowledgement>`_ section.
 
-14:00 Organization of break-out groups (10 min)
+14:00 Organization of break-out groups (10 min, Room Ha 310)
 
-14:10 Break-out group session 1-1 (50 min)
+14:10 Break-out group session 1-1 (50 min, Rooms Ha 310, Ha 336, Ha 110, Ha 101, Ha 102)
 
 15:00 Coffee break (30 min)
 
-15:30 Continue break-out group session 1-2 (60 min)
+15:30 Continue break-out group session 1-2 (60 min, Rooms Ha 310, Ha 336, Ha 110, Ha 101, Ha 102)
 
-16:30 Keynote: Hubertus Tummescheit, Chief Strategy Officer and co-founder of Modelon, "The Adoption of MPC in the Power Industry – Lessons Learned and Ideas for the Buildings Industry"
+16:30 Keynote: Hubertus Tummescheit, Chief Strategy Officer and co-founder of Modelon, "The Adoption of MPC in the Power Industry – Lessons Learned and Ideas for the Buildings Industry" (Room Ha 310)
 
 17:00 Adjourn
 
@@ -78,26 +78,26 @@ Location: As previous day.
 
 8:30 Welcome Coffee
 
-9:00 Keynote (30 min)
+9:00 Keynote (30 min, Room Ha 310)
 
 * Modeling of the roof-top building. Approach and limitations (Christoph Nytsch-Geusen)
 * Debate about approach (Christoph Nytsch-Geusen and MW)
 
-9:30 Break-out groups 2-1 (45 min)
+9:30 Break-out groups 2-1 (45 min, Rooms Ha 310, Ha 336, Ha 110, Ha 101, Ha 102)
 
 10:15 Coffee break (30 min)
 
-10:45 Break-out groups 2-2 (75 min)
+10:45 Break-out groups 2-2 (75 min, Rooms Ha 310, Ha 336, Ha 110, Ha 101, Ha 102)
 
-12:00 Lunch
+12:00 Lunch (Mensa TU Berlin, Hardenbergstrasse 34)
 
-13:15 Visiting tour of the Rooftop building (15 min walking distance)
+13:15 Visiting tour of the Rooftop building (15 min walking distance, Einsteinufer 43-53)
 
 14:45 Coffee break (30 min)
 
-15:15 Breakout groups 2-3 (65 min)
+15:15 Breakout groups 2-3 (65 min, Rooms Ha 310, Ha 336, Ha 110, Ha 101, Ha 102)
 
-16:20 Summary and action items of break-out groups (each activity leader 5 min each)
+16:20 Summary and action items of break-out groups (each activity leader 5 min each, Room Ha 310)
 
 * WP 1.1 Modelica library for design and operation (MW)
 * WP 1.2 Model Predictive Control (Lieve)
@@ -106,7 +106,7 @@ Location: As previous day.
 * WP 3.1 Application
 * WP 3.1 District energy DESTEST
 
-16:50 Closing remarks and next expert meeting (MW, CvT)
+16:50 Closing remarks and next expert meeting (MW, CvT, Room Ha 310)
 
 17:00 Adjourn
 
