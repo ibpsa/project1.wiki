@@ -137,7 +137,7 @@ Suggested topics for breakout groups
 
 * for each library, what are the goals in 2-3 sentences, what is preventing the library from achieving these goals, how can we get around the main issues.
 * DHC substation models
-* Massimo and Filip (for Damien): geothermal systems and heat pumps (Carlos and Damien developed geothermal models)
+* Massimo and Damien: geothermal systems and heat pumps (Carlos and Damien developed geothermal models)
 * Development of commonly used sub-circuits?
 * Records for valves, valve motors (https://github.com/ibpsa/modelica-ibpsa/issues/883)
 * Inverting causality of pumps/valves (this is for MPC – so more suited for 1.2 meeting)
