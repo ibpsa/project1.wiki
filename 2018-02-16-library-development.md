@@ -1,7 +1,7 @@
 IBPSA Modelica Library Coordination
 ===================================
 
-Date: February 16, 2018, 8am-9am Pacific Times
+Date: Feb. 16, 2018, 8am-9am Pacific Times
 
 The purpose of this meeting is to coordinate the
 development https://github.com/ibpsa/modelica-ibpsa
@@ -23,10 +23,10 @@ Agenda
 ------
 
 1. License update to BSD 3-clause
+2. Modelica questionnaire (closes on Monday February 19).
 2. Topics for Berlin meeting,
   a. Topics, see https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda#wp-11
   b. Need to assign leads that can do prework for some of the items.
-3. Use of top-level configuration block (e.g., for time-sampling certain equations, to enable verification tests)
 4. New models
 5. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
 6. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
@@ -35,8 +35,10 @@ Agenda
 Participants
 ============
 
-- xxx
-- xxx
+- Filip Jorissen
+- Massimo Cimmino
+- Moritz Lauster
+- Michael Wetter
 
 Minutes
 =======
@@ -46,23 +48,23 @@ License update
 
 xxx
 
+Modelica Questionnaire
+----------------------
+
+xxxx
+
 Topics for Berlin
 -----------------
 
-Additional topics? xxx
+All: Prepare a few slides or a document as a discussion basis
+for the items at https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda#wp-11
 
-Leaders? xxx
-
-
-Use of top-level configuration block
-------------------------------------
-
-xxxx
 
 New models
 ----------
 
-xxx
+See https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda#wp-11
+(boreholes, heat pumps, building controls).
 
 Library restructuring
 ---------------------
@@ -72,16 +74,15 @@ xxx
 Open issues
 -----------
 
-xxx
+See https://github.com/ibpsa/modelica-ibpsa/issues
 
 
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
 
-1. Send suggestions about topics for the break-out group
-   for the Berlin meeting to Michael.
+All done.

@@ -35,8 +35,10 @@ Agenda
 Participants
 ============
 
-- xxx
-- xxx
+- Filip Jorissen
+- Massimo Cimmino
+- Moritz Lauster
+- Michael Wetter
 
 Minutes
 =======
@@ -44,44 +46,55 @@ Minutes
 License update
 --------------
 
-xxx
+We suggest to use the 3-clause BSD license with this paragraph added:
+
+You are under no obligation whatsoever to provide any bug fixes, patches,
+or upgrades to the features, functionality or performance of the source code
+("Enhancements") to anyone; however, if you choose to make your Enhancements
+available either publicly, or directly to IBPSA,
+without imposing a separate written license agreement for such
+Enhancements, then you hereby grant the following license: a non-exclusive,
+royalty-free perpetual license to install, use, modify, prepare derivative
+works, incorporate into other computer software, distribute, and sublicense
+such enhancements or derivative works thereof, in binary and source code form.
+
+This is fine for Filip and Moritz (and also Matthis per email confirmation).
 
 Topics for Berlin
 -----------------
 
-Additional topics? xxx
+Filip to prepare a short survey for all participants to ask
+about issues, gaps etc of Modelica.
 
-Leaders? xxx
+All: Prepare a few slides or a document as a discussion basis
+for the items at https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda#wp-11
 
-
-Use of top-level configuration block
-------------------------------------
-
-xxxx
+Michael to prepare google sheet for break out session.
+Coordinate with Filip regarding MPC overlap.
 
 New models
 ----------
 
-xxx
+See https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda#wp-11
+(boreholes, heat pumps, building controls).
 
 Library restructuring
 ---------------------
 
-xxx
+Discuss in Berlin.
 
 Open issues
 -----------
 
-xxx
+See https://github.com/ibpsa/modelica-ibpsa/issues
 
 
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
 
-1. Send suggestions about topics for the break-out group
-   for the Berlin meeting to Michael.
+All done.
