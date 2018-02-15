@@ -35,6 +35,7 @@ Agenda
 Participants
 ============
 
+*to be updated*
 - Filip Jorissen
 - Massimo Cimmino
 - Moritz Lauster
