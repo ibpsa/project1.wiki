@@ -35,7 +35,7 @@ Agenda
 Participants
 ============
 
-*to be updated*
+- Bram van der Heijde
 - Filip Jorissen
 - Massimo Cimmino
 - Moritz Lauster
@@ -47,12 +47,15 @@ Minutes
 License update
 --------------
 
-xxx
+License is put on a branch. Ideally wait with merging until MSL merges.
+
+IBPSA Board approved the following motion at yesterday's board meeting:
+IBPSA gives LBNL the permission to distribute the Modelica IBPSA Library, as part of the Modelica Buildings library with the paragraph "You are under..." removed.
 
 Modelica Questionnaire
 ----------------------
 
-xxxx
+Filip to present results at Berlin meeting.
 
 Topics for Berlin
 -----------------
@@ -70,7 +73,7 @@ See https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda#wp-1
 Library restructuring
 ---------------------
 
-xxx
+Demonstrated modelica-json parser. More discussion in Berlin.
 
 Open issues
 -----------
