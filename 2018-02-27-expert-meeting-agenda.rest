@@ -33,7 +33,7 @@ Tuesday, Feb. 27, 2018
 
 10:30 Continue with presentations (Room Ha 310)
 
-* WP 2.1 City Quarter Information Modeling (10 min, CvT)
+* WP 2.1 City Quarter Information Modeling (10 min, Darren)
 * WP 2.2 BIM (10 min, CvT)
 * WP 3.1 Application (10 min, TBD)
 * WP 3.1 District energy DESTEST (10 min, Dirk)
@@ -102,7 +102,7 @@ Location: As previous day.
 
 * WP 1.1 Modelica library for design and operation (MW)
 * WP 1.2 Model Predictive Control (Lieve)
-* WP 2.1 City Quarter Information Modeling (CvT)
+* WP 2.1 City Quarter Information Modeling (Darren)
 * WP 2.2 BIM (CvT)
 * WP 3.1 Application
 * WP 3.1 District energy DESTEST
