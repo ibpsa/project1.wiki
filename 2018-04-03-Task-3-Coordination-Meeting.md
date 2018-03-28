@@ -3,8 +3,8 @@ Task 3 Coordination Meeting
 
 Date: April 3, 2018, 5pm CET/German time (UTC+1)
 
-Purpose of this meeting
------------------------
+Agenda
+------
 
 * ...
 
