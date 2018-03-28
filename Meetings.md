@@ -24,7 +24,7 @@ Workshops
 
 Coordination Meetings
 =====================
-
+* `WP3 Coordination meeting, Apr. 3, 2018 <2018-04-03-Task-3-Coordination-Meeting>`_
 * `Modelica library development, Feb. 16, 2018 <2018-02-16-library-development>`_
 * `WP2 Meeting, Feb. 8, 2018 <2018-02-08-Task-2-Coordination-Meeting>`_
 * `Modelica library development, Jan. 30, 2018 <2018-01-30-library-development>`_
