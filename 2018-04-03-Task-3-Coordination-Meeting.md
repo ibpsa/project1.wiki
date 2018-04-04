@@ -67,7 +67,7 @@ Documents discussed by Ina can be found [here](https://github.com/ibpsa/project1
    * U values
 * Standard occupant *ISO13790*
 * Then simulate
-* More info in SimpleDistrict.teaserXML
+* More info (such as all building elements, their layers and materials + day zone and night zone) in SimpleDistrict.teaserXML
    * **View in NotepadXML**
 * **Who** will model the heat demand from a building perspective?
    * Alessandro (Buildings/IBPSA)
