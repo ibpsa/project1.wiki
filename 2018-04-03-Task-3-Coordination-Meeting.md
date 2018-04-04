@@ -2,6 +2,23 @@
 
 Date: April 3, 2018, 5pm CET/German time (UTC+1)
 
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Task 3 Coordination Meeting](#task-3-coordination-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+		- [Present](#present)
+		- [Building perspective](#building-perspective)
+			- [Simulation and data format](#simulation-and-data-format)
+			- [Result format](#result-format)
+		- [Network layout](#network-layout)
+		- [Heat pump model calibration](#heat-pump-model-calibration)
+		- [Varia](#varia)
+		- [Next meeting](#next-meeting)
+
+<!-- /TOC -->
+
 ## Agenda
 
 * Building perspective: Presentation of first draft of common exercise document which focuses on the buildings (by Ina)
