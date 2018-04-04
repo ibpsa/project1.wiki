@@ -37,6 +37,8 @@ Alessandro, Annelies, Ina, Artem, Christoph, Konstantin, Dirk, Felix, Bram (note
 
 ### Building perspective
 
+Documents discussed by Ina can be found [here](https://github.com/ibpsa/project1/tree/master/wp_3_2_destest).
+
 #### Simulation and data format
 
 * Buildings in SketchUp and extracted CityGML model (using FME)
