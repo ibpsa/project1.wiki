@@ -24,15 +24,20 @@ Workshops
 
 Coordination Meetings
 =====================
+
+
+* `WP 1.1 Modelica library development, June 14, 2018 <2018-06-14-library-development>`_
+* `WP 1.1 Modelica library development, June 1, 2018 <2018-06-01-library-development>`_
+* `WP 1.1 Modelica library development, April 26, 2018 <2018-04-26-library-development>`_
 * `WP1.2 BOPTEST Toolchain Working Group Meeting, Apr. 11, 2018 <2018-04-11-WP1.2-BOPTEST-Toolchain-Working-Group>`_
 * `WP3 Coordination meeting, Apr. 3, 2018 <2018-04-03-Task-3-Coordination-Meeting>`_
-* `Modelica library development, Feb. 16, 2018 <2018-02-16-library-development>`_
+* `WP 1.1 Modelica library development, Feb. 16, 2018 <2018-02-16-library-development>`_
 * `WP2 Meeting, Feb. 8, 2018 <2018-02-08-Task-2-Coordination-Meeting>`_
-* `Modelica library development, Jan. 30, 2018 <2018-01-30-library-development>`_
+* `WP 1.1 Modelica library development, Jan. 30, 2018 <2018-01-30-library-development>`_
 * `WP2 Meeting, Jan. 10, 2018 <2018-01-10-Task-2-Coordination-Meeting>`_
 * `WP2 Meeting, Nov. 21, 2017 <2017-11-21-Task-2-Coordination-Meeting>`_
 * `WP leaders for organization of expert meeting, Nov. 13, 2017 <2017-11-13-wp-leaders>`_
-* `Modelica library development, Nov. 3, 2017 <2017-11-03-library-development>`_
+* `WP 1.1 Modelica library development, Nov. 3, 2017 <2017-11-03-library-development>`_
 * `WP3 Meeting, Oct. 16, 2017 <2017-10-16-WP3>`_
-* `Modelica library development, Oct. 5, 2017 <2017-10-05-library-development>`_
-* `Modelica library development, May 30, 2017 <2017-05-30-library-development>`_
+* `WP 1.1 Modelica library development, Oct. 5, 2017 <2017-10-05-library-development>`_
+* `WP 1.1 Modelica library development, May 30, 2017 <2017-05-30-library-development>`_
