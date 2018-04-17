@@ -1,6 +1,7 @@
 Expert Meetings
 ===============
 
+* 2nd expert meeting, Oct. 1 and 2, 2018, in or around Paris, France, organized by ENGIE Lab, Valentin Gavan
 * 1st expert meeting, Feb. 27 and 28, 2018 in Berlin, hosted by Christoph Nytsch-Geusen
 
   * `Agenda <2018-02-27-expert-meeting-agenda>`_
@@ -10,7 +11,6 @@ Expert Meetings
 
 Future expert meetings are intended
 
-* Sep/Oct 2018, in Paris, France, organized by ENGIE, Valentin Gavan and
 * Feb/Mar 2019, in Aachen, Germany, organized by RWTH Aachen, Christoph van Treeck (confirmed).
 
 
