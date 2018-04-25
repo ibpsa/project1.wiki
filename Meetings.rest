@@ -24,7 +24,7 @@ Workshops
 
 Coordination Meetings
 =====================
-
+* `WP1.2 BOPTEST Toolchain Working Group Meeting, May. 09, 2018 <2018-05-09-WP1.2-BOPTEST-Toolchain-Working-Group>`_
 * `WP 1.1 Modelica library development, June 14, 2018 <2018-06-14-library-development>`_
 * `WP 1.1 Modelica library development, June 1, 2018 <2018-06-01-library-development>`_
 * `WP3 Application Coordination meeting, May 16, 2018 <2018-05-16-Task-3-Coordination-Meeting>`_
