@@ -30,7 +30,15 @@ Agenda
 Participants
 ============
 
-xxxx
+| Massimo Cimmino
+| Bram van der Heijde
+| Sen Huang
+| Moritz Lauster
+| Filip Jorissen
+| Damien Picard
+| Matthis Thorade
+| Christian Vering
+| Michael Wetter
 
 Minutes
 =======
@@ -43,29 +51,54 @@ See https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda#wp-1
 Borefield (Secondary fluid media package)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-xxxx
+Media package has been implemented, similar to Media.Water.
+Temperature is constant to compute properties.
+
+Massimo to work towards a pull request for first media, then implement the other antifreeze.
+Top-level package should be renamed, maybe to `IBPSA.Media.AntiFreeze`.
+
+Ground heat transfer ready in Modelica, but need to be integrated with borehole.
+
+Damien currently simplifies/cleans model from IDEAS.
 
 
 Overwriting of control signals
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-xxxx
+Sen presents architecture of Volttron communication.
+Uses value and priority to overwrite signals, restored if value is none.
+
+Design is such that overwrite is optional.
+Modelica has socket client.
+
+We will also need to address how to use the overwrite in simulation as opposed
+to real-time mode. Maybe the server could announce when it sends next time an
+overwrite to reduce the number of sampling times?
+
+For final implementation, the communication may be done with a C implementation,
+maybe using code from device driver library.
+If Python is needed for official release, Michael can make a pull request
+that moves Buildings.Utilities.IO.Python27 to IBPSA. For now, let's wait
+to see if final implementation will be in C (preferred), and make
+prototype implementation as part of the Buildings library.
 
 
 DHC substations
 ^^^^^^^^^^^^^^^
 
-xxxx
+No discussion.
+
 
 Heat pumps
 ^^^^^^^^^^
 
+Christian is working on moving boundary approach.
 
 
 Library restructuring
 ---------------------
 
-xxx
+No discussion.
 
 Open issues
 -----------
