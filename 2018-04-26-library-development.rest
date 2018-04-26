@@ -40,8 +40,8 @@ New models
 
 See https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda#wp-11
 
-Borefield
-^^^^^^^^^
+Borefield (Secondary fluid media package)
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
 xxxx
 
