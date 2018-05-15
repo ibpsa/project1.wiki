@@ -6,7 +6,15 @@ Date: May 16, 2018, 10am Brussels time (UTC+2)
 
 ## Agenda
 
-TBD
+* Progress on the system perspective (Felix)
+* Progress on the building perspective (Ina)
+   * Work done by Alessandro (Alessandro)
+   * Work done by Konstantin (Konstantin)
+   * Work done by other people?
+* Definition of key performance indicators
+* Next steps and commitments
+* Next meeting
+
 
 ## Meeting information
 
