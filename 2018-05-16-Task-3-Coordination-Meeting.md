@@ -4,6 +4,12 @@ Date: May 16, 2018, 10am Brussels time (UTC+2)
 
 <!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
 
+- [Task 3 Coordination Meeting](#task-3-coordination-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+
+<!-- /TOC -->
 ## Agenda
 
 * Progress on the system perspective (Felix)
