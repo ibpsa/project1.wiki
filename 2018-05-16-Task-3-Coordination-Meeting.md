@@ -50,7 +50,7 @@ Michael Mans, Christoph Stettler
 
 - Work done by Alessandro (Alessandro)
    - Alessandro presents his results
-   - There are some slight differences between IDEAS and Allessandro's model:
+   - There are some slight differences between IDEAS and Alessandro's model:
       - T day and night zone, QHeating
       - Some differences in dynamics; IDEAS has slower dynamics for day zone
       - Night zone dynamics are okay. 
@@ -62,10 +62,9 @@ Michael Mans, Christoph Stettler
    - Konstantin will get results beginning of next month
    - Issue with TEASER: linux problem ==> Make an issue on 
    https://github.com/RWTH-EBC/TEASER
-- Dirk introduces Ilaria (stays at KULeuven Building Physics section)
+- Dirk introduces Ilaria (resaerch stay at KULeuven Building Physics section)
    - She will model heat demand with IDEAS library
    - Is it possible to have something beginning of June? OK
-      - Also focus on some clustering
 - **Action** Separate meeting for the building modelling subgroup 
 (Ina sets up doodle, see below)
    - Don't give up on two-zone model too soon
@@ -91,7 +90,7 @@ Michael Mans, Christoph Stettler
    - Supply and return are included in a single connection
 - Node data contains locations and peak power from Ina's simulation
 - Pipe data contains the chosen pipes with insulation thickness, length, 
-connected nodes, total pressure loss (not Pa/m, but Pa), k values. 
+connected nodes, total pressure loss (not Pa/m, but Pa), k values (lambda-values, not U-values). 
 - Dimensioning of network is automated using this script
    - Only if peak loads coincide, but implementation for simultaneity factor is 
    possible
@@ -128,5 +127,5 @@ network using Felix's design tool.
 ### Doodles for next meetings
 
 * Building heat demand subgroup: https://doodle.com/poll/d8anbsg2zii59hyh 
-* Network modelling subgroup
-* Next coordination meeting
+* Network modelling subgroup: 
+* Next coordination meeting: 
