@@ -49,7 +49,7 @@ Michael Mans, Christoph Stettler
 ### Progress on the building perspective
 
 - Work done by Alessandro (Alessandro)
-   - Allessandro presents his results
+   - Alessandro presents his results
    - There are some slight differences between IDEAS and Allessandro's model:
       - T day and night zone, QHeating
       - Some differences in dynamics; IDEAS has slower dynamics for day zone
