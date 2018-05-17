@@ -127,5 +127,5 @@ network using Felix's design tool.
 ### Doodles for next meetings
 
 * Building heat demand subgroup: https://doodle.com/poll/d8anbsg2zii59hyh 
-* Network modelling subgroup: 
-* Next coordination meeting: 
+* Network modelling subgroup: https://doodle.com/poll/rq8keisx8qz3y7v7
+* Next coordination meeting: https://doodle.com/poll/3t4iq5kksdnxqe98
