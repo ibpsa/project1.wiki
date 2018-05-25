@@ -8,6 +8,15 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 	- [Agenda](#agenda)
 	- [Meeting information](#meeting-information)
 	- [Minutes](#minutes)
+		- [Doodles for next meetings](#doodles-for-next-meetings)
+- [Network modelling subgroup meeting](#network-modelling-subgroup-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+- [Building modelling subgroup meeting](#building-modelling-subgroup-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
 
 <!-- /TOC -->
 ## Agenda
@@ -15,7 +24,7 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 * Progress of Building modelling subgroup
 * Progress of Network modelling subgroup
 * Discuss links and needed steps
-* ... 
+* ...
 
 
 ## Meeting information
@@ -23,7 +32,7 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 * [Join Skype Meeting](https://meet.kuleuven.be/bram.vanderheijde/521L40HK)      
 * Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/bram.vanderheijde/521L40HK?sl=1)
 * Join by phone
-   * +3216379898 (Heverlee)                   Dutch (Netherlands) 
+   * +3216379898 (Heverlee)                   Dutch (Netherlands)
    * +3216379897 (Heverlee)                   English (United States)  
 * [Find a local number](https://lyncdialin.kuleuven.be/)
 * Conference ID: 5742377
@@ -35,3 +44,30 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 
 ### Doodles for next meetings
 
+
+# Network modelling subgroup meeting
+
+## Agenda
+* Boundary conditions and assumptions
+* Key Performance Indicators
+* ...
+
+## Meeting information
+
+* [Join Skype Meeting](https://meet.kuleuven.be/bram.vanderheijde/MC4BPBG6)      
+* Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/bram.vanderheijde/MC4BPBG6?sl=1)
+* Join by phone
+   * +3216379898 (Heverlee)                   Dutch (Netherlands)
+   * +3216379897 (Heverlee)                   English (United States)  
+* [Find a local number](https://lyncdialin.kuleuven.be/)
+* Conference ID: 297816
+
+## Minutes
+
+# Building modelling subgroup meeting 
+
+## Agenda
+
+## Meeting information
+
+## Minutes
