@@ -22,7 +22,7 @@ Or Telephone:
 Agenda
 ------
 
-1. New models
+1. New models: new borefield model (see https://github.com/ibpsa/modelica-ibpsa/tree/issue422b_borefield)
 2. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
 3. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
@@ -40,9 +40,8 @@ New models
 
 See https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda#wp-11
 
-Borefield (Secondary fluid media package)
+Borefield (New implementation of model)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-
 xxx
 
 Overwriting of control signals
