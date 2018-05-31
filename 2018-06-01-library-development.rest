@@ -22,9 +22,10 @@ Or Telephone:
 Agenda
 ------
 
-1. New models: new borefield model (see https://github.com/ibpsa/modelica-ibpsa/tree/issue422b_borefield)
-2. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-3. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
+1. New borefield model. See https://github.com/ibpsa/modelica-ibpsa/tree/issue422b_borefield)
+2. Block to overwrite and to send control signals via web request. See https://github.com/ibpsa/modelica-ibpsa/issues/926
+3. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
+4. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
 
 Participants
