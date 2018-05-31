@@ -22,10 +22,11 @@ Or Telephone:
 Agenda
 ------
 
-1. New borefield model. See https://github.com/ibpsa/modelica-ibpsa/tree/issue422b_borefield)
-2. Block to overwrite and to send control signals via web request. See https://github.com/ibpsa/modelica-ibpsa/issues/926
-3. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-4. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
+1. Glycol concentration is mass fraction. Is this customary, or should volume fraction be used?
+2. New borefield model. See https://github.com/ibpsa/modelica-ibpsa/tree/issue422b_borefield)
+3. Block to overwrite and to send control signals via web request. See https://github.com/ibpsa/modelica-ibpsa/issues/926
+4. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
+5. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
 
 Participants
