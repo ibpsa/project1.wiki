@@ -52,12 +52,12 @@ xxx
 Overwriting of control signals
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-xxx.
+xxx
 
 DHC substations
 ^^^^^^^^^^^^^^^
 
-xxx.
+xxx
 
 Heat pumps
 ^^^^^^^^^^
