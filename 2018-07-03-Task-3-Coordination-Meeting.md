@@ -125,7 +125,18 @@ Konstantin Filonenco, Felix Bünning, Michael Mans, Annelies Vandermeulen (notes
 # Building modelling subgroup meeting
 
 ## Agenda
+* Different modelling approaches for the building models
+* Next steps in the building model
+* ...
 
 ## Meeting information
+
+* [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/7L0Y3Z5R)      
+* Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/ina.dejaeger/7L0Y3Z5R?sl=1)
+* Join by phone
+   * +3216379898 (Heverlee)                   Dutch (Netherlands)
+   * +3216379897 (Heverlee)                   English (United States)  
+* [Find a local number](https://lyncdialin.kuleuven.be/)
+* Conference ID: 5935788
 
 ## Minutes
