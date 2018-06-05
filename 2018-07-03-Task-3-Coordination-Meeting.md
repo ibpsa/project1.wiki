@@ -111,7 +111,7 @@ Konstantin Filonenco, Felix Bünning, Michael Mans, Annelies Vandermeulen (notes
 - Making network model
 - Split in two parts:
 	- Network side: Felix, Michael, (Konstantin)
-- Consumer/control side: Bram, Annelies
+	- Consumer/control side: Bram, Annelies
 - Coordination through Github, no meeting planned until coordination meeting unless something interesting pops up
 
 ### Varia
