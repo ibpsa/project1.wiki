@@ -25,8 +25,11 @@ Agenda
 1. Glycol concentration is mass fraction. Is this customary, should volume fraction be used, what uses EnergyPlus?
 2. New borefield model. See https://github.com/ibpsa/modelica-ibpsa/tree/issue422b_borefield
 3. Block to overwrite and to send control signals via web request. See https://github.com/ibpsa/modelica-ibpsa/issues/926
-4. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-5. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
+4. Update to Dymola 2019
+5. Dirk Zimmer's paper "Robust modeling of directed thermofluid flows in complex networks", page 39 at https://www.modelica.org/events/modelica2018japan/conference-proceedings/modelica-final-proceedings-2018-Japan.pdf
+6. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
+7. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
+
 
 
 Participants
@@ -61,6 +64,16 @@ xxx
 
 Heat pumps
 ^^^^^^^^^^
+
+xxx
+
+Dymola 2019
+-----------
+
+xxx
+
+Dirk Zimmer's paper
+-------------------
 
 xxx
 
