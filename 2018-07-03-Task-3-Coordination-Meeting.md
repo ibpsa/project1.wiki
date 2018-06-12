@@ -23,6 +23,8 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 	- [Agenda](#agenda)
 	- [Meeting information](#meeting-information)
 	- [Minutes](#minutes)
+***
+
 
 <!-- /TOC -->
 ## Agenda
@@ -127,7 +129,7 @@ Konstantin Filonenco, Felix Bünning, Michael Mans, Annelies Vandermeulen (notes
 ## Agenda
 * Different modelling approaches for the building models
 * Next steps in the building model
-* ...
+* Division of work
 
 ## Meeting information
 
@@ -140,3 +142,57 @@ Konstantin Filonenco, Felix Bünning, Michael Mans, Annelies Vandermeulen (notes
 * Conference ID: 5935788
 
 ## Minutes
+
+IBPSA WP3: Building modelling
+Meeting minutes – 11/06/2018
+
+### Present
+Alessandro Maccarini, Konstantin Filonenco (notes), Michael Mans, Ilaria Vigna, Ina De Jaeger
+
+### Progress on the tasks
+Ina and Alessandro manually created a two-zone single family dwelling model in IDEAS and Buildings, but they do not agree as good as BEST TEST models. Konstantin started modeling in AixLib. 
+
+### Activities before the coordination meeting:
+ 
+1.	Side activities to cover previous goals: Michael will help Konstantin with AixLib. Ina: we want to see what are the differences between the models, Alessandro: we still have discrepancies with Buildings compared to IDEAS. Therefore, Ina and Alessandro modelled a simpler version of the house to see where these deviations come from. He will make an even simpler model both in Buildings and IDEAS himself as a final check. 
+2.	New goals: new models both on component (buildings) and system (network topology) levels.
+
+### Discussions
+1. Buildings (in general, which types of buildings to include)
+
+    Alessandro: (a) Different typologies are important, (b) Stick to 1 or 2 zone to use with existing TEASER code, (c) No air exchange between the zones, just heat transfer
+
+    Michael: (a) More zones and gains are too early, (b) Made first steps in multiple thermal zones coupling in TEASER, but still on the way, (c) We can integrate and investigate 1 zone model. It is fine for DESTEST, (d) Good to compare TEASER approaches: use branches with Ina’s code to contribute
+
+   Ina: (a) Can be challenging to include office before we finish with residential, (b) 2 zone are good for now, because we have TEASER code for it, (c) by using 1 zone, we would possibly miss important details, should not make so simple, (d) Maybe share the code to contribute to official TEASER version with the 2 zone model after discussing with supervisors
+
+2. Archetypes
+
+    (a) other single-family dwellings of other types: semi-detached dwelling, terraced dwelling (node aggregation to combine loads for fx four dwelling), Ina
+
+    (b) Case studies TEASER with AixLib are rather advanced: Office - 7 zones. Institute lab zone with an air handling unit - simulation becomes more complex (motivation: investigation of the research center near Aachen - study on area friction, archetypes), Michael
+
+    (c) TEASER has a development branch with TABULA integrated into TEASER. When we agree on topology, we will have opportunity to integrate any TABULA data in TEASER. Belgium archetypes (Ina: 80s, rather high thermal heating load building) can be a testing material, then probably better go to Germany (as this is standard in TEASER) and more modern case studies (4th generation thermal networks). Michael
+
+    (d) How is TABULA implemented in TEASER? TABULA can go slightly beyond just U-values: Recalculation of layer thickness based on U values and layer material (not all of it is available in TABULA, therefore, some assumptions are made: brick thickness which is always the same). Certain steps are automated, others must be supervised for TABULA/TEASER, Michael
+
+    (f) Ilaria: apartment blocks
+
+3. Topology: Coupling with the district network model 
+
+    a) We should firmly establish topology (also with network group), to use for different archetypes, Michael
+    b) Mix with other archetypes: for now only one building -> replace one node by one office building for instance, Ina
+    c) Step by step replace thermal loads in each of the 16 fixed nodes, Ina
+    d) Make possible transformation to all used libraries via TEASER, Ina
+    e) Aggregate nodes of different dwellings into 1 (for now), so we keep the 16 nodes, but only change gradually the heat load
+
+### Actions
+1.	Alessandro models an office building (TEASER example?)
+2.	Ina: integrate other typologies of single-family dwellings in automated TEASER process (ensembles of different buildings we can choose from, including terraced, semi-detached and detached buildings)
+3.	Ilaria proceeds with apartment block (now apartment with 2 zones)
+4.	Konstantin proceeds with AixLib model of a single zone and manual network model (Michael)
+5.	Alessandro is going to visit Aachen to make a TEASER implementation of Danish TABULA together with Peter. Michael invited others as well =)
+6.	Alessandro will send the climate file in MOS-format and Ina will commit it to github
+
+### Deadline 
+Discuss with whole group on Coordination meeting when to plan the next subgroup meeting. We like the current setup (of network subgroup and building subgroup) very much.> 
