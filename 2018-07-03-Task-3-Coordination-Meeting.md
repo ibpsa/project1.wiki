@@ -23,8 +23,12 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 	- [Agenda](#agenda)
 	- [Meeting information](#meeting-information)
 	- [Minutes](#minutes)
-***
-
+		- [Present](#present)
+		- [Progress on the tasks](#progress-on-the-tasks)
+		- [Activities before the coordination meeting:](#activities-before-the-coordination-meeting)
+		- [Discussions](#discussions)
+		- [Actions](#actions)
+		- [Deadline](#deadline)
 
 <!-- /TOC -->
 ## Agenda
@@ -150,11 +154,11 @@ Meeting minutes – 11/06/2018
 Alessandro Maccarini, Konstantin Filonenco (notes), Michael Mans, Ilaria Vigna, Ina De Jaeger
 
 ### Progress on the tasks
-Ina and Alessandro manually created a two-zone single family dwelling model in IDEAS and Buildings, but they do not agree as good as BEST TEST models. Konstantin started modeling in AixLib. 
+Ina and Alessandro manually created a two-zone single family dwelling model in IDEAS and Buildings, but they do not agree as good as BEST TEST models. Konstantin started modeling in AixLib.
 
 ### Activities before the coordination meeting:
- 
-1.	Side activities to cover previous goals: Michael will help Konstantin with AixLib. Ina: we want to see what are the differences between the models, Alessandro: we still have discrepancies with Buildings compared to IDEAS. Therefore, Ina and Alessandro modelled a simpler version of the house to see where these deviations come from. He will make an even simpler model both in Buildings and IDEAS himself as a final check. 
+
+1.	Side activities to cover previous goals: Michael will help Konstantin with AixLib. Ina: we want to see what are the differences between the models, Alessandro: we still have discrepancies with Buildings compared to IDEAS. Therefore, Ina and Alessandro modelled a simpler version of the house to see where these deviations come from. He will make an even simpler model both in Buildings and IDEAS himself as a final check.
 2.	New goals: new models both on component (buildings) and system (network topology) levels.
 
 ### Discussions
@@ -178,7 +182,7 @@ Ina and Alessandro manually created a two-zone single family dwelling model in I
 
     (f) Ilaria: apartment blocks
 
-3. Topology: Coupling with the district network model 
+3. Topology: Coupling with the district network model
 
     a) We should firmly establish topology (also with network group), to use for different archetypes, Michael
     b) Mix with other archetypes: for now only one building -> replace one node by one office building for instance, Ina
@@ -194,5 +198,5 @@ Ina and Alessandro manually created a two-zone single family dwelling model in I
 5.	Alessandro is going to visit Aachen to make a TEASER implementation of Danish TABULA together with Peter. Michael invited others as well =)
 6.	Alessandro will send the climate file in MOS-format and Ina will commit it to github
 
-### Deadline 
-Discuss with whole group on Coordination meeting when to plan the next subgroup meeting. We like the current setup (of network subgroup and building subgroup) very much.> 
+### Deadline
+Discuss with whole group on Coordination meeting when to plan the next subgroup meeting. We like the current setup (of network subgroup and building subgroup) very much.>
