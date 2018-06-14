@@ -39,7 +39,13 @@ xxx
 Minutes
 =======
 
-xxx
+EnergyPlus uses mass fraction for antifreeze.
+
+Release
+-------
+
+Make 2.0.0 release, and after the non-backward compatible changes are merged, we can do another release
+when needed by IDEAS or AixLib.
 
 New models
 ----------
