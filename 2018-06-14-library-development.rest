@@ -34,12 +34,17 @@ Agenda
 Participants
 ============
 
-xxx
+| Massimo Cimmino
+| Bram van der Heijde
+| Filip Jorissen
+| Moritz Lauster
+| Damien Picard
+| Christian Vering
+| Michael Wetter
 
 Minutes
 =======
 
-EnergyPlus uses mass fraction for antifreeze.
 
 Release
 -------
@@ -52,40 +57,56 @@ New models
 
 See also https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda#wp-11
 
+Antifreeze
+----------
+
+EnergyPlus uses mass fraction for antifreeze, hence no change is needed to the
+current implementation of the antifreeze.
+
+
 Borefield (New implementation of model)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-xxx
+Close agreement between analytical solution and FD for radial heat conduction.
+MPC requires to update the soil temperatures near the borehole, which may be obtained
+from the analytical solution.
+Needs further discussion about how to update temperature near borehole for MPC
+in order to have a correct computation.
 
 Overwriting of control signals
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-xxx
-
-DHC substations
-^^^^^^^^^^^^^^^
-
-xxx
-
-Heat pumps
-^^^^^^^^^^
-
-xxx
+No discussion, awaiting for pull request to further review.
 
 Dymola 2019
 -----------
 
-xxx
+Michael to update the reference results for Dymola 2019.
+Plan is to do it next week.
+
+DHC substations
+^^^^^^^^^^^^^^^
+
+No discussion.
+
+Heat pumps
+^^^^^^^^^^
+
+No discussion.
 
 Dirk Zimmer's paper
 -------------------
 
-xxx
+Michael presented initial implementation.
+Source and sink are now two different models.
+Need to understand if or when oscillations can occur.
+The fast dynamics are not good if models are used with MPC.
+This needs further analysis.
 
 Library restructuring
 ---------------------
 
-xxx
+No discussion.
 
 Open issues
 -----------
@@ -96,10 +117,11 @@ See https://github.com/ibpsa/modelica-ibpsa/issues
 New action items
 ================
 
-xxx
+Michael to make release 2.0.0.
+
+Michael to update reference results for Dymola 2019.
 
 Previous action items
 =====================
 
-Michael to check with E+ team whether refrigerant concentration is
-mass or volume fraction.
+None.
