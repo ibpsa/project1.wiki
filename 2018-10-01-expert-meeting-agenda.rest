@@ -1,0 +1,115 @@
+Agenda
+======
+
+Location:
+
+|  ENGIE Lab CRIGEN
+|  361, avenue du Président Wilson
+|  93210 Saint-Denis La Plaine
+|  `Google map <https://www.google.com/maps/place/361+Avenue+du+Pr%C3%A9sident+Wilson,+93200+Saint-Denis,+France/@48.9217966,2.3489685,16z/data=!4m5!3m4!1s0x47e66eba3ad66799:0x77a05ffa326eb64a!8m2!3d48.9234177!4d2.3535392>`_
+
+
+Registration at **xxx**
+
+---------------------------------
+
+Monday, October 1, 2018
+-----------------------
+
+8:30 Welcome coffee.
+
+9:00 Brief overview (MW and CvT)
+
+9:20 Introduction of participants (all, 20 min)
+
+9:40 Presentations from activities, recent work, update to work plans, list of institutes who committed to contribute
+
+  Slides posted at https://github.com/ibpsa/project1/tree/master/meetings/2018-10-01-expert-meeting-paris
+
+* WP 1.1 Modelica library for design and operation (10 min, MW)
+* WP 1.2 Model Predictive Control (10 min, Lieve)
+* WP 1.2 BOPTEST (10 min, David Blum)
+
+10:10 Coffee Break (30 min)
+
+10:40 Continue with presentations
+
+* WP 2.1 City Quarter Information Modeling (10 min, Darren)
+* WP 2.2 BIM (10 min, CvT)
+* WP 3.1 Application (10 min, TBD)
+* WP 3.1 District energy DESTEST (10 min, Dirk)
+
+11:20 Plenary discussion about the above presentations (50 min).
+
+* Dissemination
+* Overlap and synergies
+
+12:30 Lunch
+
+13:30 Project 1 publications (30 min)
+
+* Upcoming conferences
+ * `American Modelica Conference 2018 <https://www.eventbrite.com/e/the-american-modelica-conference-2018-tickets-39188362447>`_
+ * BS'19 - Project 1 track
+* Joint paper web site and process for adding papers.
+* Text for `acknowledgement <Acknowledgement>`_ section.
+
+14:00 Organization of break-out groups (10 min)
+
+14:10 Break-out group session 1-1 (50 min)
+
+15:00 Coffee break (30 min)
+
+15:30 Continue break-out group session 1-2 (60 min)
+
+16:30 Keynote: TBD
+
+17:00 Adjourn
+
+xx:xx Meet for boat tour on Seine. Cost: Euro 60 in cash only at the boat, includes dinner.
+
+-------------------------------------------------------------------------------------------------------------
+
+Tuesday, October 2, 2018
+------------------------
+
+Location: As previous day.
+
+8:30 Welcome Coffee
+
+9:00 Organize breakout groups (10 min)
+
+9:10 Break-out groups 2-1 (65 min)
+
+10:15 Coffee break (30 min)
+
+10:45 Break-out groups 2-2 (75 min)
+
+12:00 Lunch
+
+13:00 Continue breakout groups (75 min)
+
+14:45 Coffee break (30 min)
+
+15:15 Breakout groups 2-3 (55 min)
+
+16:10 Summary and action items of break-out groups (each activity leader 5 min each)
+
+* WP 1.1 Modelica library for design and operation (MW)
+* WP 1.2 Model Predictive Control (Lieve)
+* WP 1.2 BOPTEST (David Blum)
+* WP 2.1 City Quarter Information Modeling (Darren)
+* WP 2.2 BIM (CvT)
+* WP 3.1 Application
+* WP 3.1 District energy DESTEST
+
+16:50 Closing remarks and next expert meeting (MW, CvT)
+
+17:00 Adjourn
+
+
+-------------------------------------------------------------------------------------------------------------
+
+The agenda for the break-out groups is at
+xxxx (to be developed)
+
