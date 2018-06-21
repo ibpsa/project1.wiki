@@ -20,9 +20,11 @@ Monday, October 1, 2018
 
 9:00 Brief overview (MW and CvT)
 
-9:20 Introduction of participants (all, 20 min)
+9:20 Welcome message from Director of Engie Lab.
 
-9:40 Presentations from activities, recent work, update to work plans, list of institutes who committed to contribute
+9:30 Introduction of participants (all, 20 min)
+
+9:50 Presentations from activities, recent work, update to work plans, list of institutes who committed to contribute
 
   Slides posted at https://github.com/ibpsa/project1/tree/master/meetings/2018-10-01-expert-meeting-paris
 
@@ -30,16 +32,16 @@ Monday, October 1, 2018
 * WP 1.2 Model Predictive Control (10 min, Lieve)
 * WP 1.2 BOPTEST (10 min, David Blum)
 
-10:10 Coffee Break (30 min)
+10:20 Coffee Break (30 min)
 
-10:40 Continue with presentations
+10:50 Continue with presentations
 
 * WP 2.1 City Quarter Information Modeling (10 min, Darren)
 * WP 2.2 BIM (10 min, CvT)
 * WP 3.1 Application (10 min, TBD)
 * WP 3.1 District energy DESTEST (10 min, Dirk)
 
-11:20 Plenary discussion about the above presentations (50 min).
+11:30 Plenary discussion about the above presentations (60 min).
 
 * Dissemination
 * Overlap and synergies
