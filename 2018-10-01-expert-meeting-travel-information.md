@@ -1,5 +1,3 @@
-# **DRAFT**
-
 # Travel information for Expert Meeting in Paris
 
 Below are suggested hotels. Please make your own reservation. No hotel rooms have been reserved for the meeting.
