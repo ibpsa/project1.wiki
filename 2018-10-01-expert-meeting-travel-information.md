@@ -12,6 +12,8 @@ The meeting will take place October 1 and 2, 2018, from 9:00 to 17:00 at
 
 [Google map](https://www.google.com/maps/place/361+Avenue+du+Pr%C3%A9sident+Wilson,+93200+Saint-Denis,+France/@48.9217966,2.3489685,16z/data=!4m5!3m4!1s0x47e66eba3ad66799:0x77a05ffa326eb64a!8m2!3d48.9234177!4d2.3535392)
 
+[Registration](https://docs.google.com/forms/d/e/1FAIpQLSdbU_exOpkahAPaq3r4xnKYy6L4r7CEqSLtqp-BFh3-E2naGw/viewform>). *Registration deadline is August 15, 2018*.
+
 ## Suggested Hotels in Saint Denis City
 
 These hotels are at 10 min walking distance to the IBPSA Project 1 meeting place:
