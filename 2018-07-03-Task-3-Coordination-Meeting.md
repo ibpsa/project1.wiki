@@ -8,6 +8,10 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 	- [Agenda](#agenda)
 	- [Meeting information](#meeting-information)
 	- [Minutes](#minutes)
+		- [Present](#present)
+		- [Building modelling subgroup](#building-modelling-subgroup)
+		- [Network modelling subgroup](#network-modelling-subgroup)
+		- [Actions](#actions)
 		- [Doodles for next meetings](#doodles-for-next-meetings)
 - [Network modelling subgroup meeting](#network-modelling-subgroup-meeting)
 	- [Agenda](#agenda)
@@ -36,7 +40,7 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 * Progress of Building modelling subgroup
 * Progress of Network modelling subgroup
 * Discuss links and needed steps
-* ...
+* Start preparing Paris meeting
 
 
 ## Meeting information
@@ -52,7 +56,57 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 
 ## Minutes
 
-...
+### Present
+
+**Present:** Felix Bünning, Ina De Jaeger, Ilaria Vigna, Alessandro Maccarini, Dirk Saelens, Bram van der Heijde (notes), Konstantin Filonenko
+
+**Excused:** Michael Mans, Peter Remmen, Artem Sortnikov, Christoph Stettler
+
+### Building modelling subgroup
+
+- Had a good meeting
+- Alessandro found **some differences** in DESTEST models, contacting Michael W and Filip J to check for solutions (buildings vs. IDEAS)
+	- Seems to be problem with window models
+	- South orientation could cause a problem? Incoming radiation is the same
+	- Check if solar radiation can also exit the building at the opposite side? For low azimuth
+- Next steps?
+	- Replace nodes one by one by a different heat demand profiles
+	- Different building **typologies** (apartment, office, combination of single family dwellings)
+	- Building description valid for TEASER as well as human-readable
+	- Peter and Michael will contribute with AixLib/TEASER models
+- Discussion
+	- How to make sure that there is enough variation?
+		- Vary building age, occupants, building typology
+	- Typically tertiary buildings have very sophisticated systems. How do these interact with the thermal grid? (instead of ideal heating)
+		- Keep simple for now (constant efficiency,...)
+	- Research plan/Roadmap?
+		- on longer term
+		- define **goals** for ourselves by Paris meeting, defined per subgroup
+	- What accuracy do we want?
+		- More than two zones? Non-ideal heating?
+		- How to determine accuracy?
+
+### Network modelling subgroup
+
+* Bram presented progress of group
+	- Subgroup meeting (see below): assumptions, aim and KPIs
+	- Consumer model
+	- Different approaches for network by Felix and Konstantin
+* Felix will adapt automatic dimensioning script considering different types of demand
+* Michael is going to implement uesmodels automatization
+* Validation?
+	- Konstantin needs better structured data in order to start validating
+	- Stochastic algorithm instead for heat pump model
+	- Discuss with Mathieu Schumann during Paris meeting?
+
+### Actions
+
+- Buildings: check discrepancies
+- Network: Compare different approaches numerically
+- Need another meeting before Paris meeting
+	- Think about free presentations
+- August: subgroup meetings
+- September: coordination meeting
 
 ### Doodles for next meetings
 
