@@ -109,6 +109,9 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 - September: coordination meeting
 
 ### Doodles for next meetings
+- Building modelling subgroup: https://doodle.com/poll/wftamx2rrank6gbw
+- Network modelling subgroup: 
+- Next coordination meeting: https://doodle.com/poll/mimb5bedbume3fzf
 
 
 # Network modelling subgroup meeting
