@@ -65,14 +65,14 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 ### Building modelling subgroup
 
 - Had a good meeting
-- Alessandro found **some differences** in DESTEST models, contacting Michael W and Filip J to check for solutions (buildings vs. IDEAS)
+- Alessandro found **some differences** between his model and Ina's model, although he ran some BESTEST cases for both Buildings library and IDEAS library and these are in good agreement, he contacted Michael W and Filip J to check for solutions (buildings vs. IDEAS)
 	- Seems to be problem with window models
-	- South orientation could cause a problem? Incoming radiation is the same
-	- Check if solar radiation can also exit the building at the opposite side? For low azimuth
+	- South orientation seems fine, but east and west orientations might cause the discrepancies? Incoming radiation is the same
+	- Check if solar radiation can also exit the building at the opposite side? For low azimuth (east and west)
 - Next steps?
 	- Replace nodes one by one by a different heat demand profiles
 	- Different building **typologies** (apartment, office, combination of single family dwellings)
-	- Building description valid for TEASER as well as human-readable
+	- Building description will be valid for TEASER as well as human-readable
 	- Peter and Michael will contribute with AixLib/TEASER models
 - Discussion
 	- How to make sure that there is enough variation?
@@ -84,7 +84,7 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 		- define **goals** for ourselves by Paris meeting, defined per subgroup
 	- What accuracy do we want?
 		- More than two zones? Non-ideal heating?
-		- How to determine accuracy?
+		- How to determine accuracy? > Compare multi-zone models to 2-zone models to 1-zone models
 
 ### Network modelling subgroup
 
@@ -101,7 +101,8 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 
 ### Actions
 
-- Buildings: check discrepancies
+- Buildings: check discrepancies + define other typologies
+	- Everyone proposes definition of certain type (will be discussed in next subgroup meeting), then others model this proposal + compare + send demand profile of this type to network group
 - Network: Compare different approaches numerically
 - Need another meeting before Paris meeting
 	- Think about free presentations
