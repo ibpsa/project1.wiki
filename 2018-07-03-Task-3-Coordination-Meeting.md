@@ -60,7 +60,7 @@ Date: July 3, 2018, 5pm Brussels time (UTC+2)
 
 **Present:** Felix Bünning, Ina De Jaeger, Ilaria Vigna, Alessandro Maccarini, Dirk Saelens, Bram van der Heijde (notes), Konstantin Filonenko
 
-**Excused:** Michael Mans, Peter Remmen, Artem Sortnikov, Christoph Stettler
+**Excused:** Michael Mans, Peter Remmen, Artem Sortnikov, Christoph Stettler, Annelies Vandermeulen
 
 ### Building modelling subgroup
 
