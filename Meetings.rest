@@ -31,7 +31,7 @@ Workshops
 
 Coordination Meetings
 =====================
-* https://github.com/ibpsa/project1/wiki/2018-09-05-Task-3-Coordination-Meeting[WP3 Application Coordination meeting, September 5, 2018]
+* WP3 Application Coordination meeting, September 5, 2018 [https://github.com/ibpsa/project1/wiki/2018-09-05-Task-3-Coordination-Meeting]
 * `WP 2.2 Meeting, July 10, 2018 <2018-07-10-Task-2.2-Coordination-Meeting>`_
 * `WP3 Application Coordination meeting, July 3, 2018 <2018-07-03-Task-3-Coordination-Meeting>`_
 * `WP 1.1 Modelica library development, June 14, 2018 <2018-06-14-library-development>`_
