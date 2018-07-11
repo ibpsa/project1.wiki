@@ -31,6 +31,7 @@ Workshops
 
 Coordination Meetings
 =====================
+* `WP 2.2 Meeting, July 10, 2018 <2018-07-10-Task-2.2-Coordination-Meeting>`_
 * `WP3 Application Coordination meeting, July 3, 2018 <2018-07-03-Task-3-Coordination-Meeting>`_
 * `WP 1.1 Modelica library development, June 14, 2018 <2018-06-14-library-development>`_
 * `WP1.2 BOPTEST Toolchain Working Group Meeting, June. 12, 2018 <2018-06-12-WP1.2-BOPTEST-Toolchain-Working-Group>`_
