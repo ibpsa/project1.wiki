@@ -257,4 +257,4 @@ Ina and Alessandro manually created a two-zone single family dwelling model in I
 6.	Alessandro will send the climate file in MOS-format and Ina will commit it to github
 
 ### Deadline
-Discuss with whole group on Coordination meeting when to plan the next subgroup meeting. We like the current setup (of network subgroup and building subgroup) very much.>
+Discuss with whole group on Coordination meeting when to plan the next subgroup meeting. We like the current setup (of network subgroup and building subgroup) very much.
