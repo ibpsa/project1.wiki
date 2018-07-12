@@ -1,3 +1,23 @@
+# Contents
+
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Contents](#contents)
+- [Task 3 Coordination Meeting](#task-3-coordination-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+- [Network modelling subgroup meeting](#network-modelling-subgroup-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+- [Building modelling subgroup meeting](#building-modelling-subgroup-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+
+<!-- /TOC -->
+
 # Task 3 Coordination Meeting
 
 Date: September 5, 2018, 5pm Brussels time (UTC+2)
@@ -14,7 +34,7 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 * [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/9C3FKPLW)      
 * Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/ina.dejaeger/9C3FKPLW?sl=1)
 * Join by phone
-   * +3216379898 (Heverlee)                   Dutch (Netherlands) 
+   * +3216379898 (Heverlee)                   Dutch (Netherlands)
    * +3216379897 (Heverlee)                   English (United States)  
 * [Find a local number](https://lyncdialin.kuleuven.be/)
 * Conference ID: 6780238
@@ -27,13 +47,24 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 
 ## Agenda
 
-* Coming soon
+* Discuss automatic model generation using uesgraphs
+* First comparison of simulation results
+* Discuss contribution to IBPSA Conference paper on DESTEST
+* ... (Feel free to suggest other agenda points)
 
 ## Meeting information
 
-* Coming soon
+* [Join Skype Meeting](https://meet.kuleuven.be/bram.vanderheijde/4YP1BV6T)      
+* Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/bram.vanderheijde/4YP1BV6T?sl=1)
+* Join by phone
+   * +3216379898 (Heverlee)                   Dutch (Netherlands)
+   * +3216379897 (Heverlee)                   English (United States)  
+* [Find a local number](https://lyncdialin.kuleuven.be/)
+* Conference ID: 9374583
 
 ## Minutes
+
+* ...
 
 
 # Building modelling subgroup meeting
