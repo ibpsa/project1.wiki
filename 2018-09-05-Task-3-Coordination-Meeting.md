@@ -40,7 +40,11 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 
 ## Agenda
 
-* Coming soon
+* Cause of the discrepancies? (Alessandro)
+* Report on proposals for other typologies
+* First draft of research plan
+* Suggestions for free presentations in Paris
+* Next steps
 
 ## Meeting information
 
