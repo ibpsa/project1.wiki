@@ -49,7 +49,9 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 
 * Discuss automatic model generation using uesgraphs
 * First comparison of simulation results
+* Discuss research plan
 * Discuss contribution to IBPSA Conference paper on DESTEST
+* Free presentations in Paris
 * ... (Feel free to suggest other agenda points)
 
 ## Meeting information
