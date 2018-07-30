@@ -212,7 +212,7 @@ Meeting minutes – 11/06/2018
 Alessandro Maccarini, Konstantin Filonenco (notes), Michael Mans, Ilaria Vigna, Ina De Jaeger
 
 ### Progress on the tasks
-Ina and Alessandro manually created a two-zone single family dwelling model in IDEAS and Buildings, but they do not agree as good as BEST TEST models. Konstantin started modeling in AixLib.
+Ina and Alessandro manually created a two-zone single family dwelling model in IDEAS and Buildings, but they do not agree as good as BESTEST models. Konstantin started modeling in AixLib.
 
 ### Activities before the coordination meeting:
 
