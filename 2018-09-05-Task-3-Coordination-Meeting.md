@@ -45,7 +45,7 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 
 # Network modelling subgroup meeting
 
-**Date:** 31st June 2018, 10:00 AM (UTC+2)
+**Date:** 31st July 2018, 10:00 AM (UTC+2)
 
 ## Agenda
 
