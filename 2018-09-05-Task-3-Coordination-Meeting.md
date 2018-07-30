@@ -72,6 +72,7 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 
 
 # Building modelling subgroup meeting
+Date: July 31, 2018, 5pm Brussels time (UTC+2)
 
 ## Agenda
 
