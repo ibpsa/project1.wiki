@@ -124,9 +124,10 @@ Date: July 31, 2018, 5pm Brussels time (UTC+2)
 **Present:** Alessandro Maccarini, Ilaria Vigna, Ina De Jaeger (notes), Michael Mans
 ### Discrepancies between IDEAS model (Ina) and Buildings model (Alessandro)
 * Alessandro
-			§ Talked to Michael and Filip, but did not yet come to a conclusion (holiday period!)
-			§ Issue on Github: 3 minutes delay between IDEAS and Buildings
-			§ Results are very similar in free-floating for 1 room with 1 window on the south. As soon as window is on other facades, discrepancies increase (so it must have something to do with the solar gains; maybe reflection on surfaces is different; also when the sun is entering and leaving the building?)
+	- Talked to Michael and Filip, but did not yet come to a conclusion (holiday period!)
+	- Issue on Github: 3 minutes delay between IDEAS and Buildings
+	- Results are very similar in free-floating for 1 room with 1 window on the south. As soon as window is on other facades, discrepancies increase (so it must have something to do with the solar gains; maybe reflection on surfaces is different; also when the sun is entering and leaving the building?)
+
 ### Progress on building typologies
 		○ Everyone updates the progress on their typology 
 		○ Everyone will put the demand profile in csv format on the github, once ready prepared a typology
