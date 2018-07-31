@@ -129,47 +129,47 @@ Date: July 31, 2018, 5pm Brussels time (UTC+2)
 	- Results are very similar in free-floating for 1 room with 1 window on the south. As soon as window is on other facades, discrepancies increase (so it must have something to do with the solar gains; maybe reflection on surfaces is different; also when the sun is entering and leaving the building?)
 
 ### Progress on building typologies
-		○ Everyone updates the progress on their typology 
-		○ Everyone will put the demand profile in csv format on the github, once ready prepared a typology
-		○ Everyone also intends to model the other typologies in their library to check the discrepancies
-		○ Michael: 
-			§ Multiple zones in TEASER are possible. However, the zones are decoupled (no thermal heat exchange, no infiltration air exchange)
-			§ Typologies in TEASER: office building and institute building
-		○ Alessandro:
-			§ Focused on an office building
-			§ The TEASER office building is a six zone model (50 percent is office, 25 percent is floor, …). We all agree that this is a good template, as it has different uses (office, storage, rest rooms, meeting rooms, …)
-			§ Looked up the report that is given as a reference for the office building, but it's in German
-			§ Michael: they indeed modelled this office building, according to the reference of the IWU (German institute for living and environment (?)). The IWU has investigated the non-residential building stock in Germany and has come up with this definition of an office building. In the IBPSA Project 1 (WP2), they are also working on renewing this study (and also including residential buildings?). So, we can collaborate on that point. Additionally, in TEASER, there is the typology of the institute buildings. To setup this typology, they performed a regression analysis of the 200 institute buildings of the Jülich campus, which resulted in the definition of the areas of the different zones. 
-			§ Ina: nice that it's not just one real building, but it's based on 200 buildings
-			§ Alessandro: Michael and his group performed a regression analysis, but it's based on data. Where does this data come from? Is the data only recorded for the purpose of building energy modelling or is it setup for another purpose? 
-			§ Michael: I can look up some additional information for the next meeting, but I thought they recorded the data because they wanted to get an idea about the general areas as well as the technical installations inside the buildings.
-			§ Ina: Alessandro, are you planning to model this office building in the Buildings library manually or to implement the automatic export from TEASER to the Buildings library?
-			§ Alessandro: Yes, it's the plan to model, but is it that straightforward to automate it? Ina thinks it is, but Michael raises the fact that it is easy for single-family dwellings, but it might not be for other types, such as offices (because of the air handling unit that is specific for AixLib). Alessandro and Michael will work on it together when Alessandro visits Aachen in September. 
-		○ Ilaria
-			§ Focused on an apartment building
-			§ Approach currently works for the building structure only, not yet for the heating system
-			§ Apartments are currently not thermally coupled (adiabatic walls between the apartments)
-			§ Apartment definition will make use of the typologies (construction layers and materials) of Italian TABULA project 
-			§ Work in progress for conference paper in December (BS2019)
-			§ Michael: apartments, that are not thermally coupled, are a huge drawback on apartment level, but he thinks the influence on building level or district level will be okay. So, if you want to compare the single-apartment heat demand, it will be a big influence (indicated by the user), on urban level: it might be okay. 
-				□ Ina: personal interest: I want to know what the influence is
-				□ Michael: very interesting, in his experience, the number of persons and the set-points are most important
-					® They investigated measured data in apartment blocks and they found that these are the largest drivers (it's actually really hard to do some correlations: between set point, air temperatures, and number of occupants)
-					® Michael will forward an article in German on this topic to Ina
-		○ Ina: 
-			§ Shifted to German materials
-			§ Modelled different ensemble of real buildings in Genk (Belgium)
-			§ 2 SD: Gustave Francotte straat 9-11 > OLD + Gierensstraat 49-51 > NEW
-			§ 2 SD + 1 T: Albert Forgeurstraat 8-10-12 > OLD
-			§ 2 SD +  2 T: Postwinningstraat 17-23 > NEW
-			§ 2 SD + 4 T: AugustCollonstraat 14-22 > OLD
-			§ Discussion of these ensembles actually coincided with the discussion on the work plan for the buildings
-			§ In short: single-family dwellings don't vary that much in geometry (net leased area is always between 100 and 200 m²), whereas it differs way more for office buildings (from 200 to 2000 m²). Therefore, we concluded that 1 terraced, 1 semi-detached and 1 detached single-family dwelling should suffice
+* Everyone updates the progress on their typology 
+* Everyone will put the demand profile in csv format on the github, once ready prepared a typology
+* Everyone also intends to model the other typologies in their library to check the discrepancies
+* Michael: 
+	- Multiple zones in TEASER are possible. However, the zones are decoupled (no thermal heat exchange, no infiltration air exchange)
+	- Typologies in TEASER: office building and institute building
+* Alessandro:
+	- Focused on an office building
+	- The TEASER office building is a six zone model (50 percent is office, 25 percent is floor, …). We all agree that this is a good template, as it has different uses (office, storage, rest rooms, meeting rooms, …)
+	- Looked up the report that is given as a reference for the office building, but it's in German
+	- Michael: they indeed modelled this office building, according to the reference of the IWU (German institute for living and environment (?)). The IWU has investigated the non-residential building stock in Germany and has come up with this definition of an office building. In the IBPSA Project 1 (WP2), they are also working on renewing this study (and also including residential buildings?). So, we can collaborate on that point. Additionally, in TEASER, there is the typology of the institute buildings. To setup this typology, they performed a regression analysis of the 200 institute buildings of the Jülich campus, which resulted in the definition of the areas of the different zones. 
+	- Ina: nice that it's not just one real building, but it's based on 200 buildings
+	- Alessandro: Michael and his group performed a regression analysis, but it's based on data. Where does this data come from? Is the data only recorded for the purpose of building energy modelling or is it setup for another purpose? 
+	- Michael: I can look up some additional information for the next meeting, but I thought they recorded the data because they wanted to get an idea about the general areas as well as the technical installations inside the buildings.
+	- Ina: Alessandro, are you planning to model this office building in the Buildings library manually or to implement the automatic export from TEASER to the Buildings library?
+	- Alessandro: Yes, it's the plan to model, but is it that straightforward to automate it? Ina thinks it is, but Michael raises the fact that it is easy for single-family dwellings, but it might not be for other types, such as offices (because of the air handling unit that is specific for AixLib). Alessandro and Michael will work on it together when Alessandro visits Aachen in September. 
+* Ilaria
+	- Focused on an apartment building
+	- Approach currently works for the building structure only, not yet for the heating system
+	- Apartments are currently not thermally coupled (adiabatic walls between the apartments)
+	- Apartment definition will make use of the typologies (construction layers and materials) of Italian TABULA project 
+	- Work in progress for conference paper in December (BS2019)
+	- Michael: apartments, that are not thermally coupled, are a huge drawback on apartment level, but he thinks the influence on building level or district level will be okay. So, if you want to compare the single-apartment heat demand, it will be a big influence (indicated by the user), on urban level: it might be okay. 
+	- Ina: personal interest: I want to know what the influence is
+	- Michael: very interesting, in his experience, the number of persons and the set-points are most important. They investigated measured data in apartment blocks and they found that these are the largest drivers (it's actually really hard to do some correlations: between set point, air temperatures, and number of occupants). Michael will forward an article in German on this topic to Ina
+* Ina: 
+	- Shifted to German materials
+	- Modelled different ensemble of real buildings in Genk (Belgium)
+	- 2 SD: Gustave Francotte straat 9-11 > OLD + Gierensstraat 49-51 > NEW
+	- 2 SD + 1 T: Albert Forgeurstraat 8-10-12 > OLD
+	- 2 SD +  2 T: Postwinningstraat 17-23 > NEW
+	- 2 SD + 4 T: AugustCollonstraat 14-22 > OLD
+	- Discussion of these ensembles actually coincided with the discussion on the work plan for the buildings
+	- In short: single-family dwellings don't vary that much in geometry (net leased area is always between 100 and 200 m²), whereas it differs way more for office buildings (from 200 to 2000 m²). Therefore, we concluded that 1 terraced, 1 semi-detached and 1 detached single-family dwelling should suffice
+
 ### Proposal for work plan? 
-We need a research plan to present in Paris. How do we see it? We will also submit an abstract, discussing our plans (Dirk will write it). Contributions to this paper will be discussed more elaborately during the next WP3 Coordination meeting. 
-		○ 1: 16 nodes with identical loads
-			§ Old detached dwelling
-		○ 2: 16 nodes with different loads
+* We need to present our research plan in Paris. How do we see it? Dirk will also submit an abstract to BS2019 in Rome, discussing our plans. Contributions to this paper will be discussed more elaborately during the next WP3 Coordination meeting. 
+* Proposal for work plan
+	- 1: 16 nodes with identical loads
+		- Old detached dwelling
+	- 2: 16 nodes with different loads
 			§ Single-family dwellings (1 terraced, 1 semi-detached and 1 detached)
 			§ Office building
 			§ Apartment building
@@ -208,4 +208,7 @@ We need a research plan to present in Paris. How do we see it? We will also subm
 ### Free presentations 
 Alessandro and Ina will be present in Paris, Michael and Ilaria have to check their agenda/funding
 ### Actions
-Everyone proceeds with the definition or modelling of their typology and we discuss the work plan on the coordination meeting with the whole group
+* Everyone proceeds with the definition or modelling of their typology
+* We discuss the work plan on the coordination meeting with the whole group
+* Michael informs Alessandro on the purpose of the data collection of the Jülich campus
+* Michael forwards an article in German on the regression analysis of measured data in apartment blocks to Ina
