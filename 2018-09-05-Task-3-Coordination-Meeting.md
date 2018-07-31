@@ -166,7 +166,7 @@ Date: July 31, 2018, 5pm Brussels time (UTC+2)
 
 ### Proposal for work plan? 
 * We need to present our research plan in Paris. How do we see it? Dirk will also submit an abstract to BS2019 in Rome, discussing our plans. Contributions to this paper will be discussed more elaborately during the next WP3 Coordination meeting. 
-**Proposal for work plan**
+* **Proposal for work plan**
 * 1: 16 nodes with identical loads
 	- Old detached dwelling
 * 2: 16 nodes with different loads
