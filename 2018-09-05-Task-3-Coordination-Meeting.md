@@ -68,8 +68,30 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 
 ## Minutes
 
-* ...
+### Present
 
+**Present:** Felix Bünning, Annelies Vandermeulen, Bram van der Heijde (notes)
+
+### Comparison of simulation results
+
+* Shortly discussed Konstantin's simulations and bug (boiling or freezing medium)
+	- Boiling could be caused by ``addPowerToMedium=True`` for very slow flow speeds, where heat is dissipated in the fluid.
+
+
+### Discuss contribution to IBPSA Conference paper on DESTEST
+
+* Annelies explained plans to submit a DESTEST Abstract to IBPSA conference 2019.
+* Dirk is working on abstract and will send it out to all WP3 participants to get feedback and open for contributions to the paper.
+
+### Free presentations in Paris
+
+* Presentation on simulation results and comparison of splitter/IBPSA pipe model
+
+### Actions
+
+* Bram: ask Michael Mans if he is going to implement UESgraphs
+	- Felix can compare with his own package
+* Bram: send a mail to check for interest in another breakout meeting because of low presence during this meeting. 
 
 # Building modelling subgroup meeting
 Date: July 31, 2018, 5pm Brussels time (UTC+2)
