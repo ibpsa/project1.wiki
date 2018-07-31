@@ -11,6 +11,11 @@
 	- [Agenda](#agenda)
 	- [Meeting information](#meeting-information)
 	- [Minutes](#minutes)
+		- [Present](#present)
+		- [Comparison of simulation results](#comparison-of-simulation-results)
+		- [Discuss contribution to IBPSA Conference paper on DESTEST](#discuss-contribution-to-ibpsa-conference-paper-on-destest)
+		- [Free presentations in Paris](#free-presentations-in-paris)
+		- [Actions](#actions)
 - [Building modelling subgroup meeting](#building-modelling-subgroup-meeting)
 	- [Agenda](#agenda)
 	- [Meeting information](#meeting-information)
@@ -91,7 +96,7 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 
 * Bram: ask Michael Mans if he is going to implement UESgraphs
 	- Felix can compare with his own package
-* Bram: send a mail to check for interest in another breakout meeting because of low presence during this meeting. 
+* Bram: send a mail to check for interest in another breakout meeting because of low presence during this meeting.
 
 # Building modelling subgroup meeting
 Date: July 31, 2018, 5pm Brussels time (UTC+2)
