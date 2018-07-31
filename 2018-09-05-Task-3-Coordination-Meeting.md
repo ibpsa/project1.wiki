@@ -166,47 +166,48 @@ Date: July 31, 2018, 5pm Brussels time (UTC+2)
 
 ### Proposal for work plan? 
 * We need to present our research plan in Paris. How do we see it? Dirk will also submit an abstract to BS2019 in Rome, discussing our plans. Contributions to this paper will be discussed more elaborately during the next WP3 Coordination meeting. 
-* Proposal for work plan
-	- 1: 16 nodes with identical loads
-		- Old detached dwelling
-	- 2: 16 nodes with different loads
-			§ Single-family dwellings (1 terraced, 1 semi-detached and 1 detached)
-			§ Office building
-			§ Apartment building
-			§ Need for other typologies?
-				□ Ina: TEASER institute buildings 
-				□ Michael: for sure, TEASER institute buildings can be contributed as typology. The main difference between institute buildings and other buildings are the laboratory parts (AHU, so different heating and cooling demand). We can use it to get different load profiles, but not sure if it's a good idea. They use the institute buildings, but it's for a research campus, not sure if it's representative for typical districts
-				□ Ilaria: most typical in cities are these considered 3 typologies (single-family dwelling, office building, apartment building)
-					® Michael: agrees
-					® Alessandro: these special buildings are not really common. Nevertheless, they might be interesting due to totally different loads, so maybe it could be interesting to consider them in the future
-				□ Alessandro: supermarkets can also be there
-					® Ina: how to model? 
-					® Alessandro: maybe look in American guidelines/standard (?) for a definition, probably there will be a commercial building in there…
-					® Ina: we'll put it on our dream list!
-				□ Ilaria: what is the role of the cooling demand and the cooling system? Do we consider it or not? 
-					® Ina: good point! Cooling demand should be included, since we are looking on the district level, where we have offices with a high cooling demand and housing with a much lower cooling demand. However, including cooling will make the network more complex, so to be discussed with the network group
-					® Michael: it would indeed be nice to have, but in a later step: it introduces a bi-directional network, which is complex. It will take some time to introduce such models in the network. However, we can keep it in mind when implementing our models: turn on cooling, if cooling needed: turn on, but for now off!
-			§ Need for other construction years?
-				□ Ina: I think it's important to introduce some variations. This is partially through variation in thermal performance of the building envelope (related to the construction year), partially through the variation in geometry and partially through variation in occupancy
-				□ Michael: he's in favor of using different construction years. We don't need to use really really different geometries for the office buildings, but maybe different percentages for the zoning and different total net leased areas (200 to 200 000 m²). For the SFDs, no variation in geometry (1 terraced, 1 semi-detached and 1 terraced will suffice) 
-				□ Everyone agrees
-			§ What about the occupant behaviour?
-				□ Ina: currently we use standard occupants. Shouldn't we shift to stochastic occupants? 
-				□ Michael: influence of occupants is definetely big, so we should use different user profiles! But he's not sure what's the best method to setup these different profiles. We could use some profiles of Robinson (?).
-				□ Ina: I'll put it on the list
-		○ 3: different layout of the district: x nodes
-			§ Multiple definitions of typical neighbourhoods?
-				□ Ina: Urban tissue + Suburban district + Country side district ? All three in old and new ?
-				□ We all agree on 3 to 4 different districts. Size? Layout? > to be discussed
-				□ Ina: the size of the district depends on how we model the district. I think we split up the building and the network and decided to communicate via CSVs in the beginning for the sake of simplicity. I think we should aim for coupled simulations between buildings and network, but that has a high computational cost. 
-				□ Michael: what's the advantage of a coupled simulation? 
-				□ Ina: building-network interactions
-				□ Michael: he does not know if the interactions are that important if you only couple the heat demand directly to substation and network? The largest dynamic influence (that you are able to capture with coupled simulations) will be indicated by the heating system inside the building (so then we also need to model the radiators inside the building and it gets even more complicated, with even less buildings in our district)
-				□ Michael: influence would indeed be nice, so maybe we can combine this, since we already agreed on modelling 3 to 4 districts > districts with different scales
-				□ Ina: so different building models for different districts: 1 districts with only the csv on the substation (100 to 200 buildings), 1 district with detailed building models with the building systems coupled to the network (10 to 20 buildings). We think both will be very interesting from a network point of view
-				□ We all agree
+**Proposal for work plan**
+* 1: 16 nodes with identical loads
+	- Old detached dwelling
+* 2: 16 nodes with different loads
+	- Single-family dwellings (1 terraced, 1 semi-detached and 1 detached)
+	- Office building
+	- Apartment building
+	- Need for other typologies?
+		  - Ina: TEASER **institute buildings**
+		  -  Michael: for sure, TEASER institute buildings can be contributed as typology. The main difference between institute buildings and other buildings are the laboratory parts (AHU, so different heating and cooling demand). We can use it to get different load profiles, but not sure if it's a good idea. They use the institute buildings, but it's for a research campus, not sure if it's representative for typical districts
+		  - Ilaria: most typical in cities are these considered 3 typologies (single-family dwelling, office building, apartment building)
+		  - Michael: agrees
+		  - Alessandro: these special buildings are not really common. Nevertheless, they might be interesting due to totally different loads, so maybe it could be interesting to consider them in the future
+		  - Alessandro: **supermarkets/commercial buildings** can also be part of a typical district
+		  - Ina: how to model supermarkets? Anyone an idea?
+		  - Alessandro: maybe look in American guidelines/standard (?) for a definition, probably there will be a commercial building in there…
+		  - Ina: we'll put it on our dream list!
+	- Ilaria: what is the role of the cooling demand and the cooling system? Do we consider it or not? 
+		  - Ina: good point! Cooling demand should be included, since we are looking on the district level, where we have offices with a high cooling demand and housing with a much lower cooling demand. However, including cooling will make the network more complex, so to be discussed with the network group
+		  - Michael: it would indeed be nice to have, but in a later step: it introduces a bi-directional network, which is complex. It will take some time to introduce such models in the network. However, we can keep it in mind when implementing our models: turn on cooling, if cooling needed: turn on, but for now off!
+	- Need for other construction years?
+		  - Ina: I think it's important to introduce some variations. This is partially through variation in thermal performance of the building envelope (related to the construction year), partially through the variation in geometry and partially through variation in occupancy
+		  - Michael: he's in favor of using different construction years. We don't need to use really really different geometries for the office buildings, but maybe different percentages for the zoning and different total net leased areas (200 to 200 000 m²). For the SFDs, no variation in geometry (1 terraced, 1 semi-detached and 1 terraced will suffice) 
+		  - Everyone agrees
+	- What about the occupant behaviour?
+		  - Ina: currently we use standard occupants. Shouldn't we shift to stochastic occupants? 
+		  - Michael: influence of occupants is definetely big, so we should use different user profiles! But he's not sure what's the best method to setup these different profiles. We could use some profiles of Robinson (?).
+		  - Ina: I'll put it on the list
+* 3: different layout of the district: x nodes
+	- Multiple definitions of typical neighbourhoods?
+		  - Ina: Urban tissue + Suburban district + Country side district ? All three in old and new ?
+		  - We all agree on 3 to 4 different districts. Size? Layout? > to be discussed
+		  - Ina: the size of the district depends on how we model the district. I think we split up the building and the network and decided to communicate via CSVs in the beginning for the sake of simplicity. I think we should aim for coupled simulations between buildings and network, but that has a high computational cost. 
+		  - Michael: what's the advantage of a coupled simulation? 
+		  - Ina: building-network interactions
+		  - Michael: he does not know if the interactions are that important if you only couple the heat demand directly to substation and network? The largest dynamic influence (that you are able to capture with coupled simulations) will be indicated by the heating system inside the building (so then we also need to model the radiators inside the building and it gets even more complicated, with even less buildings in our district)
+		  - Michael: influence would indeed be nice, so maybe we can combine this, since we already agreed on modelling 3 to 4 districts > districts with different scales
+		  - Ina: so different building models for different districts: 1 districts with only the csv on the substation (100 to 200 buildings), 1 district with detailed building models with the building systems coupled to the network (10 to 20 buildings). We think both will be very interesting from a network point of view
+		  - We all agree
 ### Free presentations 
 Alessandro and Ina will be present in Paris, Michael and Ilaria have to check their agenda/funding
+
 ### Actions
 * Everyone proceeds with the definition or modelling of their typology
 * We discuss the work plan on the coordination meeting with the whole group
