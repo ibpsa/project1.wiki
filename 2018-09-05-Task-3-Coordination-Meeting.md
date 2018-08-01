@@ -139,7 +139,7 @@ Date: July 31, 2018, 5pm Brussels time (UTC+2)
 	- Focused on an office building
 	- The TEASER office building is a six zone model (50 percent is office, 25 percent is floor, …). We all agree that this is a good template, as it has different uses (office, storage, rest rooms, meeting rooms, …)
 	- Looked up the report that is given as a reference for the office building, but it's in German
-	- Michael: they indeed modelled this office building, according to the reference of the IWU (German institute for living and environment (?)). The IWU has investigated the non-residential building stock in Germany and has come up with this definition of an office building. In the IBPSA Project 1 (WP2), they are also working on renewing this study (and also including residential buildings?). So, we can collaborate on that point. Additionally, in TEASER, there is the typology of the institute buildings. To setup this typology, they performed a regression analysis of the 200 institute buildings of the Jülich campus, which resulted in the definition of the areas of the different zones. 
+	- Michael: they indeed modelled this office building, according to the reference of the former BMVBS (now BMVI German Ministry of Transport and Digital Infrastructure). The BMVBS has investigated the non-residential building stock in Germany and has come up with this definition of an office building. In the IBPSA Project 1 (WP2), the IWU are also working on renewing this study (and gather more information on the non residential building stock). So, we can collaborate on that point. Additionally, in TEASER, there is the typology of the institute buildings. To setup this typology, they performed a regression analysis of the 200 institute buildings of the Jülich campus, which resulted in the definition of the areas of the different zones. 
 	- Ina: nice that it's not just one real building, but it's based on 200 buildings
 	- Alessandro: Michael and his group performed a regression analysis, but it's based on data. Where does this data come from? Is the data only recorded for the purpose of building energy modelling or is it setup for another purpose? 
 	- Michael: I can look up some additional information for the next meeting, but I thought they recorded the data because they wanted to get an idea about the general areas as well as the technical installations inside the buildings. Michael will look up the additional information and update Alessandro
@@ -192,7 +192,7 @@ Date: July 31, 2018, 5pm Brussels time (UTC+2)
 		- Everyone agrees
 	- What about the occupant behaviour?
 		- Ina: currently we use standard occupants. Shouldn't we shift to stochastic occupants? 
-		- Michael: influence of occupants is definetely big, so we should use different user profiles! But he's not sure what's the best method to setup these different profiles. We could use some profiles of Robinson (?).
+		- Michael: influence of occupants is definetely big, so we should use different user profiles! But he's not sure what's the best method to setup these different profiles. We could use some stochastic profiles of Richardson (Residential and UK Based).
 		- Ina: I'll put it on the list
 * 3: different layout of the district: x nodes
 	- Multiple definitions of typical neighbourhoods?
