@@ -1,5 +1,20 @@
 # Contents
 
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Contents](#contents)
+- [Task 3 Coordination Meeting](#task-3-coordination-meeting)
+	- [Agenda](#agenda)
+	- [Minutes](#minutes)
+		- [Network simulation issue](#network-simulation-issue)
+		- [Implementation of uesgraphs](#implementation-of-uesgraphs)
+		- [Comparison of IBPSA pipe model with other models](#comparison-of-ibpsa-pipe-model-with-other-models)
+		- [Suggest free presentations](#suggest-free-presentations)
+		- [Update on other activities](#update-on-other-activities)
+		- [Action points](#action-points)
+
+<!-- /TOC -->
+
 # Task 3 Coordination Meeting
 
 Date: August 21, 2018, 2pm Brussels time (UTC+2)
