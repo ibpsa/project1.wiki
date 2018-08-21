@@ -60,4 +60,5 @@ Suggestions can be sent to Dirk Saelens directly.
 
 ### Action points
 - Feel free to send in more suggestions for free presentations for Paris meeting
+	- Bram, Felix, Konstantin will be present, Yauheni not sure yet, others??? 
 - Gather results of simulation exercise in a short presentation for the next WP3 coordination meeting (but Felix and Bram will not be there)
