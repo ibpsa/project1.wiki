@@ -16,7 +16,7 @@ Expert Meetings
 
 Future expert meetings are intended
 
-* Feb/Mar 2019, in Aachen, Germany, organized by RWTH Aachen, Christoph van Treeck (confirmed).
+* Feb/Mar 2019, in Aachen, Germany, organized by RWTH Aachen, Christoph van Treeck (confirmed). Note: March 4–6, 2019 is the Modelica conference in Regensburg, Germany.
 * Sep/Oct 2019, in Montreal, organized by École Polytechnique de Montréal, Massimo, Cimmino.
 * Mar 2020, in Dublin, organized by University College Dublin, James O'Donnell.
 
