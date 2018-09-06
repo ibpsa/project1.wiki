@@ -29,10 +29,9 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 
 ## Agenda
 
-* Research plan of the building modelling group
-* Research plan of the network modelling group
-* ...
-* Next meeting
+* Overview of the activities
+* Research plan
+* Preparation for Paris meeting
 
 ## Meeting information
 
@@ -47,6 +46,7 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 ## Minutes
 ### Present
 **Present:** Dirk Saelens (notes), Konstantin Filonenko, Krzysztof Arendt, Ilaria Vigna, Ina De Jaeger (notes)
+
 **Apologies:** Bram van der Heijde, Annelies Vandermeulen, Alessandro Maccarini
 
 ### Overview of activities
