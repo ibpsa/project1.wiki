@@ -25,7 +25,7 @@
 
 # Task 3 Coordination Meeting
 
-Date: September 5, 2018, 5pm Brussels time (UTC+2)
+**Date:** September 5, 2018, 5pm Brussels time (UTC+2)
 
 ## Agenda
 
