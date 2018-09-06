@@ -45,8 +45,43 @@ Date: September 5, 2018, 5pm Brussels time (UTC+2)
 * Conference ID: 6780238
 
 ## Minutes
+### Present
+**Present:** Dirk Saelens (notes), Konstantin Filonenko, Krzysztof Arendt, Ilaria Vigna, Ina De Jaeger (notes)
+**Apologies:** Bram van der Heijde, Annelies Vandermeulen, Alessandro Maccarini
+
+### Overview of activities
+* Building Modeling team
+   * Different separate meetings took place
+   * Alessandro: looking into the deviations between the IDEAS building model and the Buildings building model. In contact with Michael W and Filip J. Current deviations: probably caused by solar radiation. 
+   * Paris meeting: looking into the overall model 
+* Network Modeling team
+   * Different separate meetings took place 
+   * Konstantin: works with Bram on modeling pipe network by hand. Some issues with temperature drop within the network. Felix has also developed a model for the pipes. Felix compared different pipe models of the different libraries. He was going to upload it on GitHub. Konstantin agreed with Bram to continue the work and to debug in Paris, so they can discuss in person. 
+* Action points
+   * Ina and Felix to provide some slides with an overview of both subgroups to Dirk. At the Paris meeting, Dirk has to present the progress in the plenary session. He’ll show the overall model that we have developed. He’ll show that we already started the modelling work and got some first results. To this end, he asks for 2 or 3 slides per subgroup with the main results. They, of course, welcome the input of all participants. Konstantin will send a wrap-up of his work to Felix. Felix compiles and sends to Dirk. Alessandro should also send a wrap-up of his work to Ina. Ina compiles and sends to Dirk. 
+
+### Research plan
+* In Paris we have to finalize the research plan.
+* Some ideas on the research plan were already discussed: 
+   * Description of the increase in complexity that we want to achieve. The idea is to start simple, but gradually increase the complexity (for both the building models and the network models). 
+   * We started with a decoupling between modeling the heat demand of the neighborhood and modeling of the network. The research plan should also include a coupling of both.
+   * Compare simulation against simulation is the first step. Of course, if deviations are too large, data would be helpful to see which models comes closest to the measured data.
+
+* Dirk will draft a first version of the research plan. We’ll discuss and finalize it with the WP3 group at the Paris meeting. 
 
 
+### Preparation for Paris meeting
+* Call for papers (is actually WP3.1)
+* 3 sessions
+   * First session to present our work outside of the project in short + to present the work of the building modelling subgroup + to present the work of the network modelling subgroup
+       * Presentation on the work of Krzysztof: Centralized MPC of district heating and cooling networks modeled in Modelica: TERMONET project (Krzysztof Arendt, Konstantin Filonenko, Christian T. Veje)
+       * Presentation on the work of Ina
+       * Presentation on the work of Bram and Annelies
+   * Second session to work within the subgroups
+   * Third session to discuss and conclude with the whole group 
+* Peter Riederer expressed the interest of CSTB/Efficacity in the DESTEST work and will join the Paris meeting
+* No need to invite other contributions for presentations?
+   * Contributions are welcome, but we also would like to spend some time on really working together (debugging etc.)
 
 # Network modelling subgroup meeting
 
