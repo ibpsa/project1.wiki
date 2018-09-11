@@ -22,8 +22,8 @@ Or Telephone:
 Agenda
 ------
 
-1. Coordinate Paris meeeting
-2. IBPSA library release 2.0.0
+1. Coordinate Paris meeting
+2. IBPSA library release 3.0.0
 3. New borefield model. See https://github.com/ibpsa/modelica-ibpsa/tree/issue422b_borefield
 4. Block to overwrite and to send control signals via web request. See https://github.com/ibpsa/modelica-ibpsa/issues/926
 5. Weather data reader (https://github.com/ibpsa/modelica-ibpsa/issues/842)
@@ -34,12 +34,11 @@ Agenda
 Participants
 ============
 
-*to be updated*
 | Massimo Cimmino
 | Bram van der Heijde
 | Filip Jorissen
+| Yugene Kachalouski (Prague University)
 | Moritz Lauster
-| Damien Picard
 | Christian Vering
 | Michael Wetter
 
@@ -50,7 +49,13 @@ Minutes
 Release
 -------
 
-xxxx
+Pending is borefield model and possibly weather data reader.
+
+Weather data reader
+^^^^^^^^^^^^^^^^^^^
+Weather data reader to be fixed after Paris.
+Moritz to clean up examples in October, then do code review.
+
 
 New models
 ----------
@@ -61,27 +66,33 @@ See also https://github.com/ibpsa/project1/wiki/2018-02-27-expert-meeting-agenda
 Borefield (New implementation of model)
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-xxx
+Ready to be merged to master when
+https://github.com/ibpsa/modelica-ibpsa/pull/1018
+is processed.
 
 Overwriting of control signals
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
 
-No discussion.
+Dave Blum discussed with PNNL implementation and revisions are ongoing.
+
 
 DHC substations
 ^^^^^^^^^^^^^^^
 
-xxx.
+No discussion.
 
-Heat pumps
-^^^^^^^^^^
+Refrigerants
+^^^^^^^^^^^^
 
-xxx.
+Christian mentioned that the AixLib development branch
+has new media such as for R290.
+These could be latter moved to IBPSA.
+
 
 Dirk Zimmer's paper
 -------------------
 
-xxx.
+No progress.
 
 Library restructuring
 ---------------------
@@ -97,10 +108,9 @@ See https://github.com/ibpsa/modelica-ibpsa/issues
 New action items
 ================
 
-1. Michael to make 2.0.0 release, and after the non-backward compatible changes are merged, we can do another release when needed by IDEAS or AixLib.
-
+None.
 
 Previous action items
 =====================
 
-1. Michael to update reference results for Dymola 2019.
+1. Michael to make 3.0.0 release, and after the non-backward compatible changes are merged, we can do another release when needed by IDEAS or AixLib.
