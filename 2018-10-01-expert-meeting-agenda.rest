@@ -40,8 +40,9 @@ Monday, October 1, 2018
 * WP 2.2 BIM (10 min, CvT)
 * WP 3.1 Application (10 min, TBD)
 * WP 3.1 District energy DESTEST (10 min, Dirk)
+* New validation data set from Annex 71 (10 min, Dirk)
 
-11:30 Plenary discussion about the above presentations (60 min).
+11:40 Plenary discussion about the above presentations (60 min).
 
 * Dissemination
 * Overlap and synergies
