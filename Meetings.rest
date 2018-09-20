@@ -32,13 +32,14 @@ Workshops
 Coordination Meetings
 =====================
 
+* `Task and work package leaders, September 20, 2018 <2018-09-20-task-wp-leaders>`_
 * `WP 1.1 Modelica library development, September 11, 2018 <2018-09-11-library-development>`_
 * `WP3 Application Coordination meeting, September 5, 2018 <2018-09-05-Task-3-Coordination-Meeting>`_
 * `WP3 Network modelling subgroup meeting, August 21, 2018 <2018-08-21-Task-3-NM-Meeting>`_
 * `WP 2.2 Meeting, July 10, 2018 <2018-07-10-Task-2.2-Coordination-Meeting>`_
 * `WP3 Application Coordination meeting, July 3, 2018 <2018-07-03-Task-3-Coordination-Meeting>`_
 * `WP 1.1 Modelica library development, June 14, 2018 <2018-06-14-library-development>`_
-* `WP1.2 BOPTEST Toolchain Working Group Meeting, June. 12, 2018 <2018-06-12-WP1.2-BOPTEST-Toolchain-Working-Group>`_
+* `WP 1.2 BOPTEST Toolchain Working Group Meeting, June. 12, 2018 <2018-06-12-WP1.2-BOPTEST-Toolchain-Working-Group>`_
 * `WP 1.1 Modelica library development, June 1, 2018 <2018-06-01-library-development>`_
 * `WP3 Application Coordination meeting, May 16, 2018 <2018-05-16-Task-3-Coordination-Meeting>`_
 * `WP1.2 BOPTEST Toolchain Working Group Meeting, May. 09, 2018 <2018-05-09-WP1.2-BOPTEST-Toolchain-Working-Group>`_
