@@ -35,6 +35,7 @@ Coordination Meetings
 * `Task and work package leaders, September 20, 2018 <2018-09-20-task-wp-leaders>`_
 * `WP 1.1 Modelica library development, September 11, 2018 <2018-09-11-library-development>`_
 * `WP3 Application Coordination meeting, September 5, 2018 <2018-09-05-Task-3-Coordination-Meeting>`_
+* `WP1.2-Coordination-meeting---August-2018 <WP1.2-Coordination-meeting---August-2018>`_
 * `WP3 Network modelling subgroup meeting, August 21, 2018 <2018-08-21-Task-3-NM-Meeting>`_
 * `WP 2.2 Meeting, July 10, 2018 <2018-07-10-Task-2.2-Coordination-Meeting>`_
 * `WP3 Application Coordination meeting, July 3, 2018 <2018-07-03-Task-3-Coordination-Meeting>`_
