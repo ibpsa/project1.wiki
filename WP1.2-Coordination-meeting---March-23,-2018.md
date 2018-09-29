@@ -170,7 +170,7 @@ hydronic.
 
 The following table summarizes the selection of emulator models from the discussion:
 
-
+![](file:///C:/Users/u0110910/Desktop/Capture.PNG)
 
 4.3 AGREEMENT ON FURTHER STEPS
 
