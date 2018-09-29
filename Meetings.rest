@@ -47,12 +47,15 @@ Coordination Meetings
 * `WP1.2 BOPTEST Toolchain Working Group Meeting, May. 09, 2018 <2018-05-09-WP1.2-BOPTEST-Toolchain-Working-Group>`_
 * `WP 1.1 Modelica library development, April 26, 2018 <2018-04-26-library-development>`_
 * `WP1.2 BOPTEST Toolchain Working Group Meeting, Apr. 11, 2018 <2018-04-11-WP1.2-BOPTEST-Toolchain-Working-Group>`_
+* `WP1.2 Coordination-meeting - March-23, 2018 <WP1.2-Coordination-meeting---March-23,-2018>`_
 * `WP3 Coordination meeting, Apr. 3, 2018 <2018-04-03-Task-3-Coordination-Meeting>`_
 * `WP 1.1 Modelica library development, Feb. 16, 2018 <2018-02-16-library-development>`_
 * `WP2 Meeting, Feb. 8, 2018 <2018-02-08-Task-2-Coordination-Meeting>`_
 * `WP 1.1 Modelica library development, Jan. 30, 2018 <2018-01-30-library-development>`_
+* `WP1.2 Coordination-meeting - January-16, 2018 <WP1.2-Coordination-meeting---January-16,-2018>`_
 * `WP2 Meeting, Jan. 10, 2018 <2018-01-10-Task-2-Coordination-Meeting>`_
 * `WP2 Meeting, Nov. 21, 2017 <2017-11-21-Task-2-Coordination-Meeting>`_
+* `WP1.2 Coordination-meeting - November-15, 2017 <WP1.2-Coordination-meeting---November-15,-2017>`_
 * `WP leaders for organization of expert meeting, Nov. 13, 2017 <2017-11-13-wp-leaders>`_
 * `WP 1.1 Modelica library development, Nov. 3, 2017 <2017-11-03-library-development>`_
 * `WP3 Meeting, Oct. 16, 2017 <2017-10-16-WP3>`_
