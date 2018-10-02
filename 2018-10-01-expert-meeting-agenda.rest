@@ -86,7 +86,9 @@ Location: As previous day.
 
 8:30 Welcome Coffee
 
-9:00 Organize breakout groups (10 min)
+9:00 Organization (10 min)
+ - Mailing lists for announcements
+ - Breakout groups
 
 9:10 Break-out groups 2-1 (65 min)
 
