@@ -32,7 +32,7 @@ Workshops
 
 Coordination Meetings
 =====================
-
+* `WP3 Building modelling subgroup meeting, November 21, 2018 <2018-11-21-Task-3-Building-modelling-subgroup-meeting>`_
 * `Task and work package leaders, September 20, 2018 <2018-09-20-task-wp-leaders>`_
 * `WP1.2 Coordination-meeting - September-18, 2018 <WP1.2-Coordination-meeting---September-18,-2018>`_
 * `WP 1.1 Modelica library development, September 11, 2018 <2018-09-11-library-development>`_
