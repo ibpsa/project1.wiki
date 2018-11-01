@@ -3,7 +3,7 @@
 Date: November 21, 2018, 10am Brussels time (UTC+1)
 ## Agenda
 
-* Discuss the comparison results (single building was modelled in different libraries) and look for probable causes
+* Single building of first dummy district was modelled in different libraries and its simulation results are compared > discuss probable causes of deviations
 * ...
 
 ## Meeting information
