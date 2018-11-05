@@ -4,7 +4,7 @@ Date: November 21, 2018, 10am Brussels time (UTC+1)
 ## Agenda
 
 * Single building of first dummy district was modelled in different libraries and its simulation results are compared > discuss probable causes of deviations
-* ...
+* Discuss is how to coordinate our DESTTEST building models with WP1 building "emulators" that are used in the BOPTEST
 
 ## Meeting information
 
