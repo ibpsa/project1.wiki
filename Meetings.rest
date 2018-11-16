@@ -32,6 +32,7 @@ Workshops
 
 Coordination Meetings
 =====================
+* `WP3 Application Coordination meeting, December 7, 2018 <2018-12-07-Task-3-Coordination-Meeting>`_
 * `WP3 Building modelling subgroup meeting, November 21, 2018 <2018-11-21-Task-3-Building-modelling-subgroup-meeting>`_
 * `Task and work package leaders, September 20, 2018 <2018-09-20-task-wp-leaders>`_
 * `WP1.2 Coordination-meeting - September-18, 2018 <WP1.2-Coordination-meeting---September-18,-2018>`_
