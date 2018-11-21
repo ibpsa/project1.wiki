@@ -2,12 +2,9 @@
 
 ## Meeting Location
 
-RWTH Aachen University
-
-E.On Energy Research Center
-
-Mathieustr. 10
-
+RWTH Aachen University  
+E.On Energy Research Center  
+Mathieustr. 10  
 52074 Aachen, Germany
 
 [Google Maps](https://www.google.com/maps/place/E.ON+Energy+Research+Center/@50.7894529,6.0519139,15z/data=!4m5!3m4!1s0x0:0x86fb28207ca51d5!8m2!3d50.7894529!4d6.0519139)
@@ -23,3 +20,6 @@ Mathieustr. 10
 |	5	|	Mercure Hotel Aachen Europaplatz	|	H0482@accor.com	|	(+49)241/16870	|	Joseph-von-Goerres-Strasse 21, 52068  Aachen	|	29 min	|	http://www.mercure.com/de/hotel-0482-mercure-hotel-aachen-europaplatz/index.shtml	|
 |	6	|	Art Hotel Superior	|	reservation@art-hotel-superior.de	|	(+49)241/60970	|	Am Branderhof 101, 52066 Aachen	|	44 min	|	http://www.art-hotel-superior.de/index.php/de/	|
 
+## Public Transportation
+
+The public transportation is organized by buses in Aachen. The local operator is called [ASEAG](https://www.aseag.de/fahrplan/fahrplanauskunft/). Tickets can be bought in the bus.
