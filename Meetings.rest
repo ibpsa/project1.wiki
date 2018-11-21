@@ -4,7 +4,7 @@ Expert Meetings
 * 3rd expert meeting, Apr. 3 and 4, 2019, in Aachen, Germany, organized by E3D and EBC
 
   * `Agenda <2019-04-03-Expert-Meeting-Agenda>`_
-  * `Travel information <2019-04-03-Expert-Meeting-Travel_Information>`_
+  * `Travel information <2019-04-03-Expert-Meeting-Travel-Information>`_
   * Further Information will follow soon.
 
 * 2nd expert meeting, Oct. 1 and 2, 2018, in Saint-Denis La Plaine near Paris, France, organized by Valentin Gavan from ENGIE Lab and Lisa Rivalin from Engie Axima.
