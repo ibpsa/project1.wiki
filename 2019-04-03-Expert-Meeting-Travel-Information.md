@@ -23,3 +23,4 @@ Mathieustr. 10
 ## Public Transportation
 
 The public transportation is organized by buses in Aachen. The local operator is called [ASEAG](https://www.aseag.de/fahrplan/fahrplanauskunft/). Tickets can be bought in the bus.
+You can use the following bus stations near the meeting location: Aachen, Hörn Brücke or Aachen, Forckenbeckstraße.
