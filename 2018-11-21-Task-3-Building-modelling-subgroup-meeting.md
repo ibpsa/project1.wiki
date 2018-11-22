@@ -57,9 +57,9 @@ Date: November 21, 2018, 10am Brussels time (UTC+1)
     - Alessandro: Convective and radiative heat gains through heating system: proportion is defined in Ina's model. Set to same values for all models (70 % convective and 30 % radiative).
 
 ### Actions
-- Make all models work based on air temperature and compare again > **Ina & Alessandro** re-run simulations + Ina includes results in comparison before Coordination meeting **(December 7)**
+- Make all models work based on air temperature and compare again > **Ina & Alessandro** re-run simulations + Ina includes results in comparison before **Friday, December 7** (Coordination meeting)
 - Restructure presentation of comparison results > **ALL**: please comment on the file that you find [here](https://github.com/ibpsa/project1/blob/master/wp_3_2_destest/181120_building_comparison.pdf) and send comments to Ina by **Monday, December 3** (presentation will be shown at Coordination meeting)
-- After coordination meeting, **Ina, Alessandro, Enora, Michael and Øystein by next Buildings meeting (January 2019)** :
+- After coordination meeting, **Ina, Alessandro, Enora, Michael and Øystein by January XX, 2019 (next Buildings meeting)** :
     - Convective and radiative heat gains through heating system: proportion is defined by Ina. Set to same values for all models  (70 % convective and 30 % radiative)
     - Re-run with maximal powers of ideal heater (see above)
 
