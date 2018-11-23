@@ -8,6 +8,7 @@ Date: December 7, 2018, 9am Brussels time (UTC+1)
     * Presentation of comparison between 5 building models
     * Define steps forward (= clearer definition of maximal powers of the ideal heating system for the different models)
     * Set deadline for simulation results with different maximal power of the ideal heating system
+    * Discuss is how to coordinate our DESTEST building models with WP1 building "emulators" that are used in the BOPTEST (proposed by Igor)
 * Progress of Network modelling subgroup
 * Discuss general framework of DESTEST
 * ...
