@@ -5,6 +5,9 @@ Date: December 7, 2018, 9am Brussels time (UTC+1)
 ## Agenda
 
 * Progress of Building modelling subgroup
+    * Presentation of comparison between 5 building models
+    * Define steps forward (= clearer definition of maximal powers of the ideal heating system for the different models)
+    * Set deadline for simulation results with different maximal power of the ideal heating system
 * Progress of Network modelling subgroup
 * Discuss general framework of DESTEST
 * ...
