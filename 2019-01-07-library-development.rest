@@ -1,7 +1,7 @@
 IBPSA Modelica Library Coordination
 ===================================
 
-Date: December 3, 2018, 8am-9am Pacific Times
+Date: January 7, 2019, 8am-9am Pacific Times
 
 The purpose of this meeting is to coordinate the
 development https://github.com/ibpsa/modelica-ibpsa
