@@ -1,5 +1,3 @@
-`To be rescheduled for later in December or early January`
-
 IBPSA Modelica Library Coordination
 ===================================
 
