@@ -26,10 +26,11 @@ Agenda
 2. Block to overwrite and to send control signals via web request. See https://github.com/ibpsa/modelica-ibpsa/issues/926
 3. Update about refactoring of regression tests.
 4. New media R290 from Aachen (Christian).
-4. Weather data reader (https://github.com/ibpsa/modelica-ibpsa/issues/842)
-5. Dirk Zimmer's paper "Robust modeling of directed thermofluid flows in complex networks", page 39 at https://www.modelica.org/events/modelica2018japan/conference-proceedings/modelica-final-proceedings-2018-Japan.pdf
-6. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-7. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
+5. Weather data reader (https://github.com/ibpsa/modelica-ibpsa/issues/842)
+6. Dirk Zimmer's paper "Robust modeling of directed thermofluid flows in complex networks", page 39
+   at https://www.modelica.org/events/modelica2018japan/conference-proceedings/modelica-final-proceedings-2018-Japan.pdf
+7. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
+8. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
 Participants
 ============
