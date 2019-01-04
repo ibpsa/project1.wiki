@@ -31,7 +31,7 @@ Agenda
    at https://www.modelica.org/events/modelica2018japan/conference-proceedings/modelica-final-proceedings-2018-Japan.pdf
 7. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
 8. Update regression tests to Dymola 2019FD01
-8. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
+9. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
 Participants
 ============
