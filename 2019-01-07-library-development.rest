@@ -23,7 +23,7 @@ Agenda
 ------
 
 1. Avoid nonlinear equation in pump FlowControlled_dp (Michael)
-2. Block to overwrite and to send control signals via web request. See https://github.com/ibpsa/modelica-ibpsa/issues/926
+2. Block to overwrite and to send control signals (https://github.com/ibpsa/modelica-ibpsa/issues/1059).
 3. Update about refactoring of regression tests.
 4. New media R290 from Aachen (Christian).
 5. Weather data reader (https://github.com/ibpsa/modelica-ibpsa/issues/842)
