@@ -35,52 +35,45 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Massimo Cimmino
+| Iago Cupeiro
+| Antoine Gautier
 | Bram van der Heijde
+| Jianjun Hu
 | Filip Jorissen
-| Yugene Kachalouski (Prague University)
-| Moritz Lauster
-| Christian Vering
+| Ryan Rogers
 | Michael Wetter
 
 Minutes
 =======
 
+Block to overwrite control signals
+----------------------------------
+
+Michael explained the new implementation that does not require socket connection.
+Old pull requests that use socket connection will be close.
+
+New media R290
+--------------
+
+No discussion.
 
 Weather data reader
 -------------------
 
-xxx
-
-
-Overwriting of control signals
-------------------------------
-
-xxx
-
-
-DHC substations
----------------
-
-xxx
-
-Refrigerants
-------------
-
-xxx
-
+Michael to contact Moritz Lauster regarding update.
 
 Dirk Zimmer's paper
 -------------------
 
-xxx
+For now, we will look into improvements to the solver and/or other model formulations
+that does not require adding fast dynamics.
+In the meantime, close the development ticket (https://github.com/ibpsa/modelica-ibpsa/issues/946).
 
 Library restructuring
 ---------------------
 
-xxx
+No activity.
 
 Open issues
 -----------
@@ -96,8 +89,7 @@ None.
 Previous action items
 =====================
 
-1. Michael to make 3.0.0 release, and after the non-backward compatible changes are merged, we can do another release when needed by IDEAS or AixLib.
-2. Moritz to clean up examples of weather data reader in October, then do code review.
+1. Moritz to clean up examples of weather data reader in October, then do code review.
    See also https://github.com/ibpsa/modelica-ibpsa/issues/842,
    https://github.com/ibpsa/modelica-ibpsa/issues/950 and
    https://github.com/ibpsa/modelica-ibpsa/issues/1038
