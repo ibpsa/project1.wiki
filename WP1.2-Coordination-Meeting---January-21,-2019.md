@@ -4,7 +4,7 @@ Meeting Report WP1.2 ‘Modelica library for MPC’
 
 Subject:	WP1.2
 
-Date:	19-01-2019
+Date:	21-01-2019
 
 Location:	Skype for Business
 
