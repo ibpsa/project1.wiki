@@ -75,3 +75,5 @@ Coordination Meetings
 * `WP3 Meeting, Oct. 16, 2017 <2017-10-16-WP3>`_
 * `WP 1.1 Modelica library development, Oct. 5, 2017 <2017-10-05-library-development>`_
 * `WP 1.1 Modelica library development, May 30, 2017 <2017-05-30-library-development>`_
+* `WP1.2 Coordination-meeting - January 21, 2019 <WP1.2 Coordination Meeting   January 21, 2019>`_
+
