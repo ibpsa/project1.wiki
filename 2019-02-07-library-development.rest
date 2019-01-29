@@ -24,7 +24,8 @@ Agenda
 
 1. Block to overwrite and to send control signals (https://github.com/ibpsa/modelica-ibpsa/issues/1059).
 2. Update about refactoring of regression tests.
-3. New media R290 from Aachen (Christian).
+3. New media R290, R32 and CO2 from Aachen (Christian).
+   Expansion valve and compressor model for refrigerant circuits
 4. Weather data reader (https://github.com/ibpsa/modelica-ibpsa/issues/842)
 5. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
 6. Update regression tests to Dymola 2019FD01
@@ -41,6 +42,7 @@ Participants
 | Bram van der Heijde
 | Jianjun Hu
 | Filip Jorissen
+| Christian Vering
 | Ryan Rogers
 | Michael Wetter
 
