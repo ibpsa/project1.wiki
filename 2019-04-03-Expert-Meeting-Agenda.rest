@@ -10,7 +10,7 @@ Location:
  |
  |  `Google map <https://www.google.com/maps/place/E.ON+Energy+Research+Center/@50.7894529,6.0519139,15z /data=!4m5!3m4!1s0x0:0x86fb28207ca51d5!8m2!3d50.7894529!4d6.0519139>`_
  |
- |  `Registration (will follow).
+ |  `Registration <https://github.com/ibpsa/project1/wiki/Registration-for-3rd-Expert-Meeting-IBPSA-Project-1,-Aachen>`_
 
 ---------------------------------
 
@@ -84,11 +84,11 @@ Location: As previous day.
 
 10:20 Coffee break (30 min)
 
-10:50 Break-out groups 2-2 (70 min)
+10:50 Break-out groups 2-2 (60 min)
 
-12:00 Lunch (60 min)
+11:50 Lunch (90 min)
 
-13:00 Breakout groups 2-3 (80 min)
+13:20 Breakout groups 2-3 (60 min)
 
 14:20 Coffee break (30 min)
 
