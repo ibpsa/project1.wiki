@@ -3,6 +3,7 @@ Expert Meetings
 
 * 3rd expert meeting, Apr. 3 and 4, 2019, in Aachen, Germany, organized by E3D and EBC
 
+  * `Registration <https://github.com/ibpsa/project1/wiki/Registration-for-3rd-Expert-Meeting-IBPSA-Project-1,-Aachen>`_. *Registration deadline is March 17, 2019*
   * `Agenda <2019-04-03-Expert-Meeting-Agenda>`_
   * `Travel information <2019-04-03-Expert-Meeting-Travel-Information>`_
   * Further Information will follow soon.
