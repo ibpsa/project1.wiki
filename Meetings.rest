@@ -37,7 +37,7 @@ Workshops
 
 Coordination Meetings
 =====================
-
+* `WP3 Application Coordination meeting, February 11, 2019 <2019-02-11-Task-3-Coordination-Meeting>`_
 * `WP 1.1 Modelica library development, March 28, 2019 <2019-03-28-library-development>`_
 * `WP 1.1 Modelica library development, February 28, 2019 <2019-02-28-library-development>`_
 * `WP 1.1 Modelica library development, February 7, 2019 <2019-02-07-library-development>`_
