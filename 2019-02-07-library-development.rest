@@ -26,10 +26,9 @@ Agenda
 2. Update about refactoring of regression tests.
 3. New media R290, R32 and CO2 from Aachen (Christian).
    Expansion valve and compressor model for refrigerant circuits
-4. Weather data reader (https://github.com/ibpsa/modelica-ibpsa/issues/842)
+4. Weather data reader: (https://github.com/ibpsa/modelica-ibpsa/issues/842)
 5. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-6. Update regression tests to Dymola 2019FD01
-7. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
+6. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
 Participants
 ============
