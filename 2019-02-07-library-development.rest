@@ -27,8 +27,9 @@ Agenda
 3. New media R290, R32 and CO2 from Aachen (Christian).
    Expansion valve and compressor model for refrigerant circuits
 4. Weather data reader: (https://github.com/ibpsa/modelica-ibpsa/issues/842)
-5. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-6. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
+5. Linearized actuator model.
+6. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
+7. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
 Participants
 ============
@@ -60,6 +61,12 @@ xxx
 
 Weather data reader
 -------------------
+
+xxx
+
+
+Linearized actuator model
+-------------------------
 
 xxx
 
