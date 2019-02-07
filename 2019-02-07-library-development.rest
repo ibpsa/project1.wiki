@@ -34,15 +34,14 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Massimo Cimmino
-| Iago Cupeiro
 | Antoine Gautier
 | Bram van der Heijde
 | Jianjun Hu
+| Moritz Lauster
 | Filip Jorissen
 | Christian Vering
+| Stefan (Aachen)
 | Ryan Rogers
 | Michael Wetter
 
@@ -52,29 +51,45 @@ Minutes
 Block to overwrite control signals
 ----------------------------------
 
-xxx
+Being used now in BOPTEST. Next is to make a pull request.
+
+Regression test
+---------------
+
+Philip suggests for Simplified* examples to use from_dp = true for valves.
+
+Next: Merge changes in BuildingsPy to its master branch.
 
 New media R290
 --------------
 
-xxx
+Developed regressions for media.
+Next is to impose conditions on transition.
+
+Avoid using inverse annotation to allow result comparison across tool.
+
+Next finish development and then put on a development branch of IBPSA.
+Should be finished by Aachen before end of March.
 
 Weather data reader
 -------------------
 
-xxx
+Refactor based on https://github.com/ibpsa/modelica-ibpsa/pull/1096#issuecomment-461071638
 
 
 Linearized actuator model
 -------------------------
 
-xxx
+Use of smoothMin causes inflection point that can cause problem with Newton solver.
+Perform sensitivity study on the old pressure independent damper.
 
+Work on new, pressure-dependent actuator, and put it on IBPSA branch for review/further discussion.
 
 Library restructuring
 ---------------------
 
-xxx
+No activity.
+Remove from next agenda until work starts.
 
 Open issues
 -----------
@@ -85,7 +100,7 @@ See https://github.com/ibpsa/modelica-ibpsa/issues
 New action items
 ================
 
-xxx
+None.
 
 Previous action items
 =====================
