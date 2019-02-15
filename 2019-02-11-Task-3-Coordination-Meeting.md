@@ -1,3 +1,19 @@
+# Contents
+
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Contents](#contents)
+- [Task 3 Coordination Meeting](#task-3-coordination-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+- [Building modelling subgroup meeting](#building-modelling-subgroup-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+
+<!-- /TOC -->
+
 # Task 3 Coordination Meeting
 
 Date: February 11, 2019, 5pm Brussels time (UTC+1)
@@ -19,8 +35,13 @@ Date: February 11, 2019, 5pm Brussels time (UTC+1)
 * Conference ID: 8540238
 
 ## Minutes
+### Participants
 
-### Building modelling subgroup:
+**Present**: Dirk Saelens, Alessandro Maccarini, Bram van der Heijde, Ina De Jaeger, Felix Bünning, Michael Mans, Øystein Rønneseth, Remi Patureau, Enora Garreau, Konstantin Filonenko, Annelies Vandermeulen (notes)
+ 
+**Excused**: Michael Wetter
+
+### Building modelling subgroup
  
 * Ina presented Building intermodel comparison
    * Tackling modelling errors in the different modelling tools
@@ -72,9 +93,24 @@ Date: February 11, 2019, 5pm Brussels time (UTC+1)
 * Next Building modelling subgroup meeting: https://doodle.com/poll/v7egv6ny45vrpep2 
 * Both Doodles will be closed by Thursday, February 14 (end of the day).
 
+# Building modelling subgroup meeting
+Date: February 19, 2019, 5pm Brussels time (UTC+1)
 
-### Participants
+## Agenda
 
-**Present**: Dirk Saelens, Alessandro Maccarini, Bram van der Heijde, Ina De Jaeger, Felix Bünning, Michael Mans, Øystein Rønneseth, Remi Patureau, Enora Garreau, Konstantin Filonenko, Annelies Vandermeulen (notes)
- 
-**Excused**: Michael Wetter
+* Short overview of encountered issues
+* In-depth discussion of issues still to be tackled
+* Suggestions for free presentations in Aachen
+* ...
+
+## Meeting information
+
+* [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/SP8VS5Z6)      
+* Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/ina.dejaeger/SP8VS5Z6?sl=1)
+* Join by phone
+   * +3216379898 (Heverlee)                   Dutch (Netherlands)
+   * +3216379897 (Heverlee)                   English (United States)  
+* [Find a local number](https://lyncdialin.kuleuven.be/)
+* Conference ID: 8598016
+
+## Minutes
