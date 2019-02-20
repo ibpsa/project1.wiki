@@ -114,3 +114,5 @@ Date: February 19, 2019, 5pm Brussels time (UTC+1)
 * Conference ID: 8598016
 
 ## Minutes
+
+* See: [2019 02 19 Task 3 Building modelling subgroup meeting](https://github.com/ibpsa/project1/wiki/2019-02-19-Task-3-Building-modelling-subgroup-meeting)
