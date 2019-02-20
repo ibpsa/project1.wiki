@@ -20,7 +20,7 @@ Date: February 19, 2019, 5pm Brussels time (UTC+1)
 * Maybe there is a schedule smoothing which might be the problem there (IDA-ICE)
 * Maybe there is some time change between summer and winter time. Oystein and Igor will test if they can turn it off in IDA-ICE
 * There are still some differences, but they might be not that important
-* For a first conclusion, we can see that we need to revise the model description and discuss whether information needs to be available or not, Ina therefore creates a google spread sheet ```link here``` and everyone states if they needed and used the information to achieve the result they simulated, duplicated further information will be included in the documentation as well as definite necessary information for specific modelling tools
+* For a first conclusion, we can see that we need to revise the model description and discuss whether information needs to be available or not, Ina therefore creates a google spread sheet ([link](https://docs.google.com/spreadsheets/d/12U3v5XHdQG5RnIjYRsBS7IibVrhXjnrfI1hPiarvnZ0/edit?usp=sharing)) and everyone states if they needed and used the information to achieve the result they simulated, duplicated further information will be included in the documentation as well as definite necessary information for specific modelling tools
 * In general we all agree on not going more in detail on the simulation errors, as we all meet the same main characteristics
 
 ### More specific issues
