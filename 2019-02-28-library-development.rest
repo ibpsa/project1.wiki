@@ -47,6 +47,19 @@ Participants
 Minutes
 =======
 
+Aachen Breakout groups
+----------------------
+
+Topics:
+
+- Next focus on individual libraries (10 min each).
+- Refrigerants (Christian Vering).
+- Linearized actuator model (Antoine Gautier).
+- Vendor annotations in IBPSA library (Michael Wetter).
+- Other?
+
+Joint sessions: BOPTEST, DESTEST (numerics?), library for MPC?
+
 Block to overwrite control signals
 ----------------------------------
 
@@ -82,4 +95,7 @@ xxx
 Previous action items
 =====================
 
-xxx
+1. Moritz to clean up examples of weather data reader in October, then do code review.
+   See also https://github.com/ibpsa/modelica-ibpsa/issues/842,
+   https://github.com/ibpsa/modelica-ibpsa/issues/950 and
+   https://github.com/ibpsa/modelica-ibpsa/issues/1038
