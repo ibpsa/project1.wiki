@@ -56,6 +56,7 @@ Topics:
 - Refrigerants (Christian Vering).
 - Linearized actuator model (Antoine Gautier).
 - Vendor annotations in IBPSA library (Michael Wetter).
+- Assign and clean up old issues.
 - Other?
 
 Joint sessions: BOPTEST, DESTEST (numerics?), library for MPC?
