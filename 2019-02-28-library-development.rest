@@ -33,15 +33,11 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
 | Massimo Cimmino
-| Iago Cupeiro
 | Antoine Gautier
 | Bram van der Heijde
 | Jianjun Hu
 | Filip Jorissen
-| Ryan Rogers
 | Michael Wetter
 
 Minutes
@@ -52,10 +48,13 @@ Aachen Breakout groups
 
 Topics:
 
-- Next focus on individual libraries (10 min each).
+- Next focus on individual libraries (10 min each including discussions).
 - Refrigerants (Christian Vering).
-- Linearized actuator model (Antoine Gautier).
-- Vendor annotations in IBPSA library (Michael Wetter).
+- Linearized actuator model, and output signal of pressure-independent damper (Antoine Gautier).
+- Vendor annotations in IBPSA library, or adding additional attribute (Michael Wetter).
+- New models (geothermal (Massimo), heatpumps (physics-based, polynomial vs tables, Michael, Aachen))
+- fan coil (Filip, Iago)
+- additional validation in particular with measurements (parallel pumps, low flow in pressure drops, low lift heat pumps, borefields). Should some be in IBPSA_Validation library?
 - Assign and clean up old issues.
 - Other?
 
@@ -64,23 +63,31 @@ Joint sessions: BOPTEST, DESTEST (numerics?), library for MPC?
 Block to overwrite control signals
 ----------------------------------
 
-xxx
+Michael to check with Dave if this should be merged to master.
+
+Update about refactoring of regression tests
+--------------------------------------------
+
+Funnel included as comparison tool on a branch of BuildingsPy.
+Maybe another couple of weeks until we can test it externally.
 
 New media R290
 --------------
 
-xxx
+No discussions.
 
 Weather data reader
 -------------------
 
-xxx
-
+No discussions.
 
 Library restructuring
 ---------------------
 
-xxx
+No activity other than assigning media.
+
+Jianjun to check on https://github.com/ibpsa/modelica-ibpsa/issues/1072 and
+make a PR or fix remaining issues.
 
 Open issues
 -----------
@@ -91,7 +98,7 @@ See https://github.com/ibpsa/modelica-ibpsa/issues
 New action items
 ================
 
-xxx
+Michael to fill in breakout groups for Aachen meeting.
 
 Previous action items
 =====================
