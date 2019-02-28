@@ -22,12 +22,12 @@ Or Telephone:
 Agenda
 ------
 
-1. Block to overwrite and to send control signals (https://github.com/ibpsa/modelica-ibpsa/issues/1059).
-2. Update about refactoring of regression tests.
-3. New media R290 from Aachen (Christian).
-4. Weather data reader (https://github.com/ibpsa/modelica-ibpsa/issues/842)
-5. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
-6. Update regression tests to Dymola 2019FD01
+1. Aachen breakout groups
+2. Block to overwrite and to send control signals (https://github.com/ibpsa/modelica-ibpsa/issues/1059).
+3. Update about refactoring of regression tests.
+4. New media R290 from Aachen (Christian).
+5. Weather data reader (https://github.com/ibpsa/modelica-ibpsa/issues/842)
+6. Library restructuring: https://github.com/ibpsa/modelica-ibpsa/issues/778
 7. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
 Participants
