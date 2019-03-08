@@ -39,13 +39,23 @@ Participants
 Minutes
 =======
 
-Meeting organization
---------------------
+Update about registrations
+--------------------------
 
 xxx
 
-Registration site
------------------
+Keynote
+-------
+
+xxx
+
+Finalize agenda
+---------------
+
+xxx
+
+Breakout groups and topics, in particular joint sessions
+--------------------------------------------------------
 
 xxx
 
