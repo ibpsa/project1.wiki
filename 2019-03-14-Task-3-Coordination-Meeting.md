@@ -65,8 +65,8 @@ Date: March 14, 2019, 3pm Brussels time (UTC+1)
         * Yes > Ina sends Doodle for next week or week after
     * Michael: I will set up another meeting for the Network group
 * Actions:
-    * **Everyone:** add pitch idea to Google spreadsheet (BS2.2)
-    * **Everyone:** add ideas for links/collaborations with other WPs to Google spreadsheet (BS2.3)
+    * **Everyone:** add pitch idea to Google spreadsheet (BS2.2)(https://docs.google.com/spreadsheets/d/1--xhKE7Z4S9f82sk4AG_yH-yBRcO1pvC1jBz7CdsRb0/edit#gid=421244930)
+    * **Everyone:** add ideas for links/collaborations with other WPs to Google spreadsheet (BS2.3)(https://docs.google.com/spreadsheets/d/1--xhKE7Z4S9f82sk4AG_yH-yBRcO1pvC1jBz7CdsRb0/edit#gid=421244930)
     * **Ina:** set up Buildings meeting before Aachen meeting
     * **Michael:** set up Network meeting before Aachen meeting
 
