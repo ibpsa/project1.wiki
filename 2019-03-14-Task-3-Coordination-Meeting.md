@@ -34,7 +34,7 @@ Date: March 14, 2019, 3pm Brussels time (UTC+1)
         * Network
             * 30-45 min would be sufficient (additional time can be used for the Buildings group if they need more)
     * 1 session to introduce the application cases of Alessandro + to have some free presentations
-        * Michael: proposed a free presentation
+        * Michael: Overview of automated network generation and simplification.
         * Annelies: update on Modesto? 
             * Interesting to include some control in the DESTEST
         * Ina: could present her BS Rome paper
