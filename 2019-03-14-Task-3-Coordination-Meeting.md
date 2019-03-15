@@ -33,7 +33,7 @@ Date: March 14, 2019, 3pm Brussels time (UTC+1)
             * Ina highlights the main conclusions that I draw from this exercise
         * Network
             * 30-45 min would be sufficient (additional time can be used for the Buildings group if they need more)
-    * 1 session to introduce the application cases of Alessandro + to have some free presentations
+    * 1 session to introduce a template that will be used to collect application cases (Alessandro) + to have some free presentations
         * Michael: Overview of automated network generation and simplification.
         * Annelies: update on Modesto? 
             * Interesting to include some control in the DESTEST
@@ -50,10 +50,11 @@ Date: March 14, 2019, 3pm Brussels time (UTC+1)
             * Michael proposes to send pitch ideas upfront (by March 22)
                 * Only bullet points
                 * Add to the Google Spreadsheet at Session 2.2 (https://docs.google.com/spreadsheets/d/1--xhKE7Z4S9f82sk4AG_yH-yBRcO1pvC1jBz7CdsRb0/edit#gid=421244930)
-    * 1 session to join other WPs Links with other groups (1 session is a shared session with the others)
-        * Bram: there seems to be less activity in WP1.1 > if we have any issues, please report them to that group, so they can get into it
+    * 1 session to join other WPs (shared session with the others)
+        * **Links with other groups**
+        * Bram: there seems to be less activity in WP1.1 than in Annex60 > if we have any issues, please report them to that group, so they can get into it
         * Dirk: 
-            * Darren Robinson is leaving the project, so no leader anymore for the GIS part (this is a pity !)
+            * Darren Robinson is leaving the project, but Gerald Schweiger will take over as leader for the GIS part
             * Link with BIM is less strong
             * Opportunity with the BOPTEST (1.2), but probably in a later stage
         * Alessandro:
