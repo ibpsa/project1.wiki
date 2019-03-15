@@ -1,3 +1,22 @@
+# Contents
+
+<!-- TOC depthFrom:1 depthTo:6 withLinks:1 updateOnSave:1 orderedList:0 -->
+
+- [Contents](#contents)
+- [Task 3 Coordination Meeting](#task-3-coordination-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+- [Building modelling subgroup meeting](#building-modelling-subgroup-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+- [Building modelling subgroup meeting](#network-modelling-subgroup-meeting)
+	- [Agenda](#agenda)
+	- [Meeting information](#meeting-information)
+	- [Minutes](#minutes)
+<!-- /TOC -->
+
 # Task 3 Coordination Meeting
 
 Date: March 14, 2019, 3pm Brussels time (UTC+1)
@@ -17,6 +36,8 @@ Date: March 14, 2019, 3pm Brussels time (UTC+1)
 * Conference ID: 787350
 
 ## Minutes
+* Participants
+    * Present: Dirk Saelens, Ina De Jaeger (notes), Annelies Vandermeulen, Bram van der Heijde, Michael Mans, Alessandro Maccarini, Enora Garreau, Haris Shamsi, Igor Sartori
 * Who's joining in Aachen:
     * YES: Dirk, Ina, Alessandro, Annelies, Michael
     * NO: Bram, Haris 
