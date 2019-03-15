@@ -97,7 +97,7 @@ Date: March 14, 2019, 3pm Brussels time (UTC+1)
 * Network meeting: 
 
 # Building modelling subgroup meeting
-Date: March XX, 2019, XX Brussels time (UTC+1)
+Date: March 26, 2019, 2 pm Brussels time (UTC+1)
 
 ## Agenda
 
@@ -105,6 +105,13 @@ Date: March XX, 2019, XX Brussels time (UTC+1)
 * Finalize first modelling exercise
 
 ## Meeting information
+* [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/4GBT2VR7)      
+* Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/ina.dejaeger/4GBT2VR7?sl=1)
+* Join by phone
+   * +3216379898 (Heverlee)                   Dutch (Netherlands)
+   * +3216379897 (Heverlee)                   English (United States)  
+* [Find a local number](https://lyncdialin.kuleuven.be/)
+* Conference ID: 349894
 
 ## Minutes
 
