@@ -117,13 +117,17 @@ Date: March 26, 2019, 2 pm Brussels time (UTC+1)
 
 
 # Network modelling subgroup meeting
-Date: March XX, 2019, XX Brussels time (UTC+1)
+Date: March 26, 2019, 10 am Brussels time (UTC+1)
 
 ## Agenda
 
 * Preparation of Aachen meeting
 * Finalize first modelling exercise
+  * Calculation of the right insulation thickness
+  * Re-simulate the excercise
 
 ## Meeting information
+
+Were send to ibpsa-project-1-application-and-dissemination@googlegroups.com
 
 ## Minutes
