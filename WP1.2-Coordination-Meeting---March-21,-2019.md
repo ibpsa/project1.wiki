@@ -32,7 +32,7 @@ NREL	Kyle Benne
 
 Engie	Vlentin
 
-??	Antoine Gautier
+LBNL	Antoine Gautier
 
 PNNL	Sen Huang
 
