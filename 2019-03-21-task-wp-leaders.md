@@ -30,36 +30,32 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
  * Lieve Helsen
  * Dirk Saelens
+ * Alessandro Maccarini
  * Michael Wetter
 
 Minutes
 =======
 
-Update about registrations
---------------------------
-
-xxx
 
 Keynote
 -------
 
-xxx
+Christoph to organize keynote.
 
 Finalize agenda
 ---------------
 
-xxx
+Agenda is finalized, except for keynote.
 
 Breakout groups and topics, in particular joint sessions
 --------------------------------------------------------
 
-xxx
+The breakout groups have been somewhat rearranged to have more collaboration
+between DESTEST and 1.1
 
 New action items
 ================
 
-xxx
+Christoph to organize keynote.
