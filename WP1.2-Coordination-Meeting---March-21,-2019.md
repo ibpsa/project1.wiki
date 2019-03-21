@@ -30,7 +30,7 @@ NREL	Yanfei Li
 
 NREL	Kyle Benne
 
-Engie	Vlentin
+Engie	Valentin
 
 LBNL	Antoine Gautier
 
