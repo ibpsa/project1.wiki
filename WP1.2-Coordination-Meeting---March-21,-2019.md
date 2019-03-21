@@ -45,10 +45,13 @@ UniZG	Tea Zakula
 Agenda is approved
 
 ## 3.2. Introduction Tea Zakula
+
 Assistant professor from Zagreb University, now @ LBNL for 6 months. She has a PhD @ MIT on MPC and has been working on MPC for 10 years. Implementing multi-zone inverse comprenhensive room transfer functions models (miCRTF). These models have similarities with RC grey-box models but their parameters are easier to estimate. Tea and her team have MPC running in real buildings. Particularly, a 20 zones office building with FCU, fully glazed, concrete slabs between floors. In thisi building they observe that the MPC clearly shifts cooling to night time for optimal efficiency. 
 
 ## 3.3. Aachen meeting
-[Breakout sessions](https://docs.google.com/spreadsheets/d/1--xhKE7Z4S9f82sk4AG_yH-yBRcO1pvC1jBz7CdsRb0/edit#gid=2133906749) Finalized
+
+[Breakout sessions](https://docs.google.com/spreadsheets/d/1--xhKE7Z4S9f82sk4AG_yH-yBRcO1pvC1jBz7CdsRb0/edit#gid=2133906749) Finalized.
+
 To do: 
 Dave: Emulator Peer Review Guide and Checklist to be sent around.
 
