@@ -131,3 +131,24 @@ Date: March 26, 2019, 10 am Brussels time (UTC+1)
 Were send to ibpsa-project-1-application-and-dissemination@googlegroups.com
 
 ## Minutes
+
+#### Present
+
+Alessandro Maccarini, Felix Bünning, Annelies Vandermeulen, Michael Mans
+
+Finalizing first simulation exercise:
+- Felix implemented a revised version of the insulation thickness calculation for the pipes
+- With the right insulation, we got the same order of magnitude as with Dimosim
+- Revision of the bypass modelling is need, Anneliese is looking up some literature values for the bypass
+- @all need to redo simulations with fixed insulation thickness and new bypass values until end of the week, send results to Michael
+
+Preperation of the Aachen meeting:
+- Michael prepares some new result plots and an outlook of future work (see below)
+- Felix prepares some short introduction and what we already did until now
+
+Future work suggestions:
+- Combined heating and cooling with LTN
+- Distributed energy sources
+- Larger and meshed network (non symmetric) 
+- introduction of a more diverse load structure (new year of constructions, building types etc, direct link to the building modelling subgroup)
+- @all think about the next layout (suggestions welcome)
