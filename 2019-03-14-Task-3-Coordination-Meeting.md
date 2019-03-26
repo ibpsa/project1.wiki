@@ -139,7 +139,7 @@ Alessandro Maccarini, Felix Bünning, Annelies Vandermeulen, Michael Mans
 Finalizing first simulation exercise:
 - Felix implemented a revised version of the insulation thickness calculation for the pipes
 - With the right insulation, we got the same order of magnitude as with Dimosim
-- Revision of the bypass modelling is need, Anneliese is looking up some literature values for the bypass
+- Revision of the bypass modelling is need, Annelies is looking up some literature values for the bypass
 - @all need to redo simulations with fixed insulation thickness and new bypass values until end of the week, send results to Michael
 
 Preperation of the Aachen meeting:
