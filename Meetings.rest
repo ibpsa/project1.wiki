@@ -1,6 +1,8 @@
 Expert Meetings
 ===============
 
+* 4th expert meeting, Aug. 31 Sep. 1 at the Hotel Mediterraneo, Rome, prior to the IBPSA Building Simulation conference.
+
 * 3rd expert meeting, Apr. 3 and 4, 2019, in Aachen, Germany, organized by E3D and EBC
 
   * `Registration <https://github.com/ibpsa/project1/wiki/Registration-for-3rd-Expert-Meeting-IBPSA-Project-1,-Aachen>`_. *Registration deadline is March 17, 2019*
@@ -22,7 +24,6 @@ Expert Meetings
 
 Future expert meetings are intended
 
-* August 2019, maybe in Rome, Italy, co-located with BS'19.
 * Mar 2019, maybe in Montreal, organized by École Polytechnique de Montréal, Massimo, Cimmino.
 * Sep/Oct 2020, maybe in Dublin, organized by University College Dublin, James O'Donnell.
 * Feb/Mar 2021, maybe in Bilbao Eibar (40 min from Bilbao), hosted by Tekniker, Jesus Febres.
