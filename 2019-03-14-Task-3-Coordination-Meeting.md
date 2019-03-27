@@ -139,6 +139,7 @@ Haris Shamsi, Enora Garreau, Alessandro Maccarini, Oystein Ronneseth, Michael Ma
 
 ### Actions
 * Everyone reads Annex 60 report
+        * Considering the large number of pages of the Annex 60 report, Ina proposes to only read the part on the DESTEST, which corresponds to section 10.4 DESTEST (find it in html version [here](http://www.iea-annex60.org/finalReport/activity_2_2.html)).
 * Ina prepares outline of our report (based on Annex 60)
 * Enora prepares short overview of the GeoJSON format
 
