@@ -11,7 +11,7 @@
 	- [Agenda](#agenda)
 	- [Meeting information](#meeting-information)
 	- [Minutes](#minutes)
-- [Building modelling subgroup meeting](#network-modelling-subgroup-meeting)
+- [Network modelling subgroup meeting](#network-modelling-subgroup-meeting)
 	- [Agenda](#agenda)
 	- [Meeting information](#meeting-information)
 	- [Minutes](#minutes)
@@ -114,6 +114,33 @@ Date: March 26, 2019, 2 pm Brussels time (UTC+1)
 * Conference ID: 349894
 
 ## Minutes
+### Present
+Haris Shamsi, Enora Garreau, Alessandro Maccarini, Oystein Ronneseth, Michael Mans, Ina De Jaeger (notes)
+### Content
+* Latest results of the building models
+    * Trnsys model shows some weird behaviour for March, but is better for the other weeks > model is normally identical to DIMOSIM, so don't look further into it
+    * Still some differences in occupant schedule, but already so many iterations > leave as it is
+* Good idea to write documentation
+    * Documentation consists of 2 parts: building definition in a clear format that contains all of the required data + report of the methodology, encountered issues and results
+    * Enora proposes GeoJSON for the format of the building definition. She'll give a short overview at Aachen meeting. We should find a template that fits for all futures buildings as well + also ask input of Task 2 (what do they propose?) 
+    * Regarding the report: we should do that within the BS paper (research point of view) or a READ ME file (user point of view, which can be changed quickly + for modellers, it is nice to have a modelling guide on github) 
+    * Maybe take the annex 60 report as a basis + discuss in Aachen 
+* Aachen meeting
+    * Keep the thing we did rather short, but focus on the future work
+    * In future work: 
+        * gradually increase complexity
+        * network needs more diversity in heating loads and cooling loads > how can we generate more diverse heating and cooling loads, from easy to difficult? 
+        * Igor worked a lot with load profiles. Maybe, he can share some > discuss in Aachen
+        * impact of coupled zones is low, compared to the impact of different set points and internal gains > number of zones depends on future building definition and its function 
+* Summary: in Aachen, we should
+    * Discuss a template to model all different building models (one format for all, see also Spreadsheet what should be included)
+    * Discuss outline (prepared by Ina) for the written report with the method and results (input can be found in other format)
+    * [LARGEST PART] Discuss the future steps, how to proceed? 
+
+### Actions
+* Everyone reads Annex 60 report
+* Ina prepares outline of our report (based on Annex 60)
+* Enora prepares short overview of the GeoJSON format
 
 
 # Network modelling subgroup meeting
