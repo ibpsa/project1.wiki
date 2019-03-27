@@ -1,8 +1,9 @@
 IBPSA Modelica Library Coordination
 ===================================
 
-Date: March 28, 2019, 8am-9am Pacific Times *Canceled: To be rescheduled after the Aachen meeting*
+**Canceled: To be rescheduled after the Aachen meeting.**
 
+Date: March 28, 2019, 8am-9am Pacific Times 
 The purpose of this meeting is to coordinate the
 development https://github.com/ibpsa/modelica-ibpsa
 
