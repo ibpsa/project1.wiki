@@ -14,6 +14,7 @@ Location:
 
 ---------------------------------
 
+Slides are posted at https://github.com/ibpsa/project1/tree/master/meetings/2019-04-03-expert-meeting-aachen
 Wednesday, April 3rd, 2019
 -----------------------
 8:30 Welcome coffee.
