@@ -83,7 +83,7 @@ Location: As previous day.
 
 9:10 Break-out groups 2-1 (70 min) 
 
-* Web Conference : `IBPSA Project 1 Aachen <https://webconf.vc.dfn.de/ibpsap1aachen/>`_
+* Web Conference : `IBPSA Project 1 Aachen WebCon. <https://webconf.vc.dfn.de/ibpsap1aachen/>`_
 
 * Pass Code : IBPSAP1Aachen
 
