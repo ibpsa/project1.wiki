@@ -19,7 +19,7 @@
 
 # Task 3 Coordination Meeting
 
-Date: May14, 2019, 9am Brussels time (UTC+1)
+Date: May 14, 2019, 9am Brussels time (UTC+1)
 
 ## Agenda
 
