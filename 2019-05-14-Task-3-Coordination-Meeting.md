@@ -23,7 +23,13 @@ Date: May 14, 2019, 9am Brussels time (UTC+2)
 
 ## Agenda
 
-* Follow-up of Aachen meeting
+Follow-up of Aachen meeting
+* General
+    * Finalize template for DESTEST case descriptions
+    * Discuss Google Spreadsheet with results and the graphs (are quite heavy)
+* Buildings
+    * Present progress on modelling our first building in CityGML Energy ADE format (Karl-Heinz and Joachim are on it!)
+* ...
 
 ## Meeting information
 * [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/WP1BJYS3)      
