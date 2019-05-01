@@ -25,7 +25,7 @@ Date: May 14, 2019, 9am Brussels time (UTC+2)
 
 Follow-up of Aachen meeting
 * General
-    * Finalize template for DESTEST case descriptions
+    * Finalize template for DESTEST case descriptions + divide work to fill in template for first case
     * Discuss Google Spreadsheet with results and the graphs (are quite heavy)
 * Buildings
     * Present progress on modelling our first building in CityGML Energy ADE format (Karl-Heinz and Joachim are on it!)
