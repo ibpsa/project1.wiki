@@ -2,9 +2,9 @@ Expert Meetings
 ===============
 
 * 4th expert meeting, Aug. 31 and Sep. 1, 2019, at the Hotel Mediterraneo, Rome, prior to the IBPSA Building Simulation 2019 conference.
- 
+
   * `Registration <Registration-4th-Expert-Meeting-Rome>`_
-  * Agenda
+  * `Agenda <2019-08-31-Expert-Meeting-Agenda>`_
   * `Travel Information <2019-08-31-Expert-Meeting-Travel-Information>`_
 
 * 3rd expert meeting, Apr. 3 and 4, 2019, in Aachen, Germany, organized by E3D and EBC
