@@ -1,4 +1,4 @@
-Agenda (Preliminary)
+Agenda
 ======
 
 Location:
@@ -22,18 +22,18 @@ Wednesday, April 3rd, 2019
 
 9:00 Brief overview (MW and CvT) (Room Number 00.24)
 
-9:20 Welcome message 
+9:20 Welcome message
 
 9:30 Introduction of participants (all, 20 min)
 
-9:50 *Presentations from activities, recent work and presentation of work plans, list of institutes who committed to contribute* 
+9:50 *Presentations from activities, recent work and presentation of work plans, list of institutes who committed to contribute*
 
 * WP 1.1 Modelica library for design and operation (10 min, Michael Wetter)
 * WP 1.2 Model Predictive Control (10 min, Lieve Helsen)
 
 10:10 Coffee Break (30 min)
 
-10:40 Continue with presentations 
+10:40 Continue with presentations
 
 * WP 2.1 City Quarter Information Modeling (10 min, Gerald Schweiger)
 * WP 2.2 BIM (10 min, Christoph van Treeck)
@@ -49,7 +49,7 @@ Wednesday, April 3rd, 2019
 
 13:30 Project 1 publications (30 min)
 
-* Upcoming conferences 
+* Upcoming conferences
 * Joint paper web site and process for adding papers.
 * Text for `acknowledgement <Acknowledgement>`_ section.
 
@@ -65,7 +65,7 @@ Wednesday, April 3rd, 2019
 
 17:00 Adjourn
 
-19:00 Dinner at `Aposto Aachen <https://aachen.aposto.eu/>`_, Kapuzinergraben 19, 52062 Aachen 
+19:00 Dinner at `Aposto Aachen <https://aachen.aposto.eu/>`_, Kapuzinergraben 19, 52062 Aachen
 
 -------------------------------------------------------------------------------------------------------------
 
@@ -81,7 +81,7 @@ Location: As previous day.
 * Mailing lists for announcements
 * Breakout groups
 
-9:10 Break-out groups 2-1 (70 min) 
+9:10 Break-out groups 2-1 (70 min)
 
 * Web Conference : `IBPSA Project 1 Aachen WebCon. <https://webconf.vc.dfn.de/ibpsap1aachen/>`_
 
@@ -116,7 +116,5 @@ Location: As previous day.
 -------------------------------------------------------------------------------------------------------------
 
 The agenda for the break-out groups is at:
- 
+
 https://docs.google.com/spreadsheets/d/1--xhKE7Z4S9f82sk4AG_yH-yBRcO1pvC1jBz7CdsRb0/edit?usp=sharing
-
-
