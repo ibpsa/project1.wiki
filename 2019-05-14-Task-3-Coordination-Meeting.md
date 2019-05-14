@@ -41,8 +41,9 @@ Follow-up of Aachen meeting
 * Conference ID: 9414672
 
 ## Minutes
-Present: Dirk Saelens, Ina De Jaeger, Annelies Vandermeulen (notes), Alessandro Maccarini, Felix Bünning, Oystein Ronneseth, Enora Garreau
-Excused: Bram van der Heijde, Michael Mans, Igor Sartori
+**Present:** Dirk Saelens, Ina De Jaeger, Annelies Vandermeulen (notes), Alessandro Maccarini, Felix Bünning, Oystein Ronneseth, Enora Garreau
+
+**Excused:** Bram van der Heijde, Michael Mans, Igor Sartori
 
 **Overview of DESTEST report template**
 * The DESTEST use case report describes the model and its simulation results in detail, such that others can reproduce the model.
