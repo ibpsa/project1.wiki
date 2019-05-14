@@ -42,6 +42,43 @@ Follow-up of Aachen meeting
 
 ## Minutes
 
+**Overview of DESTEST report template**
+* The DESTEST use case report describes the model and its simulation results in detail, such that others can reproduce the model.
+   * Find someone to test the report. Is it reproduceable? Maybe Enora, someone else from Project 1, or students can test it. We could launch the idea at the next Expert meeting.
+   * Do we need a Discussion section? No, this document serves to help others reproduce the models, we don't need to explain the causes of differences between different models. Conclusion: it is OK as it is.
+   * How much detail is required? We could share the models, and add the link to the models in the report. Avoid the Appendix becoming too long.
+
+**Setting up the first DESTEST report**
+* First step: Authors BS paper copy-paste text to the template.
+* Second step: Add more detail
+* Ina and Felix distribute the work for the Building and Network side.
+
+**Result collection in the Google Docs**
+* Problem 1: A bit slow, but OK for now.
+* Problem 2: Google Doc figures are not compatible with Excel. Solution: either work in Google Docs, or download data and make your own figures in Excel.
+* Possible alternative for the future: Write a Python script to load data and plot figures. (Jupyter notebook?)
+
+**Building subgroup**
+* Modelling our first building in CityGML Energy ADE format
+  Karl-Heinz and Joachim are on it, They are working on our 2 zone models. The simulation in their toolchain 
+  (EnergyPlus) will give us extra results.
+* Ina will generate occupant schedules (before first case report is finished)
+* Michael works on diversification of building stock (after case description is finished) 
+
+**Network subgroup**
+* got Enora's results on heat losses closer to the rest
+* Working on the two extra KPI's. Some problems with the pressure at the critical substation, how to define it when using ideal decentralised pumps? Solution: look at pressure head of the pumps in the substation
+* In the future: go to a more detailed approach with a more realistic modelling of the mass flow rates/pressure losses.
+* New cases: wait for first case report to decide
+
+**Deadlines, meetings and others**
+* Deadline for the first case report: in one month, so 14/06/2019
+* Other things to do for next coordination meeting:
+   * Ina generates occupant schedules
+   * The KPI's for the network modelling group are defined and calculated for the first case
+   * Annelies works on the substation models
+* Next coordination meeting: around the first week of July
+
 ## Doodles for next meetings
 * Buildings meeting: 
 * Network meeting: 
