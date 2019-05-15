@@ -83,11 +83,17 @@ Follow-up of Aachen meeting
 * Next coordination meeting: around the first week of July
 
 ## Doodles for next meetings
-* Buildings meeting: 
+* Buildings meeting: [https://doodle.com/poll/bvn5vknqtd4unveh](https://doodle.com/poll/bvn5vknqtd4unveh)
 * Network meeting: 
+* Coordination meeting: [https://doodle.com/poll/azbxm6beqk7qhduy](https://doodle.com/poll/azbxm6beqk7qhduy) 
 
 # Building modelling subgroup meeting
 ## Agenda
+* Discuss results of stochastic occupant behaviour
+* How to include these stochastic occupant profiles in different simulation environments?
+* Proposal for office by Michael
+* Proposal for insulated SFD based on case report by Ina
+
 ## Meeting information
 ## Minutes
 ### Present
