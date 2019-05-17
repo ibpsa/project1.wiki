@@ -1,9 +1,7 @@
 IBPSA Modelica Library Coordination
 ===================================
 
-**Canceled: To be rescheduled after the Aachen meeting.**
-
-Date: March 28, 2019, 8am-9am Pacific Times 
+Date: May 28, 2019, 8am-9am Pacific Times
 The purpose of this meeting is to coordinate the
 development https://github.com/ibpsa/modelica-ibpsa
 
@@ -48,6 +46,11 @@ Participants
 Minutes
 =======
 
+Update to Modelica 2020 and MSL 3.2.3
+-------------------------------------
+
+xxxx
+
 Block to overwrite control signals
 ----------------------------------
 
@@ -58,13 +61,13 @@ New media R290
 
 xxx
 
-Weather data reader
--------------------
+Geothermal model
+----------------
 
 xxx
 
 
-Library restructuring
+Condensing coil model
 ---------------------
 
 xxx
