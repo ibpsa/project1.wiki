@@ -47,6 +47,7 @@ Coordination Meetings
 
 * WP 1.1 Modelica library development, July 29, 2019, 8-9am Pacific
 * WP 1.1 Modelica library development, July 10, 2019, 8-9am Pacific
+* `WP 2.1 Coordination Meeting, May 29, 2019 <019-05-29-Task-2.1-Coordination-Meeting>`_
 * `WP 1.1 Modelica library development, May 28, 2019 <2019-05-28-library-development>`_
 * `WP3 Application Coordination meeting, May 14, 2019 <2019-05-14-Task-3-Coordination-Meeting>`_
 * `Task and work package leaders, March 21, 2019 <2019-03-21-task-wp-leaders>`_
