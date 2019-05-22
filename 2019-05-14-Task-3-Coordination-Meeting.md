@@ -76,7 +76,7 @@ Follow-up of Aachen meeting
 * New cases: wait for first case report to decide
 
 **Deadlines, meetings and others**
-* Deadline for the first case report: in one month, so 14/06/2019
+* Deadline for the first case report: in one month, so 11/06/2019
 * Other things to do for next coordination meeting:
    * Ina generates occupant schedules
    * The KPI's for the network modelling group are defined and calculated for the first case
