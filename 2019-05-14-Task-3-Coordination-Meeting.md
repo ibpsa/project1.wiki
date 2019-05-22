@@ -90,12 +90,17 @@ Follow-up of Aachen meeting
 
 # Building modelling subgroup meeting
 ## Agenda
-* Discuss results of stochastic occupant behaviour
-* How to include these stochastic occupant profiles in different simulation environments?
-* Proposal for office by Michael
-* Proposal for insulated SFD based on case report by Ina
+* Case report
+    * Discuss current status + what needs to be finalized
+* Stochastic occupant behaviour
+    * Discuss results of stochastic occupant behaviour
+    * How to include these stochastic occupant profiles in different simulation environments?
+* Next steps
+    * Proposal for office by Michael
+    * Proposal for insulated SFD based on case report by Ina
 
 ## Meeting information
+
 ## Minutes
 ### Present
 
