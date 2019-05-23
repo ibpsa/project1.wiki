@@ -89,6 +89,7 @@ Follow-up of Aachen meeting
 * Coordination meeting: [https://doodle.com/poll/azbxm6beqk7qhduy](https://doodle.com/poll/azbxm6beqk7qhduy) 
 
 # Building modelling subgroup meeting
+Date: June 3, 2019, 5pm Brussels time (UTC+2)
 ## Agenda
 * Case report
     * Discuss current status + what needs to be finalized
@@ -100,6 +101,13 @@ Follow-up of Aachen meeting
     * Proposal for insulated SFD based on case report by Ina
 
 ## Meeting information
+* [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/YRQ3ZZC6)      
+* Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/ina.dejaeger/YRQ3ZZC6?sl=1)
+* Join by phone
+   * +3216379898 (Heverlee)                   Dutch (Netherlands)
+   * +3216379897 (Heverlee)                   English (United States)  
+* [Find a local number](https://lyncdialin.kuleuven.be/)
+* Conference ID: 5782572
 
 ## Minutes
 ### Present
