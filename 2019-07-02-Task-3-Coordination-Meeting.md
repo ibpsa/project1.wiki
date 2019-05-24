@@ -42,10 +42,9 @@ Date: July 2, 2019, 5pm Brussels time (UTC+2)
 * Conference ID: 580455 
 
 ## Minutes
-**Present:** 
+**Present:**
 
-**Excused:** 
-
+**Excused:** Igor Sartori
 
 ## Doodles for next meetings
 * Buildings meeting:
