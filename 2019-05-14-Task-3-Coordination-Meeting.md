@@ -85,7 +85,7 @@ Follow-up of Aachen meeting
 
 ## Doodles for next meetings
 * Buildings meeting: [https://doodle.com/poll/bvn5vknqtd4unveh](https://doodle.com/poll/bvn5vknqtd4unveh)
-* Network meeting: 
+* Network meeting: [https://doodle.com/poll/sfzyudh9h2taq3g5](https://doodle.com/poll/sfzyudh9h2taq3g5)
 * Coordination meeting: [https://doodle.com/poll/azbxm6beqk7qhduy](https://doodle.com/poll/azbxm6beqk7qhduy) 
 
 # Building modelling subgroup meeting
@@ -115,7 +115,13 @@ Date: June 3, 2019, 5pm Brussels time (UTC+2)
 **Excused:** Igor Sartori
 
 # Network modelling subgroup meeting
+Date: TBD
+
 ## Agenda
+* Simulation results for temperature and pressure drop at the critical substation,
+* Ina's template
+* Substation models
+
 ## Meeting information
 ## Minutes
 ### Present
