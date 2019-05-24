@@ -110,7 +110,9 @@ Date: June 3, 2019, 5pm Brussels time (UTC+2)
 * Conference ID: 5782572
 
 ## Minutes
-### Present
+**Present:**
+
+**Excused:** Igor Sartori
 
 # Network modelling subgroup meeting
 ## Agenda
