@@ -69,8 +69,13 @@ Actuator model revision
 -----------------------
 
 PR is done for damper model, but numerical problems exist in
-one of the regression tests that computes slow during transition to
-leakage flow.
+one of the regression tests that computes slow. More iteration steps 
+are taken inside the central flow domain where the flow rate is computed 
+as a fraction of the nominal value plus a regularization term. The issue 
+seems related to the regularization coefficient which scales with the inverse 
+of the pressure drop difference between fully closed and fully open position for
+the required flow rate. When the required flow rate is close to nominal this leads
+to a very low order of magnitude.
 
 New media R290
 --------------
