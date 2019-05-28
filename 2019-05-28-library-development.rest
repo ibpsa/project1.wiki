@@ -21,7 +21,7 @@ Or Telephone:
 Agenda
 ------
 
-1. Update to Modelica 2020
+1. Update to Dymola 2020
 2. Block to overwrite and to send control signals (https://github.com/ibpsa/modelica-ibpsa/issues/1059).
 3. Regression testing
 4. Actuator model revision
