@@ -124,7 +124,7 @@ Date: June 3, 2019, 5pm Brussels time (UTC+2)
 * Deadline to complete report is next Tuesday 11 June
 
 **NEXT STEP 1: Stochastic occupancy behavior and building envelope**
-* Ina modeled 16 different occupancy profiles using Python-based tool STROBE. The question is: how to exchange these 16 profiles into the different libraries and simulation tools? It looks like it is not a problem for other Modelica libraries and Dymosim, but it might be tricky for IDA ICE.
+* Ina modeled 16 different occupancy profiles using Python-based tool STROBE. The question is: how to exchange these 16 profiles with the different Modelica libraries and simulation tools? It looks like it is not a problem for other Modelica libraries and DIMOSIM, but it might be tricky for IDA ICE.
 * Ina will upload the files with 16 occupancy profiles next week
 * It is expected that each participant will carry out the new simulations using these stochastic profiles by the next expert meeting in Rome
 * Ina will provide 3 different building envelopes, probably based on TABULA (mainly changing insulation thickness)
