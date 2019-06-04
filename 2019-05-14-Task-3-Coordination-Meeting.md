@@ -110,7 +110,7 @@ Date: June 3, 2019, 5pm Brussels time (UTC+2)
 * Conference ID: 5782572
 
 ## Minutes
-**Present:** Ina De Jaeger, Alessandro Maccarini (notes), Oystein Ronneseth, Enora Garreau, MIchael Mans, Katy Hinkelman
+**Present:** Ina De Jaeger, Alessandro Maccarini (notes), Oystein Ronneseth, Enora Garreau, Michael Mans, Katy Hinkelman
 
 **Excused:** Igor Sartori
 
@@ -122,6 +122,18 @@ Date: June 3, 2019, 5pm Brussels time (UTC+2)
 * Enora works on the section "Results" (Ina will send Python files to Enora for graphs)
 * Still looking for someone to work on the section "Key performance indicators"
 * Deadline to complete report is next Tuesday 11 June
+
+**NEXT STEP 1: Stochastic occupancy behavior and building envelope**
+* Ina modeled 16 different occupancy profiles using Python-based tool STROBE. The question is: how to exchange these 16 profiles into the different libraries and simulation tools? It looks like it is not a problem for other Modelica libraries and Dymosim, but it might be tricky for IDA ICE.
+* Ina will upload the files with 16 occupancy profiles next week
+* It is expected that each participant will carry out the new simulations using these stochastic profiles by the next expert meeting in Rome
+* Ina will provide 3 different building envelopes, probably based on TABULA (mainly changing insulation thickness)
+
+**NEXT STEP 2: Office building**
+* Michael will send a summary of the office building currently used in TEASER. After that, we will discuss which is the best approach for implementing the model in the different simulation environments (we would like to automate the process, but probably not always possible).
+* Aiming to model and simulate the office building by the next expert meeting in Rome
+
+
 
 # Network modelling subgroup meeting
 Date: TBD
