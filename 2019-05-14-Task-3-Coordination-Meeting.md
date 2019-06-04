@@ -114,6 +114,15 @@ Date: June 3, 2019, 5pm Brussels time (UTC+2)
 
 **Excused:** Igor Sartori
 
+**DESTEST report**
+* General description is more or less done
+* Oysten works on the section "Thermal qualities"
+* Ina works on the section "Occupancy"
+* Alessandro works on the section "HVAC system"
+* Enora works on the section "Results" (Ina will send Python files to Enora for graphs)
+* Still looking for someone to work on the section "Key performance indicators"
+* Deadline to complete report is next Tuesday 11 June
+
 # Network modelling subgroup meeting
 Date: TBD
 
