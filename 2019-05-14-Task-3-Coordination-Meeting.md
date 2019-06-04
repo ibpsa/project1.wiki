@@ -116,7 +116,7 @@ Date: June 3, 2019, 5pm Brussels time (UTC+2)
 
 **DESTEST report**
 * General description is more or less done
-* Oysten works on the section "Thermal qualities"
+* Oysten works on the section "Thermal quality"
 * Ina works on the section "Occupancy"
 * Alessandro works on the section "HVAC system"
 * Enora works on the section "Results" (Ina will send Python files to Enora for graphs)
