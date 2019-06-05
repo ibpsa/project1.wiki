@@ -114,26 +114,39 @@ Date: June 3, 2019, 5pm Brussels time (UTC+2)
 
 **Excused:** Igor Sartori
 
-**DESTEST report**
+**DESTEST case report 1**
 * General description is more or less done
-* Oysten works on the section "Thermal quality"
+* Ina completes the work of Oystein on the section "Building geometry"
+* Oystein works on the section "Thermal quality"
 * Ina works on the section "Occupancy"
 * Alessandro works on the section "HVAC system"
 * Enora works on the section "Results" (Ina will send Python files to Enora for graphs)
 * Still looking for someone to work on the section "Key performance indicators"
+* Everyone adds a short description of their own models to the section "Comparative study"
 * Deadline to complete report is next Tuesday 11 June
 
 **NEXT STEP 1: Stochastic occupancy behavior and building envelope**
-* Ina modeled 16 different occupancy profiles using Python-based tool STROBE. The question is: how to exchange these 16 profiles with the different Modelica libraries and simulation tools? It looks like it is not a problem for other Modelica libraries and DIMOSIM, but it might be tricky for IDA ICE.
+* Ina modeled 16 different occupancy profiles using Python-based tool STROBE. The question is twofold: 
+    * is 16 profiles too much? or good? > Good
+    * how to exchange these 16 profiles with the different Modelica libraries and simulation tools? It looks like it is not a problem for other Modelica libraries and DIMOSIM, but it might be tricky for IDA ICE (decided that Oystein won't model all 16 profiles in IDA ICE).
 * Ina will upload the files with 16 occupancy profiles next week
-* It is expected that each participant will carry out the new simulations using these stochastic profiles by the next expert meeting in Rome
+* It is expected that each participant will carry out the new simulations using these stochastic profiles by the next expert meeting in Rome (except for Oystein in IDA ICE)
 * Ina will provide 3 different building envelopes, probably based on TABULA (mainly changing insulation thickness)
 
 **NEXT STEP 2: Office building**
 * Michael will send a summary of the office building currently used in TEASER. After that, we will discuss which is the best approach for implementing the model in the different simulation environments (we would like to automate the process, but probably not always possible).
 * Aiming to model and simulate the office building by the next expert meeting in Rome
 
-
+**ACTIONS**
+* By June 11: 
+    * All: finish first case report (see above)
+    * Ina: send description of the stochastic occupant profiles to everyone, so they can take a look and start modelling
+* By next Coordination meeting, July 2:
+    * Ina: present variations in thermal insulation on the single-family dwelling
+    * Michael: send description of office building somewhere before meeting, so everyone can read and we can discuss during the meeting
+* By Rome meeting, September 1:
+    * All: model and simulate the stochastic occupant profiles
+    * All: model and simulate the office building
 
 # Network modelling subgroup meeting
 Date: TBD
