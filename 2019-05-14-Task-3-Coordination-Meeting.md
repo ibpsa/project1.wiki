@@ -147,6 +147,9 @@ Date: June 3, 2019, 5pm Brussels time (UTC+2)
 * By Rome meeting, September 1:
     * All: model and simulate the stochastic occupant profiles
     * All: model and simulate the office building
+** Follow-up**
+* Ina has sent a description and an overview of the 16 proposed stochastic occupant profiles to the group. All details can be found [here](https://github.com/ibpsa/project1/tree/master/wp_3_2_destest/Buildings/SimpleDistrict/Occupants).
+
 
 # Network modelling subgroup meeting
 Date: TBD
