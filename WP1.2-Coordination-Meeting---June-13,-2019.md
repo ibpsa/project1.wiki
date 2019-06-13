@@ -62,7 +62,7 @@ IDEAS: yes included, based on occupancy and ventilation rates
 
 Buildings: inject in Fluid Connector
 
-IBPSA: trace substance flow source, needs to be related to number of occupants and activity level. IDEAS can be used as inspiration for common methodology (input: latent and sensible heat gain per person)  to be treated in WP1.1
+IBPSA: trace substance flow source, needs to be related to number of occupants and activity level. IDEAS can be used as inspiration for common methodology (input: latent and sensible heat gain per person), to be treated in WP1.1
 
 ### c. BOP-TEST framework
 
