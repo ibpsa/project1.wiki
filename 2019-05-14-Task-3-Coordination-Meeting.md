@@ -153,7 +153,7 @@ Date: June 3, 2019, 5pm Brussels time (UTC+2)
 
 
 # Network modelling subgroup meeting
-Date: TBD
+Date: 18/06/2019 17h-18h (Brussels time)
 
 ## Agenda
 * Simulation results for temperature and pressure drop at the critical substation,
@@ -161,5 +161,13 @@ Date: TBD
 * Substation models
 
 ## Meeting information
+* [Join Skype Meeting](https://meet.kuleuven.be/annelies.vandermeulen/HVQKC085)      
+* Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/annelies.vandermeulen/HVQKC085?sl=1)
+* Join by phone
+    +3216379898 (Heverlee)                   Dutch (Netherlands) 
+    +3216379897 (Heverlee)                   English (United States)  
+* [Find a local number](https://lyncdialin.kuleuven.be/)
+* Conference ID: 1584561 
+
 ## Minutes
 ### Present
