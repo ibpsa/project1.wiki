@@ -27,6 +27,8 @@ Date: July 2, 2019, 5pm Brussels time (UTC+2)
     * Discuss current status of the template for DESTEST case description 1 + divide remaining work
 * Buildings
     * Short update
+    * Proposal for insulated single-family dwelling (Ina)
+    * Proposal for office (Michael)
 * Network 
     * Short update
 * General
