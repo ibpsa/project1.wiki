@@ -34,6 +34,7 @@ Date: July 2, 2019, 5pm Brussels time (UTC+2)
     * Work on substation models (Annelies)
 * General
     * Discuss next steps
+    * Preparation of Rome meeting?
 
 ## Meeting information
 * [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/LF3KNNQM)      
