@@ -31,6 +31,7 @@ Date: July 2, 2019, 5pm Brussels time (UTC+2)
     * Proposal for office (Michael)
 * Network 
     * Short update
+    * Work on substation models (Annelies)
 * General
     * Discuss next steps
 
