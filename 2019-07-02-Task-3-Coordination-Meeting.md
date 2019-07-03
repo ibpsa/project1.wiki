@@ -46,9 +46,42 @@ Date: July 2, 2019, 5pm Brussels time (UTC+2)
 * Conference ID: 580455 
 
 ## Minutes
-**Present:**
+**Present:** Dirk Saelens, Ina De Jaeger, Annelies Vandermeulen, Alessandro Maccarini, Michael Mans, Kathryn Hinkelman
 
 **Excused:** Igor Sartori
+
+### Final version DESTEST paper submitted
+
+* Small changes: shortened text to make space for authors
+* Next steps: expansion to journal paper
+
+### Template: nearly finished
+
+**TODO (everyone): finalize the text!**
+
+Read the text, if you see something that could be changed or extended, do so yourself or leave a comment to ask someone 
+else
+
+**Deadline**: a week before the next coordination meeting (week of August 19)
+
+### Buildings group: Four tracks
+  
+1) 1 single family dwelling (SFD)
+2) 16 different occupant profiles for the SFD
+3) variations on the SFD: 2 renovations
+4) office building (Michael) - 6-zone model
+
+**TODO (building group):**
+ 
+1) Take a look at and comment/approve Michael's description of the office building 	**Deadline: the 12th of July**
+2) Model the building, **Deadline: the Rome meeting**
+
+### Network modelling
+* Working on new KPIs: still some strange results with pressure differences
+* Conclusion: important to describe how to model pressure differences and pumps in the template
+* Working on new substation models: Annelies will couple a DHN with a building by using one of these substation models.
+
+### Next meeting: The week of the 19th of August
 
 ## Doodles for next meetings
 * Buildings meeting:
