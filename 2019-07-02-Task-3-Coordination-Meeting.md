@@ -73,7 +73,7 @@ else
 
 **TODO (building group):**
  
-1) Take a look at and comment/approve Michael's description of the office building 	**Deadline: the 12th of July**
+1) Take a look at and comment/approve Michael's description of the office building [link-to-the-description](http://rwth-ebc.github.io/TEASER/archetypes.html#office)	**Deadline: the 12th of July**
 2) Model the building, **Deadline: the Rome meeting**
 
 ### Network modelling
