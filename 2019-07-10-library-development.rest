@@ -70,7 +70,7 @@ Regression testing
 
 Funnel is now integrated in BuildingsPy.
 All unit tests and plots are reported in html as a stream to html.
-Pending is last review by Michael and Filip.
+Pending is last review by Michael and Filip and then process https://github.com/ibpsa/modelica-ibpsa/pull/1167
 
 Need to design how/where to store results on a server.
 
