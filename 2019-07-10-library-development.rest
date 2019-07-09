@@ -95,6 +95,7 @@ Geothermal model
 ----------------
 
 In September will have a student working on borefield modeling.
+Will series connections be added for borefield?
 
 
 
