@@ -27,7 +27,7 @@ Agenda
 4. Regression testing
 5. Actuator model revision
 6. Update about refactoring of regression tests.
-7. New media R290 from Aachen (Christian).
+7. New media in Pull Request for R410A, R134a, R290 and R744 from Aachen (Christian).
 8. Geothermal model
 9. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
 
@@ -42,6 +42,7 @@ Participants
 | Ryan Rogers
 | Yash Shukla
 | Michael Wetter
+| Christian Vering
 
 Minutes
 =======
