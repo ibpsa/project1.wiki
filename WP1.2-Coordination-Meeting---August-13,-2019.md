@@ -34,7 +34,7 @@ PNNL	Sen Huang
 
 ### a. Emulators – development and internal review (checklist)
 
-
+![table](https://user-images.githubusercontent.com/22677958/63004326-6584cb80-be7a-11e9-967f-9ab53b94c586.PNG)
 
 Review checklist was modified by Dave, still to be finalized by Dave and Javier
 
