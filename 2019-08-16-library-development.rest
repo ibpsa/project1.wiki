@@ -1,0 +1,122 @@
+IBPSA Modelica Library Coordination
+===================================
+
+Date: August 16, 2019, 8am-9am Pacific Times
+The purpose of this meeting is to coordinate the
+development https://github.com/ibpsa/modelica-ibpsa
+
+
+Meeting information
+-------------------
+
+Join from PC, Mac, Linux, iOS or Android: https://lbnl.zoom.us/my/mwetter
+
+Or iPhone one-tap (US Toll):  +14086380968,6614042296# or +16465588656,6614042296#
+
+Or Telephone:
+    Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
+    Meeting ID: 661 404 2296
+    International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686mPy3rWEyKf4NROxLaeOV5J8
+
+Agenda
+------
+
+1. Update to Dymola 2020
+2. Condensing coil model.
+3. Regression testing
+4. Actuator model revision (https://github.com/ibpsa/modelica-ibpsa/pull/1189)
+5. Update about refactoring of regression tests. (https://github.com/ibpsa/modelica-ibpsa/pull/1167)
+6. New media in Pull Request for R410A, R134a, R290 and R744 from Aachen (Christian).
+7. Geothermal model
+8. Open pull requests and issues at https://github.com/ibpsa/modelica-ibpsa/issues
+
+Participants
+============
+
+*to be updated*
+
+| Massimo Cimmino
+| Antoine Gautier
+| Jianjun Hu
+| Donghun Kim
+| Yash Shukla
+| Michael Wetter
+| Christian Vering
+
+Minutes
+=======
+
+Rome meeting
+------------
+
+Organization of breakout groups,
+https://docs.google.com/spreadsheets/d/1S1jtQodwOKbmPqJn3CjThKlGw2_KZ8TZJ2iGjhJsFvc/edit#gid=559501630
+
+
+Update to Dymola 2020 and MSL 3.2.3
+-----------------------------------
+
+Once final version is released, update CI testing and make pull request.
+Tentatively to be done in August.
+
+
+Condensing coil model
+---------------------
+
+Discussion of
+https://github.com/ibpsa/modelica-ibpsa/issues/1109#issuecomment-507283640
+
+Donghun is looking at numerical issues and also on moving boundary approaches
+for partially wet coils.
+
+Regression testing
+------------------
+
+Funnel is now integrated in BuildingsPy.
+All unit tests and plots are reported in html as a stream to html.
+Pending is last review by Filip and then process https://github.com/ibpsa/modelica-ibpsa/pull/1167
+
+After the merge, the master branch of the IBPSA library need to be merged to all
+development branches (due to a new flag of BuildingsPy that suppresses the result verification for
+JModelica). Otherwise the CI tests will fail.
+
+Need to design how/where to store results on a server.
+
+Actuator model revision
+-----------------------
+
+xxx
+
+New media R290
+--------------
+
+xxx
+
+Geothermal model
+----------------
+
+In September will have a student working on borefield modeling.
+
+xxx
+
+
+Open issues
+-----------
+
+See https://github.com/ibpsa/modelica-ibpsa/issues
+
+
+New action items
+================
+
+xxx
+
+Previous action items
+=====================
+
+Antoine to make PR to change "Nominal condition" to  "Nominal conditions", and
+"Flow Coefficient" to "Flow coefficients".
+
+Michael to make last review of block to overwrite control signals and then PR to merge to master branch (https://github.com/ibpsa/modelica-ibpsa/issues/1059).
+
+Michael to update to Dymola 2020 when it is released.
