@@ -21,6 +21,7 @@ Or Telephone:
 Agenda
 ------
 
+1. Break-out sessions in Rome.
 1. Update to Dymola 2020
 2. Condensing coil model.
 3. Regression testing
@@ -38,10 +39,11 @@ Participants
 | Massimo Cimmino
 | Antoine Gautier
 | Jianjun Hu
+| Filip Jorissen
 | Donghun Kim
+| Christoph Nytsch-Geusen
 | Yash Shukla
 | Michael Wetter
-| Christian Vering
 
 Minutes
 =======
@@ -57,7 +59,7 @@ Update to Dymola 2020 and MSL 3.2.3
 -----------------------------------
 
 Once final version is released, update CI testing and make pull request.
-Tentatively to be done in August.
+Michael to update in the next days.
 
 
 Condensing coil model
@@ -69,35 +71,37 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1109#issuecomment-507283640
 Donghun is looking at numerical issues and also on moving boundary approaches
 for partially wet coils.
 
+Presentation and discussions is scheduled for Rome.
+
 Regression testing
 ------------------
 
 Funnel is now integrated in BuildingsPy.
 All unit tests and plots are reported in html as a stream to html.
-Pending is last review by Filip and then process https://github.com/ibpsa/modelica-ibpsa/pull/1167
+
+Michael to merge.
 
 After the merge, the master branch of the IBPSA library need to be merged to all
 development branches (due to a new flag of BuildingsPy that suppresses the result verification for
 JModelica). Otherwise the CI tests will fail.
 
 Need to design how/where to store results on a server.
+Requirements to be developed in Rome.
 
 Actuator model revision
 -----------------------
 
-xxx
+Antoine presents latest revision (https://github.com/ibpsa/modelica-ibpsa/pull/1189).
 
 New media R290
 --------------
 
-xxx
+No discussion (Christian had a scheduling conflict).
 
 Geothermal model
 ----------------
 
-In September will have a student working on borefield modeling.
-
-xxx
+No update, student of Massimo will start in September.
 
 
 Open issues
@@ -109,14 +113,12 @@ See https://github.com/ibpsa/modelica-ibpsa/issues
 New action items
 ================
 
-xxx
+Michael to merge new BuildingsPy verification.
 
 Previous action items
 =====================
 
 Antoine to make PR to change "Nominal condition" to  "Nominal conditions", and
 "Flow Coefficient" to "Flow coefficients".
-
-Michael to make last review of block to overwrite control signals and then PR to merge to master branch (https://github.com/ibpsa/modelica-ibpsa/issues/1059).
 
 Michael to update to Dymola 2020 when it is released.
