@@ -28,7 +28,7 @@ Expert Meetings
 
 Future expert meetings are intended
 
-* Mar 2019, maybe in Montreal, organized by École Polytechnique de Montréal, Massimo, Cimmino.
+* Mar 2019, in Montreal, organized by École Polytechnique de Montréal, Massimo, Cimmino. Week of Mar 2 to 6 is best due to mid-term break. Note Mar 23-25 is NAMUG conference.
 * Sep/Oct 2020, maybe in Dublin, organized by University College Dublin, James O'Donnell.
 * Feb/Mar 2021, maybe in Bilbao Eibar (40 min from Bilbao), hosted by Tekniker, Jesus Febres.
 * Sep/Oct 2021, maybe at EMPA, Switzerland, hosted by Felix Buenning
