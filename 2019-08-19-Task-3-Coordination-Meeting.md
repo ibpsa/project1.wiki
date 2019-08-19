@@ -22,7 +22,11 @@
 Date: August 19, 2019, 1pm Brussels time (UTC+2)
 
 ## Agenda
- * Update on buildings subgroup (Enora)
+ * Update on buildings subgroup 
+    - 16 profiles - update Enora
+    - office building?
+    - insulation standards of single-family dwelling?
+    - case report?
  * Update on network subgroup (Annelies)
  * Organisation of break-out sessions (Rome meeting)
  * Action points?
@@ -37,23 +41,29 @@ Date: August 19, 2019, 1pm Brussels time (UTC+2)
 * Conference ID: 1626805
 
 ## Minutes
-**Present:** 
+**Present:** Dirk Saelens, Annelies Vandermeulen (notes), Michael Mans, Alessandro Maccarini, Enora Garreau, Ina De Jaeger, Arash Erfani
 
 **Excused:** Felix Bünning, Igor Sartori
 
-## Doodles for next meetings
-* Buildings meeting:
-* Network meeting: 
-* Coordination meeting: 
+### Buildings group
 
-# Building modelling subgroup meeting
-## Agenda
-## Meeting information
-## Minutes
-### Present
+TO DO
+* Ina: send data format for 16 dwellings to building modelers, then make plots for Rome meeting
 
-# Network modelling subgroup meeting
-## Agenda
-## Meeting information
-## Minutes
-### Present
+### Network group
+* Annelies coupled the building to the network
+   * Grey boxes in Modelica model are replaced by building models of Ina
+   * Buildings have a PI controller (+ heating curve)
+   * Only space heating for now
+   * Problems:
+      * For some solvers: energy into the pipe does not equal energy out of the pipe
+      * Heat exchanger of Buildings library can act strangely
+      * Speed up ! Simulation of buildings only takes 160 minutes, simulations of buildings + network takes 24 * 60 minutes > 9 times slower ! This originates from adding the network + controllers ?
+
+TO DO
+* Annelies: prepare some slides to start discussion in Rome
+
+### Organisation of break-out sessions (Rome meeting)
+
+TO DO
+* Felix & Ina: prepare 2-3 slides for plenary opening session and send to Dirk (ask input of others!)
