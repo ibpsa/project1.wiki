@@ -22,7 +22,10 @@
 Date: August 19, 2019, 1pm Brussels time (UTC+2)
 
 ## Agenda
- * TBD
+ * Update on buildings subgroup (Enora)
+ * Update on network subgroup (Annelies)
+ * Organisation of break-out sessions (Rome meeting)
+ * Action points?
 
 ## Meeting information
 * [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/8DL3SCQ1)      
