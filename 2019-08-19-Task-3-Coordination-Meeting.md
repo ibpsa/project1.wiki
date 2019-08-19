@@ -39,7 +39,7 @@ Date: August 19, 2019, 1pm Brussels time (UTC+2)
 ## Minutes
 **Present:** 
 
-**Excused:** 
+**Excused:** Felix Bünning, Igor Sartori
 
 ## Doodles for next meetings
 * Buildings meeting:
