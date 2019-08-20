@@ -41,11 +41,19 @@ Date: August 19, 2019, 1pm Brussels time (UTC+2)
 * Conference ID: 1626805
 
 ## Minutes
-**Present:** Dirk Saelens, Annelies Vandermeulen (notes), Michael Mans, Alessandro Maccarini, Enora Garreau, Ina De Jaeger, Arash Erfani
+**Present:** Dirk Saelens, Annelies Vandermeulen (notes), Michael Mans, Alessandro Maccarini, Enora Garreau, Ina De Jaeger (notes), Arash Erfani
 
 **Excused:** Felix Bünning, Igor Sartori
 
 ### Buildings group
+* Occupancy profiles
+   * Enora: Differences between DIMOSIM and IDEAS are about 10-20% (similar to reference case)
+   * Alessandro will have finished simulations in Rome
+   * Guys from Norway: have to model occupants manually, so perhaps model one or two variations only?
+* To discuss: variations on renovations
+* Office building: 
+   * will be modelled by Arash for Leuven
+   * new version of TEASER coming: data format office building
 
 TO DO
 * Ina: send data format for 16 dwellings to building modelers, then make plots for Rome meeting
@@ -64,6 +72,11 @@ TO DO
 * Annelies: prepare some slides to start discussion in Rome
 
 ### Organisation of break-out sessions (Rome meeting)
+* Find the agenda here:
+  https://github.com/ibpsa/project1/wiki/2019-08-31-Expert-Meeting-Agenda
+  https://docs.google.com/spreadsheets/d/1S1jtQodwOKbmPqJn3CjThKlGw2_KZ8TZJ2iGjhJsFvc/edit#gid=559501630
+* First case report will be finalized in Rome
+
 
 TO DO
 * Felix & Ina: prepare 2-3 slides for plenary opening session and send to Dirk (ask input of others!)
