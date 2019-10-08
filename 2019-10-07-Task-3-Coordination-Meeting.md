@@ -38,8 +38,65 @@ Date: October 7, 2019, 5pm Brussels time (UTC+2)
 * Conference ID: 834794 
 
 ## Minutes
-**Present:**
-**Excused:**
+
+Present:
+
+- Alessandro Maccarini
+- Katy Hinkelman
+- Enora Garreau
+- Ina De Jaeger
+- David Rulff
+- Gaëlle Faure
+- Nicholas Long
+- Michael Mans (notes)
+
+Excused:
+- Annelies Vandermeulen
+- Dirk Saelens
+
+Agenda:
+
+### Buildings / Increasing complexity
+
+* Stochastic user profiles
+    * Buildings, Dimosim, IDEAS already simulated the profiles, Discussion on detail will take place in the a buildings subgroup meeting
+    * Initialise a new case report, all duplicate sections from the old report will be linked but not copied & pasted / will be copy & pasted when the first case report is finalized
+
+* Renovations / Retrofit:
+    * First results shown by IDEAS leading to a very high impact of the renovations. Hughe differences there, we will have a further look there.
+
+
+* Office:
+    * Start with Dirks proposal and 5 zones, maybe refined in later cases or with different modelling approches / 1-zone vs 5-zones / orientation based vs usage based
+
+
+* making results available: 
+    * Michael will ask Michael W. how to proceed with that. Should we host and only link the files to the github page for example?
+
+### Networks / next steps
+    
+* Network layouts:
+    * 2 more layouts one with 8 buildings and one with 32 buildings
+
+* First use case:
+    * Final result comparison needs to be provided by Michael M.
+
+* Michael will send a doodle, katy and gaelle will join the network group
+
+### Action points
+* Ina
+    * Send a doodle for a buildings meeting and next coordination meeting
+    * Discuss more in-depth the differences for the 16 occupants with Enora and Alessandro
+    * Take a look at the different renovations and their simulation results
+    * Send Dirk’s office to Michael
+* Michael 
+    * Send a doodle for a networks meeting
+
+### Doodles for next meetings
+* Coordination meeting: https://doodle.com/poll/q4kw7i8g47gwgvfb 
+* Buildings meeting: https://doodle.com/poll/uthhbtbdieezx5pi 
+* Networks meeting: https://doodle.com/poll/uxwad2e6zzkw7sbs 
+
 
 
 # Building modelling subgroup meeting
@@ -51,8 +108,7 @@ Date:
 ## Meeting information
 
 ## Minutes
-**Present:**
-**Excused:**
+
 
 
 # Network modelling subgroup meeting
