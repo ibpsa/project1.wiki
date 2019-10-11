@@ -44,6 +44,7 @@ Workshops
 
 Coordination Meetings
 =====================
+* `WP2.1 Coordination meeting, October 11, 2019 <2019-10-11-Task-21-Coordination-Meeting>`_
 * `WP3 Application Coordination meeting, October 7, 2019 <2019-10-07-Task-3-Coordination-Meeting>`_
 * `WP3 Application Coordination meeting, August 19, 2019 <2019-08-19-Task-3-Coordination-Meeting>`_
 * `WP 1.1 Modelica library development, August 16, 2019, 8-9am Pacific <2019-08-16-library-development>`_
