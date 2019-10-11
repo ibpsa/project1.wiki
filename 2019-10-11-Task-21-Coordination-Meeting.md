@@ -62,6 +62,8 @@ Julian Bischof
 Minutes
 =======
 
-* ...
-* ...
-* ...
+* Country specific data availability: GIT-Wiki (frequently updated); BauSIM Paper about country specific data
+* BauSIM: Abstract (end Oct); Draft Gerald (by Oct 16); Julian could present in Graz
+* Kanda: Where, when, how (Gerald ask Michael)
+* Draft paper: December
+* Next meeting: Beginning of December
