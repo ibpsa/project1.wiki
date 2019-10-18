@@ -101,14 +101,24 @@ Agenda:
 
 # Building modelling subgroup meeting
 
-Date:
+Date: October 28, 2019, 5pm Brussels time (GMT+1)
 
 ## Agenda
+ * TBD
 
 ## Meeting information
+* [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/1VJSHKVR)      
+* Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/ina.dejaeger/1VJSHKVR?sl=1)
+* Join by phone
+   * +3216379898 (Heverlee)                   Dutch (Netherlands)
+   * +3216379897 (Heverlee)                   English (United States)  
+* [Find a local number](https://lyncdialin.kuleuven.be/)
+* Conference ID: 5652350
 
 ## Minutes
 
+Present:
+Excused:
 
 
 # Network modelling subgroup meeting
