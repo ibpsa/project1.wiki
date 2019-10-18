@@ -44,6 +44,7 @@ Workshops
 
 Coordination Meetings
 =====================
+* `WP3 Application Coordination meeting, November 18, 2019 <2019-11-18-Task-3-Coordination-Meeting>`_
 * `WP2.2 Coordination meeting, October 15, 2019 <2019-10-15-Task2.2-Coordination-Meeting>`_
 * `WP2.1 Coordination meeting, October 11, 2019 <2019-10-11-Task-21-Coordination-Meeting>`_
 * `WP3 Application Coordination meeting, October 7, 2019 <2019-10-07-Task-3-Coordination-Meeting>`_
