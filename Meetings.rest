@@ -1,6 +1,12 @@
 Expert Meetings
 ===============
 
+* 5th expert meeting, May 6 and 7, 2020, at the Ecole Polytechnique de Montreal, hosted by Massimo Cimmino.
+
+  * Registration (TBD)
+  * `Agenda <2020-05-06-Expert-Meeting-Agenda>`_
+  * Travel Information (TBD)
+
 * 4th expert meeting, Aug. 31 and Sep. 1, 2019, at the Hotel Mediterraneo, Rome, prior to the IBPSA Building Simulation 2019 conference.
 
   * `Registration <Registration-4th-Expert-Meeting-Rome>`_
@@ -102,4 +108,3 @@ Coordination Meetings
 * `WP1.2 Coordination Meeting - June 13, 2019 <WP1.2-Coordination-Meeting---June-13,-2019>`_
 * `WP1.2 Coordination Meeting - August 13, 2019 <WP1.2-Coordination-Meeting---August-13,-2019>`_
 * `WP1.2 Coordination Meeting - October 8, 2019 <WP1.2-Coordination-Meeting---October-8,-2019>`_
-
