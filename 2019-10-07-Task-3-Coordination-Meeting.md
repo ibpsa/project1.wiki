@@ -120,11 +120,13 @@ Date: October 28, 2019, 5pm Brussels time (GMT+1)
 
 ### Building model comparison / Hicham’s proposal:
  * Hicham proposed to use the 
-   * median of the all model’s output as a reference (represented by 45deg angle strait line), 
-   * angles between linear regression models for different simulation tools wrt the reference,
-   * additional indicators to quantify the dynamics of the system, incl. those over the specific time step, fex. RMS over 24 hours
+   * median (or alternatively the mean average) of the all model’s output as a reference
+   * Use the model vs reference graph to graphically and qualitatively assess correctness of the tested model (are all the points on or close to the 45deg angle strait line Y=X) 
+   * angles between linear regression models for different simulation tools wrt the reference
+   * additional indicators to quantify the dynamics of the system, incl. those over the specific time step, fex. RMSE of the amplitude over 24 hours
    * the above can also be applied, when the average is calculated for the output of the specific modeling tool and taken as a reference instead of the total mean (for all the tools) to see how the new case fits to the reference and if there is any constant bias
-   * this is taken from Hicham’s sensor calibration experienced and is described in the [Google Document](https://docs.google.com/document/d/1aeWxrWMIfubJFKkWkyyOYXFwMJ9MF5jK6qmguLbjKJU/edit) with examples
+   * this is taken from Hicham’s experience of checking sensors behavior and calibration correctness in experimental investigations
+   * Have a look at [Google Document](https://docs.google.com/document/d/1aeWxrWMIfubJFKkWkyyOYXFwMJ9MF5jK6qmguLbjKJU/edit) with examples
 
 
  * Michael pointed out that the approach is similar to coefficient of determination and simple but effective
@@ -135,7 +137,7 @@ Date: October 28, 2019, 5pm Brussels time (GMT+1)
   * more or less copy-pasted the proposal in the existing report (but first discuss it with everyone and see next point)
   * ask everyone give their revisions to the document and give their input (as comments in the document linked above) 
   * discuss at the next coordination meeting (include in the agenda?), especially with Dirk and Ina
-  * Should we pick average as a reference and RMS as an amplitude?
+  * Should we pick average as a reference and RMSE and RMSE of the amplitude over 24h as KPIs?
 
 ### Office Building Modelling
 
