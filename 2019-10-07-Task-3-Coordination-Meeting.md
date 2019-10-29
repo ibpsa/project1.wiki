@@ -137,6 +137,39 @@ Date: October 28, 2019, 5pm Brussels time (GMT+1)
   * discuss at the next coordination meeting (include in the agenda?), especially with Dirk and Ina
   * Should we pick average as a reference and RMS as an amplitude?
 
+### Office Building Modelling
+
+* Office building definition: 
+  * document [link](https://docs.google.com/document/u/1/d/1DQYhZOmV4FIomdaxeXo1Wpotlc_cpXU9zA_RugsAV5w/edit) was sent before about office building, please see the recent 
+  * M will integrate additional information about the building, fex that we don’t simulate the whole building, just 3 floors. 
+  * We can already now start integrating the geometrical data into the table of the Office proposal document. M did not start the simulation yet, but he will start very soon.
+  * does somebody want to help out with filling up the document, in the first place, the information in the tables – mostly copy pasting work. M will send around the TEASER file with materials and usage in json format. The geometrical information with all the information about the building (such as floor plan) is already integrated in the [document](https://docs.google.com/document/u/1/d/1DQYhZOmV4FIomdaxeXo1Wpotlc_cpXU9zA_RugsAV5w/edit)
+
+* Alessandro: what is the number of thermal zones we need to model? Michael answers based on typical floor layout for the office Dirk sent, which can proposed in some of or all of the following 3 approaches:
+  * simple case (northern/southern zone, 2 for offices and 1 internal zone, doubt: 3 thermal zones in total or just in a single floor? This should be clarified with others);
+  * intermediate case, still simplified, but with larger amount of zones: probably picke up later on it, now start with the simplest case a.; 
+  * complex case: detailed with different office zones and in between some stairs, office zones with 2 orientations (this one is too detailed for the urban scale).
+  * most people said that they want to start modeling the a.
+
+* Vasco: why not consider a single zone with aggregated parameters and synthetic boundary conditions for the whole office building? (inspired by Energy+)
+  * M: if we take this approach, how do we take into account that different zones are used for different purposes, difference in heating/cooling, also can boundary conditions of different kinds be taken properly into account in different surfaces?
+  * K: in the libraries we want to use, there is a nice opportunity to couple zones, which we want to explore -> not very interesting to aggregate everything in A single zone. However, can Vasco (1) simulate one of the simplified models from point 2 (3 zones in total) as a single zone in E+, (2) compare to Modelica results, which other people obtain with different libraries? Vasco said that we can try this.
+  * M: Maybe doing single zone model in E+ is not the best idea, since we have to agree on a specific exercise for everyone and models with different number of zones constitute different exercises
+
+* Michael: how to model the internal zone in the simplified model we have agreed on?
+  * after discussion it was agreed to consider the internal zone as an empty space, a corridor
+  * differences: another usage of the zone than of the office space, boundary conditions
+  * Alessandro said would be nice to include loads later showing how the zone is used
+
+#### Actions on the office building:
+* Michael will send the proposal for the office, comparison of different simulation tools in this respect and the office building slides
+* People start modeling the simplified 3 zone building as a common exercise (2 office spaces, 1 corridor – empty space for now) – probably the deadline for the exercise will be given, when more people join in the subsequent meetings?
+
+### Excluded topics:
+1.	Stochastic user behavior has to be discussed at the next building meeting (maybe Ina will make an extra meeting for this for those who is involved in this part)
+2.	Renovation for the single-family dwelling- energy demands were a bit high, Ina will look into it and then again discuss in one of the next meetings
+
+
 
 
 ## Meeting information
