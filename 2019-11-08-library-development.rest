@@ -31,15 +31,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
-| Massimo Cimmino
 | Antoine Gautier
 | Jianjun Hu
+| Klaas de Jonge
 | Filip Jorissen
 | Donghun Kim
-| Christoph Nytsch-Geusen
-| Yash Shukla
+| Brendan Sullivan
 | Michael Wetter
 
 Minutes
@@ -52,26 +49,42 @@ Condensing coil model
 Discussion of
 https://github.com/ibpsa/modelica-ibpsa/issues/1109#issuecomment-507283640
 
+Donghun presents slides about Fuzzy Modeling approach applied to cooling coil model.
+
+Donghun to look into https://github.com/ibpsa/modelica-ibpsa/pull/1113
+and discuss with Filip offline.
+
 Regression testing
 ------------------
 
-Funnel is now integrated in BuildingsPy.
-All unit tests and plots are reported in html as a stream to html.
-
 Need to design how/where to store results on a server.
+Antoine to make specification and share it with Michael Manns.
 
 Actuator model revision
 -----------------------
 
 Latest revision at https://github.com/ibpsa/modelica-ibpsa/pull/1189.
 
+Antoine will enter an overview of parameter changes to be clear what changes,
+and afterwards make the change.
+
+Antoine to run the large models in the Buildings.Examples package to verify
+that model is robust.
+
+Antoine to benchmark C1 implementation of pressure-independent damper.
+For MPC, may need to replace this model with a C2 model (that does not output the
+actuator position).
+
 New media R290
 --------------
 
-xxx
+No update since July.
+Christian Vering to address https://github.com/ibpsa/modelica-ibpsa/pull/1180#issuecomment-512983189.
 
 Geothermal model
 ----------------
+
+No update.
 
 Student of Massimo will start in September.
 
@@ -92,7 +105,3 @@ Previous action items
 
 Antoine to make PR to change "Nominal condition" to  "Nominal conditions", and
 "Flow Coefficient" to "Flow coefficients".
-
-Michael to merge new BuildingsPy verification.
-
-Michael to update to Dymola 2020 when it is released.
