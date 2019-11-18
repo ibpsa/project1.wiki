@@ -28,6 +28,7 @@ Date: November 18, 2019, 5pm Brussels time (UTC+2)
     * Definition of office building (Michael)
     * Update from new modelers?
  * Update on network subgroup 
+    * Two new network layouts almost finished
  * Error calculation: "Suggestion of references for the comparison of the cases and suggestion of metrics to compare those cases to the reference. Have a look at [this google doc](https://docs.google.com/document/d/1aeWxrWMIfubJFKkWkyyOYXFwMJ9MF5jK6qmguLbjKJU/edit?usp=sharing) and feel free to comment." - Hicham Johra
  * Action points?
 
