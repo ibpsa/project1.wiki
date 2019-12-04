@@ -26,6 +26,8 @@ Klaas to present CONTAM-like presentation.
 Filip to present refactor of inverseX (1/X).
 (See also conditions in https://doi.org/10.1080/19401493.2013.765506)
 
+Update on geothermal models (Massimo)
+
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
 Participants
