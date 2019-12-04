@@ -28,6 +28,8 @@ Filip to present refactor of inverseX (1/X).
 
 Update on geothermal models (Massimo)
 
+Update to Dymola 2020x (Michael)
+
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
 Participants
