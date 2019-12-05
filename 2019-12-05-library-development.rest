@@ -54,9 +54,11 @@ xxx
 New action items
 ================
 
-xxx
+
 
 Previous action items
 =====================
 
-xxx
+Fluid Property models (RWTH)
+RWTH intern development of R134a, R410A, R32, R407C, R290 and R744 merge in December, Paper in March - Sorry for not attending last call and today. Unfortunately really busy days recently! 
+Are there further fluid models of interest? We can add some more due to master's thesis.
