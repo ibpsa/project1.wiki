@@ -22,6 +22,7 @@
 Date: January 23, 2020, 4pm Brussels time (CET)
 
 ## Agenda
+ * Finalize the template for the collection of case studies in “WP3.2 Application” 
  * Update on buildings subgroup 
  * Update on network subgroup 
  * Action points?
