@@ -50,6 +50,7 @@ Workshops
 
 Coordination Meetings
 =====================
+* `WP2.2 Coordination meeting, January 13, 2020 <2020-01-13-Task2.2-Coordination-Meeting>`_
 * `WP 2.1  Coordination meeting, February 11, 2020 <2020-02-11-WP2.1-Coordination-meeting>`_
 * `WP3 Application Coordination meeting, January 23, 2020 <2020-01-23-Task-3-Coordination-Meeting>`_
 * `WP 1.1 Modelica library development, January 20, 2020, 8-9am Pacific <2020-01-20-library-development>`_
