@@ -34,6 +34,8 @@ Change to CVode as default solver (Michael)
 
 Pressure as state (Michael brief update)
 
+Making homotopyInitialization a constant, and maybe deprecate it?
+
 Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
