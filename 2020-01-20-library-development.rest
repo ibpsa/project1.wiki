@@ -32,6 +32,8 @@ Update regarding JModelica/OCT (Michael)
 
 Change to CVode as default solver (Michael)
 
+Pressure as state (Michael brief update)
+
 Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
@@ -72,4 +74,3 @@ Klaas to make pull request for new air flow models.
 Fluid Property models (RWTH)
 RWTH intern development of R134a, R410A, R32, R407C, R290 and R744 merge in December, Paper in March
 Are there further fluid models of interest? We can add some more due to master's thesis.
-
