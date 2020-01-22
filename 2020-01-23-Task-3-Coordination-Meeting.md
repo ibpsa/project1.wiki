@@ -22,10 +22,27 @@
 Date: January 23, 2020, 4pm Brussels time (CET)
 
 ## Agenda
- * Finalize the template for the collection of case studies in “WP3.2 Application” 
- * Update on buildings subgroup 
- * Update on network subgroup 
- * Action points?
+
+* WP3.2 Application – case study template – Alessandro 
+* WP3.1 Destest
+    * Buildings
+        * First building
+            * Comparison of solar radiation from Enora, Alessandro, Ina
+            * Different occupant behavior
+            * Comparison of results from Enora, Alessandro, Ina
+        * Renovations
+            * Comparison of results from Enora, Ina
+        * Office building
+            * Show where to find the description
+            * Discuss the description
+            * Who will model?
+    * Network
+        * First layout: update?
+        * New layout: update?
+    * Results
+        * Where to store?
+        * How to compare? 
+            * Document by Hicham available [here](https://docs.google.com/document/d/1aeWxrWMIfubJFKkWkyyOYXFwMJ9MF5jK6qmguLbjKJU/edit) 
 
 ## Meeting information
 * [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/7R111CVY)      
