@@ -23,7 +23,7 @@ Wednesday, May 6, 2020
 9:50 *Presentations from activities, recent work and presentation of work plans, list of institutes who committed to contribute*
 
 * WP 1.1 Modelica library for design and operation (10 min, Michael Wetter)
-* WP 1.2 Model Predictive Control (10 min, Lieve Helsen)
+* WP 1.2 Model Predictive Control (10 min, Lieve Helsen and David Blum)
 
 10:10 Coffee Break (30 min)
 
@@ -92,7 +92,7 @@ Location: As previous day.
 16:00 Summary and action items of break-out groups (each activity leader 5 min each)
 
 * WP 1.1 Modelica library for design and operation (Michael Wetter)
-* WP 1.2 Model Predictive Control (Lieve Helsen)
+* WP 1.2 Model Predictive Control (Lieve Helsen and David Blum)
 * WP 2.1 City Quarter Information Modeling (Gerald Schweiger)
 * WP 2.2 BIM (Christoph van Treeck)
 * WP 3.1 District energy DESTEST (Dirk Saelens)
