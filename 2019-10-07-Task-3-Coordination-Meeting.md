@@ -171,9 +171,6 @@ Date: October 28, 2019, 5pm Brussels time (GMT+1)
 1.	Stochastic user behavior has to be discussed at the next building meeting (maybe Ina will make an extra meeting for this for those who is involved in this part)
 2.	Renovation for the single-family dwelling- energy demands were a bit high, Ina will look into it and then again discuss in one of the next meetings
 
-
-
-
 ## Meeting information
 * [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/1VJSHKVR)      
 * Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/ina.dejaeger/1VJSHKVR?sl=1)
@@ -182,22 +179,3 @@ Date: October 28, 2019, 5pm Brussels time (GMT+1)
    * +3216379897 (Heverlee)                   English (United States)  
 * [Find a local number](https://lyncdialin.kuleuven.be/)
 * Conference ID: 5652350
-
-## Minutes
-
-Present:
-Excused:
-
-
-# Network modelling subgroup meeting
-
-Date:
-
-## Agenda
-
-## Meeting information
-
-## Minutes
-**Present:**
-**Excused:**
-
