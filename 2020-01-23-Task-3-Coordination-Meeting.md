@@ -28,7 +28,7 @@ Date: January 23, 2020, 4pm Brussels time (CET)
     * Buildings
         * First building
             * Comparison of solar radiation from Enora, Alessandro, Ina
-            * Different occupant behavior
+        * Different occupant behavior
             * Comparison of results from Enora, Alessandro, Ina
         * Renovations
             * Comparison of results from Enora, Ina
