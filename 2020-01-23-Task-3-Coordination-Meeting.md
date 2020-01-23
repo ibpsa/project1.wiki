@@ -27,6 +27,7 @@ Date: January 23, 2020, 4pm Brussels time (CET)
 * WP3.1 Destest
     * Buildings
         * First building
+            * New model of Lien in Trnsys
             * Comparison of solar radiation from Enora, Alessandro, Ina
         * Different occupant behavior
             * Comparison of results from Enora, Alessandro, Ina
