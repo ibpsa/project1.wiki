@@ -8,6 +8,10 @@ Montréal (Québec) H3T 1J4
 
 [Google Maps](https://www.google.com/maps/place/Polytechnique+Montr%C3%A9al/@45.504384,-73.6128829,15z/data=!4m5!3m4!1s0x0:0xda267ca95684133e!8m2!3d45.504384!4d-73.6128829)
 
+## Visa and Electronic Travel Authorization (eTA)
+
+Note that **most people need a visa OR an Electronic Travel Authorization (eTA) to travel to Canada – not both**. Some people may only need their valid passport. See https://www.cic.gc.ca/english/visit/visas.asp.
+
 ## Recommendend Hotels in Montréal
 
 |	Number	|	Hotel	|	Google Maps	|	Notes	|
