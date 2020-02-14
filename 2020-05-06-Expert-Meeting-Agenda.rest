@@ -8,6 +8,11 @@ Location:
 
 ---------------------------------
 
+Slides are available at https://github.com/ibpsa/project1/tree/master/meetings/2020-05-06-expert-meeting-montreal
+
+For break-out sessions, see 
+`breakout session agenda <https://docs.google.com/spreadsheets/d/1BFnOBpuz7tbgVkgnwapX6qrPXEWVAUjcNaryGHre4QM/edit#gid=421244930>`_.
+
 
 Wednesday, May 6, 2020
 ----------------------
