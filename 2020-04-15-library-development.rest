@@ -1,0 +1,115 @@
+IBPSA Modelica Library Coordination
+===================================
+
+Date: April 15, 2020, 8am-9am Pacific Times
+The purpose of this meeting is to coordinate the
+development https://github.com/ibpsa/modelica-ibpsa
+
+
+Meeting information
+-------------------
+
+Join from PC, Mac, Linux, iOS or Android: https://lbnl.zoom.us/my/mwetter
+
+Or iPhone one-tap (US Toll):  +14086380968,6614042296# or +16465588656,6614042296#
+
+Or Telephone:
+    Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
+    Meeting ID: 661 404 2296
+    International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686mPy3rWEyKf4NROxLaeOV5J8
+
+Agenda
+------
+
+CONTAM-style models (Klaas)
+
+Update on geothermal models (Massimo)
+
+Change to CVode as default solver (Michael)
+
+Pressure as state (Michael brief update)
+
+Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
+
+Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
+
+Participants
+============
+
+*to be updated*
+
+| Massimo Cimmino
+| Moritz Lauster
+| Filip Jorissen
+| Donghun Kim
+| Christian Vehring
+| Michael Wetter
+
+Minutes
+=======
+
+Refrigerant media
+-----------------
+
+xxx
+
+CONTAM-style models (Klaas)
+---------------------------
+
+xxx
+
+
+Update on geothermal models (Massimo)
+-------------------------------------
+
+xxx
+
+
+Change to CVode as default solver (Michael)
+-------------------------------------------
+
+xxx
+
+Pressure as state (Michael brief update)
+----------------------------------------
+
+xxx
+
+
+Visual enhancements of PartialTwoPort
+-------------------------------------
+Issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
+See notes on ticket.
+
+Progress on pull requests
+-------------------------
+
+All should work on the pull requests or open tickets.
+
+New action items
+================
+
+xxx
+
+Previous action items
+=====================
+
+Michael to make `homotopyInitialization` a constant, and add warning that it is deprecated if homotopy is disabled.
+In future releases, could remove non-homotopy alltogether.
+
+Christian to work with Massimo on seeing what borefield measurement data Aachen
+could be providing.
+
+Michael to work on converting models to CVode for Dymola CI testing.
+
+Michael to open a ticket that would allow showing how much valves are open
+and how big the speed of pumps are.
+
+Michael to open ticket to use a scope such as shown in the top graphic of
+issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
+
+Klaas to make pull request for new air flow models.
+
+Fluid Property models (RWTH)
+RWTH intern development of R134a, R410A, R32, R407C, R290 and R744 merge in December, Paper in March
+Are there further fluid models of interest? We can add some more due to master's thesis.

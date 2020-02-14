@@ -9,12 +9,11 @@ Location:
 ---------------------------------
 
 
-
 Wednesday, May 6, 2020
 ----------------------
 8:30 Welcome coffee.
 
-9:00 Brief overview (MW and JF)
+9:00 Brief overview (MW and Jerome Frisch)
 
 9:20 Welcome message
 
@@ -98,11 +97,15 @@ Location: As previous day.
 * WP 3.1 District energy DESTEST (Dirk Saelens)
 * WP 3.2 Application (Alessandro Maccarini)
 
-16:50 Closing remarks and next expert meeting (MW, CvT)
+16:50 Closing remarks and next expert meeting (MW, Jerome Frisch)
 
 17:00 Adjourn
+
+xx:xx Public event "Applications of simulation towards the design and operation of building and community energy systems"
 
 
 -------------------------------------------------------------------------------------------------------------
 
-The agenda for the break-out groups TBD
+The agenda for the break-out groups is at:
+
+https://docs.google.com/spreadsheets/d/1BFnOBpuz7tbgVkgnwapX6qrPXEWVAUjcNaryGHre4QM/edit#gid=421244930
