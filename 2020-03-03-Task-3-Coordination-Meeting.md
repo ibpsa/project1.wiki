@@ -20,6 +20,8 @@
 # Task 3 Coordination Meeting
 
 Date: CANCELLED _March 3, 2020, 4pm Brussels time (CET)_
+
+
 Ina will send Doodle to schedule new meeting!
 
 ## Agenda
