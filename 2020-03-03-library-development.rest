@@ -21,11 +21,13 @@ Or Telephone:
 Agenda
 ------
 
-CONTAM-style models (Klaas)
+Dynamic icons (Michael)
+
+Refrigerant media (Christian)
 
 Update on geothermal models (Massimo)
 
-Change to CVode as default solver (Michael)
+CONTAM-style models (Klaas)
 
 Pressure as state (Michael brief update)
 
@@ -48,8 +50,22 @@ Participants
 Minutes
 =======
 
-Refrigerant media
------------------
+Break-out sessions for Montreal meeting
+---------------------------------------
+
+Agenda at https://github.com/ibpsa/project1/wiki/2020-05-06-Expert-Meeting-Agenda
+and at
+https://docs.google.com/spreadsheets/d/1BFnOBpuz7tbgVkgnwapX6qrPXEWVAUjcNaryGHre4QM/edit#gid=421244930
+
+
+Dynamic icons (Michael)
+-----------------------
+
+https://github.com/ibpsa/modelica-ibpsa/issues/1294
+
+
+Refrigerant media (Christian)
+-----------------------------
 
 xxx
 
@@ -81,6 +97,7 @@ Visual enhancements of PartialTwoPort
 Issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
 See notes on ticket.
 
+
 Progress on pull requests
 -------------------------
 
@@ -96,6 +113,8 @@ Previous action items
 
 Michael to make `homotopyInitialization` a constant, and add warning that it is deprecated if homotopy is disabled.
 In future releases, could remove non-homotopy alltogether.
+
+Michael to work on changing CVode as default solver.
 
 Christian to work with Massimo on seeing what borefield measurement data Aachen
 could be providing.
