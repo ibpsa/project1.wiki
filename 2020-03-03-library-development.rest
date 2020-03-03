@@ -42,13 +42,10 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-*to be updated*
-
 | Massimo Cimmino
-| Moritz Lauster
-| Filip Jorissen
-| Donghun Kim
-| Christian Vehring
+| Jianjun Hu
+| Antoine Gautier
+| Jing Wang (CU Boulder)
 | Michael Wetter
 
 Minutes
@@ -67,46 +64,52 @@ ASHRAE 140 Weather Drivers Field Trial
 
 First round of results by the end of March.
 
+If any volunteer for running tests, please send email to Michael Wetter.
+Should probably take about 2 to 3 working days.
+
 
 Dynamic icons (Michael)
 -----------------------
 
+See notes on issue
 https://github.com/ibpsa/modelica-ibpsa/issues/1294
 
 
 Refrigerant media (Christian)
 -----------------------------
 
-xxx
+No discussion.
 
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+No discussion. Klaas sent an update, will be reviewed separate from the call.
 
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
+No update, works on math formulations.
 
 
 Change to CVode as default solver (Michael)
 -------------------------------------------
 
-xxx
+No activity yet.
 
 Pressure as state (Michael brief update)
 ----------------------------------------
 
-xxx
+No update since last call.
 
 
 Visual enhancements of PartialTwoPort
 -------------------------------------
+
 Issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
 See notes on ticket.
 
+No activity.
 
 Progress on pull requests
 -------------------------
@@ -116,15 +119,14 @@ All should work on the pull requests or open tickets.
 New action items
 ================
 
-xxx
+Volunteers who could run the ASHRAE 140 test on the weather data reader please
+contact Michael Wetter.
 
 Previous action items
 =====================
 
 Michael to make `homotopyInitialization` a constant, and add warning that it is deprecated if homotopy is disabled.
 In future releases, could remove non-homotopy alltogether.
-
-Michael to work on changing CVode as default solver.
 
 Christian to work with Massimo on seeing what borefield measurement data Aachen
 could be providing.
