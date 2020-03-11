@@ -1,6 +1,8 @@
 Draft Agenda
 ============
 
+**This meeting is postponed to fall 2020**
+
 Location:
 
  | Ecole Polytechnique de Montreal
@@ -10,12 +12,12 @@ Location:
 
 Slides are available at https://github.com/ibpsa/project1/tree/master/meetings/2020-05-06-expert-meeting-montreal
 
-For break-out sessions, see 
+For break-out sessions, see
 `breakout session agenda <https://docs.google.com/spreadsheets/d/1BFnOBpuz7tbgVkgnwapX6qrPXEWVAUjcNaryGHre4QM/edit#gid=421244930>`_.
 
 
-Wednesday, May 6, 2020
-----------------------
+xxx, 2020
+---------
 8:30 Welcome coffee.
 
 9:00 Brief overview (MW and Jerome Frisch)
@@ -67,8 +69,8 @@ Wednesday, May 6, 2020
 
 -------------------------------------------------------------------------------------------------------------
 
-Thursday, May 7, 2020
-------------------------
+xxx, 2020
+---------
 
 Location: As previous day.
 
