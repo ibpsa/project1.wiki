@@ -1,0 +1,41 @@
+Draft Agenda
+============
+
+Time: Wednesday, May 6, 2020, 8am-11am  Pacific Daylight Time
+
+Location: Zoom meeting
+
+Join from PC, Mac, Linux, iOS or Android: https://lbnl.zoom.us/j/6614042296
+
+Or iPhone one-tap (US Toll):  +14086380968,6614042296# or +16465588656,6614042296#
+
+Or Telephone:
+    Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
+    Meeting ID: 661 404 2296
+    International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686mPy3rWEyKf4NROxLaeOV5J8
+
+---------------------------------
+
+Slides are available at https://github.com/ibpsa/project1/tree/master/meetings/2020-05-06-expert-meeting-montreal
+
+
+Wednesday, May 6, 2020
+----------------------
+
+8:00 Brief overview (MW and Jerome Frisch)
+
+9:20 *Presentations from activities, recent work and presentation of work plans*
+
+* WP 1.1 Modelica library for design and operation (10 min, Michael Wetter)
+* WP 1.2 Model Predictive Control (10 min, Lieve Helsen and David Blum)
+* WP 2.1 City Quarter Information Modeling (10 min, Gerald Schweiger)
+* WP 2.2 BIM (10 min, Jerome Frisch)
+* WP 3.1 District energy DESTEST (10 min, Dirk Saelens)
+* WP 3.2 Application (10 min, Alessandro Maccarini)
+
+10:20 Project 1 publications
+
+* Text for `acknowledgement <Acknowledgement>`_ section.
+
+10:30 Feedback and next steps
+11:00 Adjourn
