@@ -41,6 +41,7 @@ Participants
 *to be updated*
 
 | Massimo Cimmino
+| Antoine Gautier
 | Moritz Lauster
 | Filip Jorissen
 | Donghun Kim
@@ -77,6 +78,10 @@ Pressure as state (Michael brief update)
 
 xxx
 
+New default for time constant in PartialFlowSensor
+--------------------------------------------------
+
+xxx
 
 Visual enhancements of PartialTwoPort
 -------------------------------------
