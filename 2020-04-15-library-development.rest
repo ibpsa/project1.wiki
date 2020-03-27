@@ -29,7 +29,7 @@ Change to CVode as default solver (Michael)
 
 Pressure as state (Michael brief update)
 
-New default for `tau` in `PartialFlowSensor` (Antoine and Michael)
+New default for time constant in PartialFlowSensor (Antoine and Michael)
 
 Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
 
