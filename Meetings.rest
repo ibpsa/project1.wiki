@@ -33,10 +33,11 @@ Expert Meetings
 
 Future expert meetings are intended
 
-* Sep/Oct 2020, maybe in Dublin, organized by University College Dublin, James O'Donnell.
-* Feb/Mar 2021, maybe in Bilbao Eibar (40 min from Bilbao), hosted by Tekniker, Jesus Febres.
-* Sep/Oct 2021, maybe at EMPA, Switzerland, hosted by Felix Buenning
-* Feb/Mar 2022, maybe at LBNL, California, hosted by Michael Wetter
+* Sep/Oct 2020, maybe at Montreal, hosted by Ecole Polytechnique de Montreal, Massimo Cimmino.
+* Feb/Mar 2021, maybe at Dublin, hosted by University College Dublin, James O'Donnell.
+* Sep/Oct 2021, maybe at Bilbao Eibar (40 min from Bilbao), hosted by Tekniker, Jesus Febres.
+* Feb/Mar 2022, maybe at EMPA, Switzerland, hosted by Felix Buenning.
+* Sep/Oct 2022, maybe at LBNL, California, hosted by Michael Wetter.
 
 Workshops
 =========
