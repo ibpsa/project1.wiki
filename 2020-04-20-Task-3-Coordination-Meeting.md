@@ -19,21 +19,25 @@
 
 # Task 3 Coordination Meeting
 
-Date: CANCELLED _March 3, 2020, 4pm Brussels time (CET)_
+Date: CANCELLED: _March 3, 2020, 4pm Brussels time (CET)_
 
-
-Ina will send Doodle to schedule new meeting!
+**NEW DATE: _April 20, 2020, 4 pm Brussels time (CET)_**
 
 ## Agenda
+- Buildings:
+    - overview of current status
+- Network:
+    - overview of current status
+- Preparation of virtual break-out session
 
 ## Meeting information
-* [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/CNDKPTBW)      
-* Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/ina.dejaeger/CNDKPTBW?sl=1)
+* [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/MKY0TTYK)      
+* Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/ina.dejaeger/MKY0TTYK?sl=1)
 * Join by phone
    * +3216379898 (Heverlee)                   Dutch (Netherlands)
    * +3216379897 (Heverlee)                   English (United States)  
 * [Find a local number](https://lyncdialin.kuleuven.be/)
-* Conference ID: 164905
+* Conference ID: 9054905
 
 ## Minutes
 **Present:**
