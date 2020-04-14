@@ -21,13 +21,19 @@ Or Telephone:
 Agenda
 ------
 
+Expert meeting (10 + 5 min presentation)
+
 CONTAM-style models (Klaas)
+
+Refrigerant media (Christian, https://github.com/ibpsa/modelica-ibpsa/issues/1093)
+
+Damper model (Antoine, https://github.com/ibpsa/modelica-ibpsa/issues/1188)
+
+BESTEST weather data validation (Ettore, https://github.com/ibpsa/modelica-ibpsa/issues/1314)
 
 Update on geothermal models (Massimo)
 
 Change to CVode as default solver (Michael)
-
-Pressure as state (Michael brief update)
 
 Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
 
@@ -48,8 +54,8 @@ Participants
 Minutes
 =======
 
-Refrigerant media
------------------
+Expert meeting topics for 1.1
+-----------------------------
 
 xxx
 
@@ -58,28 +64,46 @@ CONTAM-style models (Klaas)
 
 xxx
 
+Refrigerant media (Christian, https://github.com/ibpsa/modelica-ibpsa/issues/1093)
+----------------------------------------------------------------------------------
+
+xxxx
+
+Damper model (Antoine, https://github.com/ibpsa/modelica-ibpsa/issues/1188)
+---------------------------------------------------------------------------
+
+xxx
+
+BESTEST weather data validation (Ettore, https://github.com/ibpsa/modelica-ibpsa/issues/1314)
+---------------------------------------------------------------------------------------------
+
+xxx
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
 xxx
 
-
 Change to CVode as default solver (Michael)
 -------------------------------------------
 
 xxx
 
-Pressure as state (Michael brief update)
-----------------------------------------
+Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
+-------------------------------------------------------------------------------------------
 
-xxx
+xxxx
 
+Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
+------------------------------------------------------------------------
+xxxx
 
-Visual enhancements of PartialTwoPort
--------------------------------------
-Issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
-See notes on ticket.
+Open issues
+-----------
+
+Flow direction visualization: https://github.com/ibpsa/modelica-ibpsa/pull/1337
+
+Reduced order models with CO2: https://github.com/ibpsa/modelica-ibpsa/issues/1275
 
 Progress on pull requests
 -------------------------
