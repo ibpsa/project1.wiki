@@ -31,6 +31,8 @@ Damper model (Antoine, https://github.com/ibpsa/modelica-ibpsa/issues/1188)
 
 BESTEST weather data validation (Ettore, https://github.com/ibpsa/modelica-ibpsa/issues/1314)
 
+New default for time constant in PartialFlowSensor (Antoine and Michael)
+
 Update on geothermal models (Massimo)
 
 Change to CVode as default solver (Michael)
@@ -45,6 +47,7 @@ Participants
 *to be updated*
 
 | Massimo Cimmino
+| Antoine Gautier
 | Moritz Lauster
 | Filip Jorissen
 | Donghun Kim
@@ -74,6 +77,11 @@ Damper model (Antoine, https://github.com/ibpsa/modelica-ibpsa/issues/1188)
 
 xxx
 
+New default for time constant in PartialFlowSensor (Antoine and Michael)
+------------------------------------------------------------------------
+
+xxx
+
 BESTEST weather data validation (Ettore, https://github.com/ibpsa/modelica-ibpsa/issues/1314)
 ---------------------------------------------------------------------------------------------
 
@@ -94,9 +102,16 @@ Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/i
 
 xxxx
 
+<<<<<<< HEAD
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 ------------------------------------------------------------------------
 xxxx
+=======
+New default for time constant in PartialFlowSensor
+--------------------------------------------------
+
+xxx
+>>>>>>> f5964fb9ed12cd928730f33052adb5db2911d794
 
 Open issues
 -----------
