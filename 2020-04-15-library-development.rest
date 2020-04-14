@@ -102,16 +102,9 @@ Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/i
 
 xxxx
 
-<<<<<<< HEAD
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 ------------------------------------------------------------------------
 xxxx
-=======
-New default for time constant in PartialFlowSensor
---------------------------------------------------
-
-xxx
->>>>>>> f5964fb9ed12cd928730f33052adb5db2911d794
 
 Open issues
 -----------
