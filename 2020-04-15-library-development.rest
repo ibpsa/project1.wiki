@@ -44,15 +44,15 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-*to be updated*
-
 | Massimo Cimmino
 | Antoine Gautier
-| Moritz Lauster
+| Jianjun Hu
 | Filip Jorissen
 | Donghun Kim
+| Yash Shukla
 | Christian Vehring
 | Michael Wetter
+| Ettore Zanetti
 
 Minutes
 =======
@@ -60,51 +60,59 @@ Minutes
 Expert meeting topics for 1.1
 -----------------------------
 
-xxx
+First overview about IBPSA 1.1 developments, then 1 to 2 minutes each update
+about the respective library developments (AixLib etc.)
+
+Michael to set up a slide set.
 
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+No update.
 
 Refrigerant media (Christian, https://github.com/ibpsa/modelica-ibpsa/issues/1093)
 ----------------------------------------------------------------------------------
 
-xxxx
+PR should be in next couple of weeks.
+
+AixLib plans to release detailed vapor compression model.
 
 Damper model (Antoine, https://github.com/ibpsa/modelica-ibpsa/issues/1188)
 ---------------------------------------------------------------------------
 
-xxx
+Filip to review PR for new damper opening signal.
 
 New default for time constant in PartialFlowSensor (Antoine and Michael)
 ------------------------------------------------------------------------
 
-xxx
+Leave as it is, because if the heater is steady state and there is not state in
+the sensor, then a P or PI loop will cause an algebraic loop.
 
 BESTEST weather data validation (Ettore, https://github.com/ibpsa/modelica-ibpsa/issues/1314)
 ---------------------------------------------------------------------------------------------
 
-xxx
+Ettore is working on BESTEST, closed to being finished.
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
+Massimo works on modeling of fields that have series connections.
+Substantial speed up observed in prototype implementation.
 
 Change to CVode as default solver (Michael)
 -------------------------------------------
 
-xxx
+No update.
 
 Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
 -------------------------------------------------------------------------------------------
 
-xxxx
+No discussions.
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 ------------------------------------------------------------------------
-xxxx
+
+No discussions.
 
 Open issues
 -----------
@@ -121,7 +129,7 @@ All should work on the pull requests or open tickets.
 New action items
 ================
 
-xxx
+Michael to share slide draft for expert meeting.
 
 Previous action items
 =====================
@@ -133,9 +141,6 @@ Christian to work with Massimo on seeing what borefield measurement data Aachen
 could be providing.
 
 Michael to work on converting models to CVode for Dymola CI testing.
-
-Michael to open a ticket that would allow showing how much valves are open
-and how big the speed of pumps are.
 
 Michael to open ticket to use a scope such as shown in the top graphic of
 issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
