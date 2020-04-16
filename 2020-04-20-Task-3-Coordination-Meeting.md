@@ -24,11 +24,14 @@ Date: CANCELLED: _March 3, 2020, 4pm Brussels time (CET)_
 **NEW DATE: _April 20, 2020, 4 pm Brussels time (CET)_**
 
 ## Agenda
-- Buildings:
-    - overview of current status
-- Network:
-    - overview of current status
-- Preparation of virtual break-out session
+- WP 3.2 
+    - Applications - website
+- WP 3.1
+    - Buildings:
+        - overview of current status
+    - Network:
+        - overview of current status
+    - Preparation of virtual break-out session
 
 ## Meeting information
 * [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/MKY0TTYK)      
