@@ -51,6 +51,7 @@ Date: CANCELLED: _March 3, 2020, 4pm Brussels time (CET)_
 * Lien De Backer
 
 ### Update on buildings
+* Slides for the buildings can be found [here] (https://github.com/ibpsa/project1/blob/master/wp_3_1_destest/Meetings/200420_WP3_coordinationmeeting_buildings.pdf)
 * First common exercise: SFD (1980s)
     * Remove first Trnsys model from Enora, only keep second Trnsys model from Lien
 * Second common exercise: stochastic occupants
