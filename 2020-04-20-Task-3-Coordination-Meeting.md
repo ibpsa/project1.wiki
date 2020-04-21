@@ -47,7 +47,7 @@ Date: CANCELLED: _March 3, 2020, 4pm Brussels time (CET)_
 * Alessandro Maccarini
 * Clemens Felsmann
 * Enora Garreau
-* Ina De Jaeger
+* Ina De Jaeger (minutes)
 * Katy Hinkelman
 * Konstantin Filonenko
 * Michael Mans
@@ -91,7 +91,7 @@ Date: CANCELLED: _March 3, 2020, 4pm Brussels time (CET)_
 * How to upload the case studies? > Additional page on the wiki: Applications
 * Have different applications in different boxes
 * From there, you can go to more details on each application
-* Once a few are online, this will encourage other people to be also there
+* Once a few are online, this will encourage other people to also want to be up there
 * Konstantin: can we send applications that are not yet finished?
     * Dirk: not just add that we have this or this proposal, really already provide some kind of results
     * Alessandro: yes, but it is possible to send updates as long as the project runs
