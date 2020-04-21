@@ -105,7 +105,10 @@ Date: CANCELLED: _March 3, 2020, 4pm Brussels time (CET)_
     * Change plots with relative errors - 2nd common exercise
     * Change order on plots - 3rd common exercise
     * Send e-mail for newcomers (to Vasco and Clemens)
+* Enora
+   * Re-simulate all models
 * Tao
     * Send topic and duration of presentation to Dirk
 * All
     * Send applications to Alessandro to upload on website
+    * Those who committed: start modeling
