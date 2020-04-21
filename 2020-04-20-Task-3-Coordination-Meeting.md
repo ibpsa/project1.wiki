@@ -7,14 +7,6 @@
 	- [Agenda](#agenda)
 	- [Meeting information](#meeting-information)
 	- [Minutes](#minutes)
-- [Building modelling subgroup meeting](#building-modelling-subgroup-meeting)
-	- [Agenda](#agenda)
-	- [Meeting information](#meeting-information)
-	- [Minutes](#minutes)
-- [Network modelling subgroup meeting](#network-modelling-subgroup-meeting)
-	- [Agenda](#agenda)
-	- [Meeting information](#meeting-information)
-	- [Minutes](#minutes)
 <!-- /TOC -->
 
 # Task 3 Coordination Meeting
@@ -107,10 +99,12 @@ Date: CANCELLED: _March 3, 2020, 4pm Brussels time (CET)_
 ### Action points
 * Katy
     * Draw up plan for next steps
-* Ina: 
+* Ina
     * Omit Trnsys model of Enora - 1st common exercise
     * Change plots with relative errors - 2nd common exercise
     * Change order on plots - 3rd common exercise
     * Send e-mail for newcomers (to Vasco and Clemens)
+* Tao
+    * Send topic and duration of presentation to Dirk
 * All
     * Send applications to Alessandro to upload on website
