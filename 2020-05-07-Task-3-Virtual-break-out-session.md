@@ -32,12 +32,12 @@ Date: May 7, 2020, 5pm Brussels time (CET)
 * Next steps
 
 ## Meeting information
-**This meeting will take place via ZOOM instead of via Skype for business. **
+**This meeting will take place via ZOOM instead of via Skype for business.**
 
 The details to connect to the ZOOM meeting:
 
 
-If there is something going wrong with the ZOOM meeting, there is still Skype for business as a back-up. Please, find below the details to connect there. This is only in case ZOOM would not work out. 
+If there is something going wrong with the ZOOM meeting, there is still Skype for business as a back-up. Please, find below the details to connect there. **This is only in case ZOOM would not work out.**
 
 * [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/K57ZLZ1H)      
 * Trouble Joining? [Try Skype Web App](https://meet.kuleuven.be/ina.dejaeger/K57ZLZ1H?sl=1)
