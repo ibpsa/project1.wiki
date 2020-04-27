@@ -35,6 +35,13 @@ Date: May 7, 2020, 5pm Brussels time (CET)
 **This meeting will take place via ZOOM instead of via Skype for business.**
 
 The details to connect to the ZOOM meeting:
+Michael Mans lädt Sie zu einem geplanten Zoom-Meeting ein. Zoom-Meeting beitreten: 
+
+https://rwth.zoom.us/j/91726956772?pwd=MXU3Y3dyV0FWcG1ISk9ZZ0pZMmJZQT09 
+
+Meeting-ID: 917 2695 6772 
+
+Passwort: 027674 
 
 
 If there is something going wrong with the ZOOM meeting, there is still Skype for business as a back-up. Please, find below the details to connect there. **This is only in case ZOOM would not work out.**
