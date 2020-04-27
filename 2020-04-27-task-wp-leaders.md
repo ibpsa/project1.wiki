@@ -30,11 +30,10 @@ Agenda
 Participants
 ============
 
-*to be updated*
-
  * Dirk Saelens
+ * Jerome Frisch
  * Alessandro Maccarini
- * Christoph van Treeck
+ * Gerald Schweiger
  * Michael Wetter
 
 Minutes
@@ -43,12 +42,16 @@ Minutes
 Finalize agenda
 ---------------
 
-xxx
+Agenda has been finalized.
 
 Moderation of discussions
 -------------------------
 
-xxx
+Questions through chat, or maybe Miro. Mute all except WP leaders.
+
+Add for each WP a moderator for questions.
+
+Zoom polls can be used in discussion, polls can be created on the fly.
 
 Posting of presentations
 ------------------------
@@ -60,4 +63,4 @@ in directories such as wp_1_1
 New action items
 ================
 
-xxx
+Michael to send a reminder about the meeting to the general mailing list.
