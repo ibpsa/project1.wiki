@@ -27,6 +27,8 @@ Date: May 7, 2020, 5pm Brussels time (CET)
     * Building models
     * Network models
     * Results
+        * Slides for every meeting
+        * Common exercise definition?
         * Error calculation by Hicham
         * Where to store results?
 * Next steps
