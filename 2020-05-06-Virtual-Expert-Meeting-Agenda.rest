@@ -37,7 +37,9 @@ Wednesday, May 6, 2020
 
 * Text for `acknowledgement <Acknowledgement>`_ section.
 
-10:00 Coordination among tasks
+10:00 How do people feel about a in-person meeting in October in Montreal?
+
+10:10 Coordination among tasks
 
 10:30 Feedback and next steps
 
