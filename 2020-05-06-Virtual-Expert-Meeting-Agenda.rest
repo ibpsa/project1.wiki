@@ -29,15 +29,17 @@ Wednesday, May 6, 2020
 * WP 1.1 Modelica library for design and operation (Michael Wetter)
 * WP 1.2 Model Predictive Control (Lieve Helsen and David Blum)
 * WP 2.1 City Quarter Information Modeling (Gerald Schweiger)
-* WP 2.2 BIM (Jerome Frisch)
+* WP 2.2 BIM (Jerome Frisch, 20 min total)
 * WP 3.1 District energy DESTEST (Dirk Saelens)
 * WP 3.2 Application (Alessandro Maccarini)
 
-9:50 Project 1 publications
+9:55 Project 1 publications
 
 * Text for `acknowledgement <Acknowledgement>`_ section.
 
-10:00 Coordination among tasks
+10:00 Poll about how potential participants feel about a in-person meeting in October 2020 in Montreal.
+
+10:10 Coordination among tasks
 
 10:30 Feedback and next steps
 
