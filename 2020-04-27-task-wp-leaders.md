@@ -1,10 +1,10 @@
-Organization of Expert Meeting in Aachen
-========================================
+Organization of Virtual Expert Meeting
+======================================
 
 Date: April 27, 2020, 8am-9am Pacific Times
 
 The purpose of this meeting is to organize agenda and
-logistics for the Montreal expert meeting.
+logistics for the virtual expert meeting.
 
 
 Meeting information
@@ -22,12 +22,9 @@ Or Telephone:
 Agenda
 ------
 
-- coordinate breakout sessions (https://docs.google.com/spreadsheets/d/1BFnOBpuz7tbgVkgnwapX6qrPXEWVAUjcNaryGHre4QM/edit#gid=421244930)
-- last changes to overall agenda (https://github.com/ibpsa/project1/wiki/2020-05-06-Expert-Meeting-Agenda)
-- dinner on first day
-- keynote on first day
-- public session on evening 2nd day
-- posting of presentation
+- last changes to overall agenda (https://github.com/ibpsa/project1/wiki/2020-05-06-Virtual-Expert-Meeting-Agenda)
+- moderation of discussions
+- Fall meeting Montreal (see also June 18, 2020, 8:00 – 9:00am Pacific meeting invite)
 
 
 Participants
@@ -43,26 +40,15 @@ Participants
 Minutes
 =======
 
-Keynote
--------
-
-xxx
-
-Dinner
-------
-
-xxx
-
 Finalize agenda
 ---------------
 
 xxx
 
-Breakout groups and topics, in particular joint sessions
---------------------------------------------------------
+Moderation of discussions
+-------------------------
 
-Joint sessions have been added to
-xxxx
+xxx
 
 Posting of presentations
 ------------------------
@@ -74,6 +60,4 @@ in directories such as wp_1_1
 New action items
 ================
 
-Gerald to work with Avichal Malhotra to organize WP 2.1 breakout group.
-
-Christoph to merge WP 2.2 breakouts into Task 2 breakouts in google sheet.
+xxx
