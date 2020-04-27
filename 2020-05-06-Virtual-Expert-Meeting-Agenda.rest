@@ -37,7 +37,7 @@ Wednesday, May 6, 2020
 
 * Text for `acknowledgement <Acknowledgement>`_ section.
 
-10:00 Poll about how potential participants feel about a in-person meeting in October 2020 in Montreal?
+10:00 Poll about how potential participants feel about a in-person meeting in October 2020 in Montreal.
 
 10:10 Coordination among tasks
 
