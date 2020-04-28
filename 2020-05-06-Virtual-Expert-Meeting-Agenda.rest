@@ -22,7 +22,7 @@ Slides are available at https://github.com/ibpsa/project1/tree/master/meetings/2
 Wednesday, May 6, 2020
 ----------------------
 
-8:00 Brief overview (MW and Jerome Frisch)
+8:00 Brief overview (Michael Wetter and Jerome Frisch)
 
 8:20 *Presentations from activities, recent work and presentation of work plans* (each 10 min plus 5 min questions)
 
