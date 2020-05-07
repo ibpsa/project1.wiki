@@ -57,7 +57,7 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
 * Conference ID: 68088916
 
 ## Minutes
-**Present:** Dirk Saelens, Ina De Jaeger (notes), Michael Mans, Tao Yang, Alessandro Maccarini, Arash Erfani, Hicham Johra, Jessica Stershic, Konstantin Filonenko, Lien De Backer, Tohid Jafarinejad, Wangda Zuo, Yingli Lou
+**Present:** Dirk Saelens, Ina De Jaeger (notes), Michael Mans, Tao Yang, Alessandro Maccarini, Arash Erfani, Hicham Johra, Konstantin Filonenko, Lien De Backer, Tohid Jafarinejad, Wangda Zuo, Yingli Lou, Jessica Stershic
 
 **Excused:** Enora Garreau
 
@@ -83,6 +83,26 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
     * Define DESTEST standards for HVAC models > it is a good idea (see how degree of complexity, ... are important), but could be a part of WP1.1
         * Why would you implement it in a DESTEST? Konstantin: the proposal originates from the first proposal (how much impact have the HVAC parameters on the building models?)
     * How can we assess different kind of controllers? Tuning the models to add controllers. 
+    * Who wants to contribute? 
+
+### Networks subgroup - Michael
+* For now, there are 2 other network layouts proposed. 
+* Next steps: 
+    * Re-do first common exercise with the scaled networks (implement different heat demand profiles for the buildings). This changes the demands, but not necessarily the KPIs that they are comparing (if nothing else is changed). They are all changing their system in the same way. This is one option (other occupancy profiles, different renovation steps?). 
+    * A more free discussion: what are the next steps? What should we think about? We are more moving towards a new generation of networks. Is there some interest there? Maybe, agree on a very low temperature network with heat pumps. Agree on a rough scope and compare the results? Also simulation time and with the intention to get an idea how different are the modelling approaches between the modelers and how different are the results? 
+* Commitments:
+    * Konstantin would like to join (likes to direction to which this is going)
+    * Alessandro would also like to join (probably a good idea to start from the 16 buildings, last time we compared stuff, is already some time ago)
+    * Hicham would also like to join (for the upscaling and downscaling of the network, he often has problems, as his model crashes if he increases the scale)
+    * Katy is currently working with first generation district heating networks (steam networks), but at the moment, it doesn't make much sense, as she is the only one working with steam. Another idea, she can also model cooling networks. We could think of a common exercise there. Wangda: they are working on a DH network for the campus, also other PhD
+* Dirk: logical to look into the upscaling and downscaling, but first define some simple steps, maybe start from 16 again. Then, go to 8 and 32, but keep all demands the same. Is it possible to linearize the upscaling and downscaling? Then, also define the heat demands in a different way, do the results differ a lot? To what extent does the heat demand impact the results? So, first, upscale and downscale with identical profiles; then with different demand profiles. It's simple and models are available. Then, we can see how to go from there. Is it a good plan? 
+* Michael: 16 buildings is base case (compare between different modelers and libraries), then from there, how are the models able to upscale and downscale? 
+* Dirk: this is the first stage, then it would also be interesting to have the network and the buildings coupled. Continue the work of Annelies? Developing such interfaces between the building descriptions and the networks should be looked into as well. 
+* Dirk: it would also be a good idea to have something on cooling + if Katy wants to have the steam network, she could take our buildings and compare her steam network to the water network that we usually have it. This is a nice application of the DESTEST: compare your version to the reference. (In the US, there are some existing DHC networks, most of the university campuses has a heating and cooling network)
+* Dirk: @ Konstantin, how do you envisage the full coupling between buildings and networks? Everyone includes the model themselves to their building models, with the help of them. Maybe, discuss more in detail in a network meeting? > Good idea
+
+
+### Buildings group - Ina
 
 
 ## Doodles for next meetings
