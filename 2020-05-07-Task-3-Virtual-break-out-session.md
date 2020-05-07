@@ -95,12 +95,13 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
     * Alessandro would also like to join (probably a good idea to start from the 16 buildings, last time we compared stuff, is already some time ago)
     * Hicham would also like to join (for the upscaling and downscaling of the network, he often has problems, as his model crashes if he increases the scale)
     * Katy is currently working with first generation district heating networks (steam networks), but at the moment, it doesn't make much sense, as she is the only one working with steam. Another idea, she can also model cooling networks. We could think of a common exercise there. Wangda: they are working on a DH network for the campus, also other PhD
+    * Tohid (look into response of buildings on aggregated buildings, so look into aggregated district simulations, try to dive into first common exercise, how can you generate results with that?) > do it in IDEAS
 * Dirk: logical to look into the upscaling and downscaling, but first define some simple steps, maybe start from 16 again. Then, go to 8 and 32, but keep all demands the same. Is it possible to linearize the upscaling and downscaling? Then, also define the heat demands in a different way, do the results differ a lot? To what extent does the heat demand impact the results? So, first, upscale and downscale with identical profiles; then with different demand profiles. It's simple and models are available. Then, we can see how to go from there. Is it a good plan? 
 * Michael: 16 buildings is base case (compare between different modelers and libraries), then from there, how are the models able to upscale and downscale? 
 * Dirk: this is the first stage, then it would also be interesting to have the network and the buildings coupled. Continue the work of Annelies? Developing such interfaces between the building descriptions and the networks should be looked into as well. 
 * Dirk: it would also be a good idea to have something on cooling + if Katy wants to have the steam network, she could take our buildings and compare her steam network to the water network that we usually have it. This is a nice application of the DESTEST: compare your version to the reference. (In the US, there are some existing DHC networks, most of the university campuses has a heating and cooling network)
 * Dirk: @ Konstantin, how do you envisage the full coupling between buildings and networks? Everyone includes the model themselves to their building models, with the help of them. Maybe, discuss more in detail in a network meeting? > Good idea
-
+* Alessandro: still use Bram's substation? > different options are to be discussed (use specific model OR just specify the boundary conditions and let people model freely > are results robust to slight modeling changes?) > give more space to the modeler regarding the substation
 
 ### Buildings group - Ina
 
