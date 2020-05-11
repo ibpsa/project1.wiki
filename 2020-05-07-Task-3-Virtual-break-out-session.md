@@ -68,6 +68,7 @@ A working document has been created, you can find it at any time [here](https://
 
 
 ### Presentation - Tao Yang
+Presentation available [here](https://github.com/ibpsa/project1/blob/master/meetings/2020-05-06-expert-meeting-montreal/wp_3_1/200507_IBPSAP1WP3_presentationTao.pdf)
 * A university teaching building - OU44
     * Calibrated building model in Buildings library
         * Calibration > updated model (which is then used to quantify different energy flows)
