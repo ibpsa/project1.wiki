@@ -60,6 +60,9 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
 **Present:** Dirk Saelens, Ina De Jaeger (notes), Michael Mans, Tao Yang, Alessandro Maccarini, Arash Erfani, Hicham Johra, Konstantin Filonenko, Lien De Backer, Tohid Jafarinejad, Wangda Zuo, Yingli Lou (start), Jessica Stershic (start)
 
 **Excused:** Enora Garreau, Katy Hinkelman
+### News
+A working document has been created, you can find it at any time [here](https://docs.google.com/presentation/d/161sWFhzZOFoA65uciMbyFIO0sG_jZGv0fNKuAZGE9uU/edit#slide=id.g7fd691aabe_0_716). Please, always feel free to change/add. 
+
 
 ### Presentation - Tao Yang
 * A university teaching building - OU44
