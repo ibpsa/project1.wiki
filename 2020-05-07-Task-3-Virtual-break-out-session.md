@@ -104,22 +104,19 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
 * Alessandro: still use Bram's substation? > different options are to be discussed (use specific model OR just specify the boundary conditions and let people model freely > are results robust to slight modeling changes?) > give more space to the modeler regarding the substation
 
 ### Buildings group - Ina
-- Discussion: see Google presentation, questions or discussion points are addressed there
+- Discussion: see in [this version of the Google presentation](https://github.com/ibpsa/project1/blob/master/meetings/2020-05-06-expert-meeting-montreal/wp_3_1/200507_WP3_breakoutsession.pdf), questions or discussion points are addressed there in the red boxes
 - Didn't go into detail on the simulation results, rather on practical questions and agreements
 - Dirk: What will be the bar? How to evaluate the results? > Work of Hicham, to be presented at the end of meeting
 - Error calculation by Hicham
     - Lot of work has been done there, is currently implemented in Excel
     - Literature review
-    - Really nice work and progress > will upgrade it to Python > Hicham, Konstantin and Ina can collaborate on getting it in Python (not only generating results, but also compare them :))
+    - Really nice work and progress > will upgrade it to Python > Hicham, Konstantin and Ina can collaborate on getting it in Python 
+- Dirk: it is really nice to see that we are not only generating results, but also comparing them :)
 
 ## Doodles for next meetings
-- Coordination meeting: here
+- Coordination meeting: Ina will send around a Doodle beginning of June (for meeting beginning of July)
 - Buildings meeting: here
 - Networks meeting: here
-
-
-
-
 
 # Building modelling subgroup meeting
 
