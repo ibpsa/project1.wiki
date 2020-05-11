@@ -61,7 +61,7 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
 
 **Excused:** Enora Garreau, Katy Hinkelman
 
-### Presentation by Tao Yang
+### Presentation - Tao Yang
 * A university teaching building - OU44
     * Calibrated building model in Buildings library
         * Calibration > updated model (which is then used to quantify different energy flows)
@@ -85,7 +85,7 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
     * How can we assess different kind of controllers? Tuning the models to add controllers. 
     * Who wants to contribute? 
 
-### Networks subgroup - Michael
+### Networks subgroup - Michael Mans
 * For now, there are 2 other network layouts proposed. 
 * Next steps: 
     * Re-do first common exercise with the scaled networks (implement different heat demand profiles for the buildings). This changes the demands, but not necessarily the KPIs that they are comparing (if nothing else is changed). They are all changing their system in the same way. This is one option (other occupancy profiles, different renovation steps?). 
@@ -103,7 +103,7 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
 * Dirk: @ Konstantin, how do you envisage the full coupling between buildings and networks? Everyone includes the model themselves to their building models, with the help of them. Maybe, discuss more in detail in a network meeting? > Good idea
 * Alessandro: still use Bram's substation? > different options are to be discussed (use specific model OR just specify the boundary conditions and let people model freely > are results robust to slight modeling changes?) > give more space to the modeler regarding the substation
 
-### Buildings group - Ina
+### Buildings group - Ina De Jaeger
 - Discussion: see in [this version of the Google presentation](https://github.com/ibpsa/project1/blob/master/meetings/2020-05-06-expert-meeting-montreal/wp_3_1/200507_WP3_breakoutsession.pdf), questions or discussion points are addressed there in the red boxes
 - Didn't go into detail on the simulation results, rather on practical questions and agreements
 - Dirk: What will be the bar? How to evaluate the results? > Work of Hicham, to be presented at the end of meeting
@@ -112,6 +112,59 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
     - Literature review
     - Really nice work and progress > will upgrade it to Python > Hicham, Konstantin and Ina can collaborate on getting it in Python 
 - Dirk: it is really nice to see that we are not only generating results, but also comparing them :)
+
+### Action points
+- Buildings
+    - Enora: 
+        - What's not right about the EPW format according to you? Others didn't experience problems
+        - Could you share your resampled StROBe profiles? Send to Ina, she will upload to GitHub
+        - Other libraries don't have problem of radiative vs convective heat gains. They can import via separate files and don't need to specify the ratio, okay for you to leave it like that?
+        - Could you do Buildings CE 4 (office model) by beginning of July?
+    - Arash: 
+        - Look into possible problems regarding the solar radiation > contact Ina + Jason
+        - Do Buildings CE 4 (office model) by beginning of July
+    - Alessandro: 
+        - Do Buildings CE 4 (office model) by beginning of July
+
+    - Tohid: 
+       - Compare occupancy profiles that are used as an input for the different libraries. Everyone exports the occupant behaviour from their model (i.e. set-point temperature of day zone, set-point temperature of night zone, convective heat gains and radiative heat gains) and sends results to Tohid. He compares if it agrees among the models. 
+    - Ina:
+        - Small updates on teaserXML files 
+        - Increase font size of all plots
+        - Send data of solar radiation to Arash, so he can look into the problem
+        - Update StROBe profiles on GitHub
+        - Plot indoor temperature to check if the different occupants are the same for the different libraries
+    - Lien:
+        - Do Buildings CE 3 
+    - Hicham: 
+        - Do Buildings CE 1, CE 2, CE3
+        - Do Buildings CE 4 (office model) by beginning of July
+        - Convert error calculation to Python script with help of Ina and Konstantin
+    - WHO?
+        - Common exercises will be split up for buildings and for network
+        - Split up first case report
+        - Start next reports of common exercises
+            - Buildings CE 2
+            - Buildings CE 3 (stress that CE 3 contains 2 new envelope definitions, that should be combined with all previous occupants)
+- Network
+    - Michael:
+        - Re-do Network CE 2 (16 buildings with original single-family dwelling from 1980s - Ina thinks building energy demand profile should be updated on GitHub)
+        - Specify set-up of Network CE 2 (8 buildings) and Network CE 3 (32 buildings) (which buildings + upload these building demand profiles (or ask Ina to), so they are available for everyone)
+    - Konstantin:
+         - Do Network CE 1, CE 2, CE3
+    - Alessandro:
+         - Do Network CE 1, CE 2, CE3
+    - Hicham:
+         - Do Network CE 1, CE 2, CE3
+    - Tohid:
+         - Do Network CE 1, CE 2, CE3
+- General
+    - Michael:
+        - Ask Michael W to create a new repository
+    - Ina:
+        - Create structure for data on new repo (descriptions, models, results, scripts to compare results and make plots)
+        - Contact Lieve Helsen regarding Annex 82
+        - Contact Gerald Schweiger regarding uncertainty case (first, we need to define common exercise on uncertainty better, before people are on board)
 
 ## Doodles for next meetings
 - Coordination meeting: Ina will send around a Doodle beginning of June (for meeting beginning of July)
