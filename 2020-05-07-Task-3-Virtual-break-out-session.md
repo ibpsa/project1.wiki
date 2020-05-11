@@ -165,6 +165,8 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
         - Create structure for data on new repo (descriptions, models, results, scripts to compare results and make plots)
         - Contact Lieve Helsen regarding Annex 82
         - Contact Gerald Schweiger regarding uncertainty case (first, we need to define common exercise on uncertainty better, before people are on board)
+        - Upload presentation of Tao to GitHub
+        - Send around Doodle for next Coordination meeting
 
 ## Doodles for next meetings
 - Coordination meeting: Ina will send around a Doodle beginning of June (for meeting beginning of July)
