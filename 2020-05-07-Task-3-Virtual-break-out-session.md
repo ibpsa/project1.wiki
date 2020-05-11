@@ -33,6 +33,9 @@ Date: May 7, 2020, 5pm Brussels time (CET)
         * Where to store results?
 * Next steps
 
+[Link to the working document](https://docs.google.com/presentation/d/161sWFhzZOFoA65uciMbyFIO0sG_jZGv0fNKuAZGE9uU/edit#slide=id.g7fd691aabe_0_716)
+
+
 ## Meeting information
 **This meeting will take place via ZOOM instead of via Skype for business.**
 
