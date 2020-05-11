@@ -161,6 +161,7 @@ If there is something going wrong with the ZOOM meeting, there is still Skype fo
 - General
     - Michael:
         - Ask Michael W to create a new repository
+        - Extend working document (Google presentation) with network results from network first common exercise
     - Ina:
         - Create structure for data on new repo (descriptions, models, results, scripts to compare results and make plots)
         - Contact Lieve Helsen regarding Annex 82
