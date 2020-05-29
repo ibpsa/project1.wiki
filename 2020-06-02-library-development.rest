@@ -29,6 +29,8 @@ CONTAM-style models (Klaas)
 
 Update on geothermal models (Massimo)
 
+Update to Dymola 2021 (Michael)
+
 Change to CVode as default solver (Michael)
 
 Pressure as state (Michael brief update)
@@ -71,6 +73,11 @@ xxx
 
 Update on geothermal models (Massimo)
 -------------------------------------
+
+xxx
+
+Update to Dymola 2021
+---------------------
 
 xxx
 
