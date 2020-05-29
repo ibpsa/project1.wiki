@@ -21,6 +21,10 @@ Or Telephone:
 Agenda
 ------
 
+Refrigerant media (Christian Vehring)
+
+Wrong convention in LimPID (Michael)
+
 CONTAM-style models (Klaas)
 
 Update on geothermal models (Massimo)
@@ -53,6 +57,12 @@ Refrigerant media
 
 xxx
 
+Wrong convention in LimPID
+--------------------------
+
+See https://github.com/ibpsa/modelica-ibpsa/issues/1365
+
+
 CONTAM-style models (Klaas)
 ---------------------------
 
@@ -78,7 +88,8 @@ xxx
 
 Visual enhancements of PartialTwoPort
 -------------------------------------
-Issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
+Issue https://github.com/ibpsa/modelica-ibpsa/issues/1280.
+
 See notes on ticket.
 
 Progress on pull requests
@@ -94,16 +105,10 @@ xxx
 Previous action items
 =====================
 
-Michael to make `homotopyInitialization` a constant, and add warning that it is deprecated if homotopy is disabled.
-In future releases, could remove non-homotopy alltogether.
-
 Christian to work with Massimo on seeing what borefield measurement data Aachen
 could be providing.
 
 Michael to work on converting models to CVode for Dymola CI testing.
-
-Michael to open a ticket that would allow showing how much valves are open
-and how big the speed of pumps are.
 
 Michael to open ticket to use a scope such as shown in the top graphic of
 issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
