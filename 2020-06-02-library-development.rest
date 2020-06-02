@@ -21,7 +21,7 @@ Or Telephone:
 Agenda
 ------
 
-Refrigerant media (Christian Vehring)
+Refrigerant media (Christian Vering) - still in internal review :/
 
 Wrong convention in LimPID (Michael)
 
@@ -39,6 +39,8 @@ Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/i
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
+GL2020 Paper: Heat Pumps models for Design and Operation (RWTH)
+
 Participants
 ============
 
@@ -48,7 +50,7 @@ Participants
 | Filip Jorissen
 | Donghun Kim
 | Yash Shukla
-| Christian Vehring
+| Christian Vering
 | Michael Wetter
 | Ettore Zanetti
 
@@ -58,7 +60,7 @@ Minutes
 Refrigerant media
 -----------------
 
-Paper still in review.
+Still in review
 
 Wrong convention in LimPID
 --------------------------
@@ -115,11 +117,14 @@ New action items
 
 Michael to finalize pull request for LimPID reverse action.
 
+Two contributions will be submitted to IJR Compressors Conference (10.10.20), RWTH Aachen
+
 Previous action items
 =====================
 
 Christian to work with Massimo on seeing what borefield measurement data Aachen
 could be providing.
+--> BS Publication in planning
 
 Michael to work on converting models to CVode for Dymola CI testing.
 
