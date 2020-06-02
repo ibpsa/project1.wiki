@@ -109,7 +109,7 @@ All should work on the pull requests or open tickets.
 New action items
 ================
 
-xxx
+Two contributions will be submitted to IJR Compressors Conference (10.10.20), RWTH Aachen
 
 Previous action items
 =====================
