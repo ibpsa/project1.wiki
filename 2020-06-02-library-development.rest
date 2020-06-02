@@ -42,14 +42,15 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-*to be updated*
-
 | Massimo Cimmino
+| Klaas de Jonge
 | Moritz Lauster
 | Filip Jorissen
 | Donghun Kim
+| Yash Shukla
 | Christian Vehring
 | Michael Wetter
+| Ettore Zanetti
 
 Minutes
 =======
@@ -57,40 +58,45 @@ Minutes
 Refrigerant media
 -----------------
 
-xxx
+Paper still in review.
 
 Wrong convention in LimPID
 --------------------------
 
-See https://github.com/ibpsa/modelica-ibpsa/issues/1365
+See https://github.com/ibpsa/modelica-ibpsa/issues/1365.
+Michael to finalize pull request.
 
 
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+Start with contributing the basic components to the library.
+
+For high-level specification, we need to better understand how to avoid
+wrong configuration, for example, if the return duct connects room at different heights.
+Not clear if this should be in the library.
 
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
+No progress yet on implementation.
 
 Update to Dymola 2021
 ---------------------
 
-xxx
+Filip to review.
 
 
 Change to CVode as default solver (Michael)
 -------------------------------------------
 
-xxx
+No progress.
 
 Pressure as state (Michael brief update)
 ----------------------------------------
 
-xxx
+No progress.
 
 
 Visual enhancements of PartialTwoPort
@@ -107,7 +113,7 @@ All should work on the pull requests or open tickets.
 New action items
 ================
 
-xxx
+Michael to finalize pull request for LimPID reverse action.
 
 Previous action items
 =====================
