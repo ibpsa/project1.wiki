@@ -1,0 +1,88 @@
+Draft Agenda
+============
+
+Time: October 13 and 14, 2020, 7am-10am  Pacific Daylight Time
+
+Location: Zoom meeting
+
+Join from PC, Mac, Linux, iOS or Android: https://lbnl.zoom.us/j/6614042296
+
+Or iPhone one-tap (US Toll):  +14086380968,6614042296# or +16465588656,6614042296#
+
+Or Telephone:
+    Dial: +1 408 638 0968 (US Toll) or +1 646 558 8656 (US Toll)
+    Meeting ID: 661 404 2296
+    International numbers available: https://lbnl.zoom.us/zoomconference?m=_h5BuJ686mPy3rWEyKf4NROxLaeOV5J8
+
+---------------------------------
+
+Slides will be available at https://github.com/ibpsa/project1/tree/master/meetings/2020-10-13-expert-meeting-virtual
+
+
+Day 1
+-----
+
+7:00 Brief overview and logistics (Michael Wetter and Christoph van Treeck)
+
+7:20 *Presentations from activities, recent work and overview of this meetings breakout groups* (each 10 min plus 5 questions, 5 min buffer)
+
+* WP 1.1 Modelica library for design and operation (Michael Wetter)
+* WP 1.2 Model Predictive Control (Lieve Helsen and David Blum)
+* WP 2.1 City Quarter Information Modeling (Gerald Schweiger)
+* WP 2.2 BIM (Christoph van Treeck)
+* WP 3.1 District energy DESTEST (Dirk Saelens)
+* WP 3.2 Application (Alessandro Maccarini)
+
+Overview of breakout groups, see xxxx [link to be posted]
+
+8:55 Project 1 publications
+
+* Text for `acknowledgement <Acknowledgement>`_ section.
+
+9:00 Break
+
+9:10 Breakout groups 1
+
+10:00 Short break and switch to next breakout groups
+
+10:05 Breakout groups 2
+
+11:00 Breakout groups adjourn
+
+Day 2
+-----
+
+7:00 Organization of the day (Michael Wetter and Christoph van Treeck)
+
+7:10 Integration of data-driven approaches in the various tasks
+
+   10 min links/opportunities to AI community.
+
+   30 min data-driven applications for building and community energy systems
+
+   20 min discussion, and optionally poll about needs for the different tasks
+
+8:10 Break and switch to breakout groups
+
+8:15 Breakout groups 3, breakout groups may discuss data-driven approaches in their work packages
+
+9:00 Short break and switch to next breakout groups
+
+9:05 Brekout groups 4
+
+9:50 Break and switch to main meeting
+
+10:00 Brief report from breakout groups, and next steps (5 min each, 40 min total includes 10 min buffer)
+
+* WP 1.1 Modelica library for design and operation (Michael Wetter)
+* WP 1.2 Model Predictive Control (Lieve Helsen and David Blum)
+* WP 2.1 City Quarter Information Modeling (Gerald Schweiger)
+* WP 2.2 BIM (Christoph van Treeck)
+* WP 3.1 District energy DESTEST (Dirk Saelens)
+* WP 3.2 Application (Alessandro Maccarini)
+
+10:40 Planning of next expert meeting
+
+10:45 Feedback and next steps
+
+11:00 Adjourn
