@@ -56,9 +56,9 @@ Day 2
 
 7:10 Integration of data-driven approaches in the various tasks
 
-   10 min links/opportunities to AI community (Jan Drgona).
+   10 min links/opportunities to AI community (Jan Drgona)
 
-   30 min data-driven applications for building and community energy systems
+   30 min data-driven applications for building and community energy systems (Henrik Madsen)
 
    20 min discussion, and optionally poll about needs for the different tasks
 
