@@ -58,7 +58,7 @@ Day 2
 
    10 min links/opportunities to AI community (Jan Drgona)
 
-   30 min data-driven applications for building and community energy systems (Henrik Madsen)
+   30 min "Data-driven modelling, forecasting and control for buildings in the future low carbon society" (Henrik Madsen)
 
    20 min discussion, and optionally poll about needs for the different tasks
 
