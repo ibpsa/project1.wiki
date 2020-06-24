@@ -55,6 +55,7 @@ Workshops
 Coordination Meetings
 =====================
 
+* `Task and work package leaders, September 21, 2020, 8-9am Pacific <2020-09-21-task-wp-leaders>`_
 * `WP 1.1 Modelica library development, September 15, 2020, 8-9am Pacific <2020-09-15-library-development>`_
 * `WP 1.1 Modelica library development, August 18, 2020, 8-9am Pacific <2020-08-18-library-development>`_
 * `WP 1.1 Modelica library development, July 28, 2020, 8-9am Pacific <2020-07-28-library-development>`_
