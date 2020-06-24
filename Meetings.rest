@@ -1,7 +1,12 @@
 Expert Meetings
 ===============
 
-* **Postponed to fall, and replaced with a Virtual meeting.** 5th expert meeting, May 6 and 7, 2020, at the Ecole Polytechnique de Montreal, hosted by Massimo Cimmino.
+* 6th expert meeting, Oct. 13 and 14, 2020, 7am-10am  Pacific Daylight Time. Hosted as a web meeting only.
+
+  * Registration - link provided later
+  * `Agenda <2020-10-13-Virtual-Expert-Meeting-Agenda>`
+
+* 5th expert meeting, May 6 and 7, 2020. Hosted as a web meeting only.
 
   * `Agenda virtual meeting, May 6, 2020 <2020-05-06-Virtual-Expert-Meeting-Agenda>`_
 
@@ -50,6 +55,9 @@ Workshops
 Coordination Meetings
 =====================
 
+* `WP 1.1 Modelica library development, September 15, 2020, 8-9am Pacific <2020-09-15-library-development>`_
+* `WP 1.1 Modelica library development, August 18, 2020, 8-9am Pacific <2020-08-18-library-development>`_
+* `WP 1.1 Modelica library development, July 28, 2020, 8-9am Pacific <2020-07-28-library-development>`_
 * `WP 1.1 Modelica library development, June 2, 2020, 8-9am Pacific <2020-06-02-library-development>`_
 * `WP3 Application Virtual break-out session, May 7, 2020 <2020-05-07-Task-3-Virtual-break-out-session>`_
 * `Task and work package leaders, April 27, 2020, 8-9am Pacific <2020-04-27-task-wp-leaders>`_
