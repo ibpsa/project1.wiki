@@ -22,8 +22,8 @@ Date: _July 13, 2020, 5pm Brussels time (CET)_
         - Results were updated: IDEAS results for SFD have changed due to NEW IDEAS version (v1.0 >>> v2.1) + results for office
     - Network:
         - overview of current status
-    - [DESTEST platform available](https://github.com/ibpsa/project1-destest):
-        - structure of website?
+    - [DESTEST platform](https://github.com/ibpsa/project1-destest) available:
+        - structure of platform?
 
 
 ## Meeting information
