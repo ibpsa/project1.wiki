@@ -19,7 +19,7 @@ Date: _July 13, 2020, 5pm Brussels time (CET)_
         - Descriptions were updated:
             - TeaserXML files have been updated: Information about the AHU is deleted to avoid confusion, it was not used anyways + Density of air cavity is 1.23 kg/m³ instead of 100 kg/m³ (was already communicated a long time ago, but was not yet correct in the teaserXML file for the 1980s)
             - StROBe occupant profiles have been replaced by 10 min resolution instead of 15 min. The profiles are the same, they have just been resampled by Enora. 
-        - Results were updated: IDEAS results for SFD have changed due to NEW IDEAS version (v1.0 >>> v2.1) + results for office
+        - Results were updated: IDEAS results for SFD have changed due to NEW IDEAS version (v1.0 >>> v2.1) + results for office (Alessandro & Arash)
     - Network:
         - overview of current status
     - [DESTEST platform](https://github.com/ibpsa/project1-destest) available:
