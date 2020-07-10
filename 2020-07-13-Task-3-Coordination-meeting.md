@@ -25,7 +25,7 @@ Date: _July 13, 2020, 5pm Brussels time (CET)_
             - CE2: comparison of set-point temperatures for different occupants - Tohid
             - CE4: results for office buildings (from Alessandro & Arash)
     - Network:
-        - overview of current status
+        - overview of current status - Alessandro
     - [DESTEST platform](https://github.com/ibpsa/project1-destest) available:
         - structure of platform?
 
@@ -46,6 +46,7 @@ Date: _July 13, 2020, 5pm Brussels time (CET)_
 
 **Excused:** 
 * Lien De Backer
+* Michael Mans
 
 ### Update on buildings
 
