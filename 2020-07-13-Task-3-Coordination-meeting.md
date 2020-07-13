@@ -50,6 +50,7 @@ Date: _July 13, 2020, 5pm Brussels time (CET)_
 **Excused:** 
 * Lien De Backer
 * Michael Mans
+* Hicham Johra
 
 ### Update on buildings
 
