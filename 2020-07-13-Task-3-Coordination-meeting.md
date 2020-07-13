@@ -42,7 +42,10 @@ Date: _July 13, 2020, 5pm Brussels time (CET)_
 ## Minutes
 **Present:**
 * Ina De Jaeger 
-* ...
+* Dirk Saelens
+* Arash Erfani
+* Alessandro Maccarini
+* Tohid Jafarinejad
 
 **Excused:** 
 * Lien De Backer
