@@ -27,7 +27,7 @@ Date: _July 13, 2020, 5pm Brussels time (CET)_
     - Network:
         - overview of current status - Alessandro
     - [DESTEST platform](https://github.com/ibpsa/project1-destest) available:
-        - structure of platform?
+        - structure of platform? >>> Topic moved to next coordination meeting
 
 
 ## Meeting information
