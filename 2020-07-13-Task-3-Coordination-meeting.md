@@ -24,6 +24,9 @@ Date: _July 13, 2020, 5pm Brussels time (CET)_
             - CE1: comparison of solar radiation (weird peak in the morning for IDEAS) - Arash  
             - CE2: comparison of set-point temperatures for different occupants - Tohid
             - CE4: results for office buildings (from Alessandro & Arash)
+            - The discrepancies in the weather files are to be reported to WP1
+            - The comparison of indoor air temperature for both the dayzone and nightzone demonstrates some discrepancies in AixLib and Trnsys libraries for some of the STROBE occupancy profiles 
+            - The office building results are now available and one of them should be designated as the reference case - Michael  
     - Network:
         - overview of current status - Alessandro
     - [DESTEST platform](https://github.com/ibpsa/project1-destest) available:
