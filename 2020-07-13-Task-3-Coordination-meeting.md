@@ -31,6 +31,9 @@ Date: _July 13, 2020, 5pm Brussels time (CET)_
             - The office building results are now available and one of them should be designated as the reference case - Michael  
     - Network:
         - overview of current status - Alessandro
+        - The effect of using different heat exchangers should be quantified 
+        - Everyone should use a reference case for the network
+        - As a future step: coupling of network with the district
     - [DESTEST platform](https://github.com/ibpsa/project1-destest) available:
         - structure of platform? >>> Topic moved to next coordination meeting
 
