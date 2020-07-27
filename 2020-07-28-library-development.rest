@@ -75,6 +75,7 @@ Cooling coil model (Donghun)
 ----------------------------
 
 See also the PR for Filip's model at https://github.com/ibpsa/modelica-ibpsa/pull/1113
+
 xxx
 
 Change to CVode as default solver (Michael)
