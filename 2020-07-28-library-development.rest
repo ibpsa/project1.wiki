@@ -27,9 +27,9 @@ CONTAM-style models (Klaas)
 
 Update on geothermal models (Massimo)
 
-Change to CVode as default solver (Michael)
+Cooling coil model (Donghun)
 
-Pressure as state (Michael brief update)
+Change to CVode as default solver (Michael)
 
 Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
 
@@ -71,14 +71,14 @@ Update on geothermal models (Massimo)
 
 xxx
 
+Cooling coil model (Donghun)
+----------------------------
+
+See also the PR for Filip's model at https://github.com/ibpsa/modelica-ibpsa/pull/1113
+xxx
 
 Change to CVode as default solver (Michael)
 -------------------------------------------
-
-xxx
-
-Pressure as state (Michael brief update)
-----------------------------------------
 
 xxx
 
