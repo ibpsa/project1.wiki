@@ -27,6 +27,8 @@ CONTAM-style models (Klaas)
 
 Update on geothermal models (Massimo)
 
+Modelica formatting script (Antoine or Nick Long)
+
 Cooling coil model (Donghun)
 
 Change to CVode as default solver (Michael)
