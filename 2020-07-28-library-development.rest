@@ -37,18 +37,15 @@ Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/i
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
-GL2020 Paper: Heat Pumps models for Design and Operation (RWTH)
-
 Participants
 ============
 
-*to be updated*
 
 | Massimo Cimmino
-| Klaas de Jonge
-| Moritz Lauster
+| Antoine Gautier
 | Filip Jorissen
 | Donghun Kim
+| Nicholas Long
 | Yash Shukla
 | Christian Vering
 | Michael Wetter
@@ -60,34 +57,58 @@ Minutes
 Refrigerant media
 -----------------
 
-xxx
+Models may be added in August 2020, need some revisions first.
 
 
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+To be discussed next time.
+
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
+Massimo works on making response factor calculations faster.
+New approach scales up to 1000 boreholes, uses k-means clustering
+to determine how to group boreholes.
+
+Modelica formatter (Nick Long)
+------------------------------
+
+Nick presents modelica-fmt, https://github.com/urbanopt/modelica-fmt.
+Written in GO, works on Linux, Microsoft, OS X.
+Used and tweaked Antrl grammar for Modelica.
+
+Is BSD 3-clause.
+
+Next, start applying it to Buildings library to test if sufficiently robust, then apply to IBPSA.
 
 Cooling coil model (Donghun)
 ----------------------------
 
 See also the PR for Filip's model at https://github.com/ibpsa/modelica-ibpsa/pull/1113
 
-xxx
+Donghun presented the ongoing work on the cooling coil, dry or wet.
+Now works on numerical issues during mode changes, using `spliceFunction` and in flow reversal.
+Initialization is still a challenge.
+Testing in district model.
+
+Next, understand advantages and limitiations of his model and Filip's model.
+Consider adding one state for accumulated water, which can then be used to avoid mode switch
+between nonlinear equations.
+
+Filip's model has no algebraic loop.
 
 Change to CVode as default solver (Michael)
 -------------------------------------------
 
-xxx
+No work on this item.
 
 
 Visual enhancements of PartialTwoPort
 -------------------------------------
+
 Issue https://github.com/ibpsa/modelica-ibpsa/issues/1280.
 
 See notes on ticket.
@@ -100,14 +121,10 @@ All should work on the pull requests or open tickets.
 New action items
 ================
 
-xxx
+LBL and NREL to further test modelica-fmt before applying it to a branch of the IBPSA library.
 
 Previous action items
 =====================
-
-Christian to work with Massimo on seeing what borefield measurement data Aachen
-could be providing.
---> BS Publication in planning
 
 Michael to work on converting models to CVode for Dymola CI testing.
 
@@ -118,4 +135,4 @@ Klaas to make pull request for new air flow models.
 
 Fluid Property models (RWTH)
 RWTH intern development of R134a, R410A, R32, R407C, R290 and R744 merge in December, Paper in March
-Are there further fluid models of interest? We can add some more due to master's thesis.
+Are there further fluid models of interest? Models may be added in August 2020.
