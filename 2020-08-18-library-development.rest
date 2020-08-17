@@ -21,6 +21,10 @@ Or Telephone:
 Agenda
 ------
 
+Expert meeting (Michael)
+
+Control Description Language (Michael)
+
 Refrigerant media (Christian Vering)
 
 CONTAM-style models (Klaas)
@@ -29,9 +33,9 @@ Update on geothermal models (Massimo)
 
 Change to CVode as default solver (Michael)
 
-Pressure as state (Michael brief update)
+Visual enhancements of PartialTwoPort, e.g., refactor tank (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
 
-Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
+Scope for fluid systems, https://github.com/ibpsa/modelica-ibpsa/issues/1385
 
 Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 
@@ -55,11 +59,23 @@ Participants
 Minutes
 =======
 
+Expert meeting
+--------------
+10+5 min presentation about 1.1
+
+Break-out sessions (4 sessions, about 50 min each, one being about data-driven models)
+
+Control Description Language
+----------------------------
+
+See http://obc.lbl.gov/specification/cdl.html
+
+ASHRAE Standard 231P authorized in June 2020.
+
 Refrigerant media
 -----------------
 
 xxx
-
 
 CONTAM-style models (Klaas)
 ---------------------------
@@ -71,14 +87,21 @@ Update on geothermal models (Massimo)
 
 xxx
 
+Visual enhancements of PartialTwoPort, e.g., refactor tank
+----------------------------------------------------------
+
+Consider refactoring tanks to have ports at the top and bottom,
+see notes at https://github.com/ibpsa/modelica-ibpsa/issues/1280
+
+
+Scope for fluid systems
+-----------------------
+
+See https://github.com/ibpsa/modelica-ibpsa/issues/1385
+
 
 Change to CVode as default solver (Michael)
 -------------------------------------------
-
-xxx
-
-Pressure as state (Michael brief update)
-----------------------------------------
 
 xxx
 
@@ -87,7 +110,7 @@ Visual enhancements of PartialTwoPort
 -------------------------------------
 Issue https://github.com/ibpsa/modelica-ibpsa/issues/1280.
 
-See notes on ticket.
+See notes on ticket. Refactor tank model?
 
 Progress on pull requests
 -------------------------
