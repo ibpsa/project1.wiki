@@ -61,6 +61,7 @@ Expert meeting
 Break-out sessions (4 sessions, about 50 min each, one being about data-driven models)
 
 Possible sessions:
+
 - updates from the different libraries (5 to 10 min each)
 - borehole models and measurements (Christian, Massimo, Michael)
 - Control Description Language
