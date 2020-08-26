@@ -24,7 +24,7 @@ Day 1
 * WP 3.1 District energy DESTEST (Dirk Saelens)
 * WP 3.2 Application (Alessandro Maccarini)
 
-Overview of breakout groups, see xxxx [link to be posted]
+Overview of `breakout groups <https://docs.google.com/spreadsheets/d/1J2MbPfFaNVjtRh8yi_esw9fa9wXo7jbSejMWni-g_bY/edit#gid=421244930>`_.
 
 8:55 Project 1 publications
 
