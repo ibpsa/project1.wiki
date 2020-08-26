@@ -7,9 +7,9 @@ Location: Web meeting. Link to be provided later.
 
 ---------------------------------
 
-Slides will be available at https://github.com/ibpsa/project1/tree/master/meetings/2020-10-13-expert-meeting-virtual
+Slides will be available at https://github.com/ibpsa/project1/tree/master/meetings/2020-10-13-expert-meeting-virtual.
 
-`Breakout group agenda <https://docs.google.com/spreadsheets/d/1J2MbPfFaNVjtRh8yi_esw9fa9wXo7jbSejMWni-g_bY/edit#gid=421244930>`_
+`Breakout group agenda <https://docs.google.com/spreadsheets/d/1J2MbPfFaNVjtRh8yi_esw9fa9wXo7jbSejMWni-g_bY/edit#gid=421244930>`_.
 
 Day 1
 -----
