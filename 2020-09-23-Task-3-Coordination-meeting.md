@@ -31,7 +31,7 @@ Date: September 23, 2020, 4pm Brussels time (CET)_
             - The comparison of indoor air temperature for both the dayzone and nightzone demonstrates some discrepancies in AixLib and Trnsys libraries for some of the StROBe occupancy profiles 
             - The office building results are now available and one of them should be designated as the reference case - Michael  
             - Asked Filip and WP1.1 for solar radiation issue - Ina
-            - The participant Clemens Felsmann will present his experiences in the field through some slides 
+            - The new participant Clemens Felsmann will present his experiences in the field through some slides 
 
     - Network:
         - overview of current status - Alessandro
