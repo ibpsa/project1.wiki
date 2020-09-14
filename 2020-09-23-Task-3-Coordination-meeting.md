@@ -21,8 +21,7 @@ Date: September 23, 2020, 4pm Brussels time (CET)_
             - StROBe occupant profiles have been replaced by 10 min resolution instead of 15 min. The profiles are the same, they have just been resampled by Enora. 
             - For the office building set point temperature set back should be considered for day and night.
             - The office building should be modeled once as a single story building but as tall as a three story building, and once as a three story building with a ground floor, middle floor, and a last floor. 
-            -    [DESTEST platform](https://github.com/ibpsa/project1-destest) available:
-o    structure of platform? - Ina
+            -    [DESTEST platform](https://github.com/ibpsa/project1-destest) available:  structure of platform? - Ina
         - Results were updated: 
             - IDEAS results for SFD have changed due to NEW IDEAS version (v1.0 >>> v2.1) 
             - CE1: comparison of solar radiation (weird peak in the morning for IDEAS) - Arash  
