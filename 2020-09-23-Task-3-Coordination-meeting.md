@@ -55,6 +55,7 @@ Date: September 23, 2020, 4pm Brussels time (CET)_
 * Enora Garreau
 * Tohid Jafarinejad
 * Hicham Johra
+* Clemens Felsmann
 
 **Excused:** 
 
