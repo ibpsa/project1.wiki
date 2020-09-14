@@ -25,13 +25,13 @@ Finalize breakout sessions for Virtual Expert Meeting
 
 Refrigerant media (Christian Vering)
 
+Steam media (Michael)
+
 CONTAM-style models (Klaas)
 
 Update on geothermal models (Massimo)
 
-Change to CVode as default solver (Michael)
-
-Pressure as state (Michael brief update)
+Dymola 2021x and MSL 4.0.0 (Michael)
 
 Visual enhancements of PartialTwoPort (https://github.com/ibpsa/modelica-ibpsa/issues/1280)
 
@@ -57,11 +57,21 @@ Participants
 Minutes
 =======
 
+Finalize breakout sessions for Virtual Expert Meeting
+-----------------------------------------------------
+
+https://github.com/ibpsa/project1/wiki/2020-10-13-Virtual-Expert-Meeting-Agenda
+
+
 Refrigerant media
 -----------------
 
 xxx
 
+Steam media
+-----------
+
+xxx
 
 CONTAM-style models (Klaas)
 ---------------------------
@@ -74,13 +84,8 @@ Update on geothermal models (Massimo)
 xxx
 
 
-Change to CVode as default solver (Michael)
--------------------------------------------
-
-xxx
-
-Pressure as state (Michael brief update)
-----------------------------------------
+Dymola 2021x and MSL 4.0.0
+--------------------------
 
 xxx
 
