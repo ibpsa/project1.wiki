@@ -1,11 +1,23 @@
-Draft Agenda
-============
+Agenda
+======
 
 Time: October 13 and 14, 2020, 7am-10am  Pacific Daylight Time
 
 Registration is required by October 5, 2020, using this `form <https://docs.google.com/forms/d/e/1FAIpQLSe74hXGISwO4A-m1DQrHEgVJ9xKw9qFEPy7c2OQ_HPVRu9TKQ/viewform>`_.
 
-Location: Web meeting. Link to be provided later.
+Location: Web meeting.
+
+https://rwth.zoom.us/j/93202329611?pwd=anh2UGI1WVJsVEVEZzMyWi81VzB4dz09
+
+Meeting ID: 932 0232 9611
+
+Passcode: yJ3#Yk
+
+One tap mobile
+
++496938079883,,93202329611#,,,,,,0#,,892119# Germany
+
++496950502596,,93202329611#,,,,,,0#,,892119# Germany
 
 ---------------------------------
 
@@ -16,7 +28,9 @@ Slides will be available at https://github.com/ibpsa/project1/tree/master/meetin
 Day 1
 -----
 
-7:00 Brief overview and logistics (Michael Wetter and Christoph van Treeck)
+7:00 Brief overview and logistics (Michael Wetter, Christoph van Treeck, Avichal Malhotra)
+
+     Zoom setup, breakout rooms, participant names.
 
 7:20 *Presentations from activities, recent work and overview of this meetings breakout groups* (each 10 min plus 5 questions, 5 min buffer)
 
