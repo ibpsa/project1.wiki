@@ -28,16 +28,15 @@ Agenda
 - moderation of discussions
 
 
-
 Participants
 ============
 
-*to be updated*
-
  * Dirk Saelens
  * Jerome Frisch
- * Alessandro Maccarini
+ * Lieve Helsen
+ * Avichal Malhotra
  * Gerald Schweiger
+ * Christoph van Treeck
  * Michael Wetter
 
 Minutes
@@ -46,12 +45,20 @@ Minutes
 Finalize agenda
 ---------------
 
-xxx
+Agenda has been finalized.
+Dirk will add his break out sessions after the Task 3 coordination call (On Oct. 1)
+
+Zoom setup
+----------
+
+Aachen will setup a person who can monitor the main session and move
+people to breakout rooms.
+
 
 Moderation of discussions
 -------------------------
 
-xxx
+Aachen to organize moderaters for the joint sessions.
 
 Posting of presentations
 ------------------------
@@ -63,4 +70,4 @@ in directories such as wp_1_1
 New action items
 ================
 
-Michael to send a reminder about the meeting to the general mailing list.
+Michael to send a reminder about meeting registration to the general mailing list.
