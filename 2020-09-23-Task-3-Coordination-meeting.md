@@ -14,6 +14,7 @@
 Date: September 23, 2020, 4pm Brussels time (CET)_
 
 ## Agenda
+- Preparation of schedule of breakout sessions next expert meeting
 - WP 3.1
     - Buildings:
         - Descriptions were updated:
