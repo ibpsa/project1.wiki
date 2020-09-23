@@ -18,12 +18,12 @@ Date: September 23, 2020, 4pm Brussels time (CET)_
 - WP 3.1
     - General: Clemens Felsmann will present his experiences in the field through some slides 
     - Buildings:
-            - CE1: comparison of solar radiation (weird peak in the morning for IDEAS) - Arash  
-            - CE4: results for office buildings (from Alessandro & Arash) - Arash
+        - CE1: comparison of solar radiation (weird peak in the morning for IDEAS) - Arash  
+        - CE4: results for office buildings (from Alessandro & Arash) - Arash
     - Network:
-        - Update from Michael
+        - Update - Michael
     - [DESTEST platform](https://github.com/ibpsa/project1-destest) available:
-        - structure of platform? >>> Topic moved to next coordination meeting
+        - structure of platform? - Tohid
 
 ## Meeting information
 * [Join Skype Meeting](https://meet.kuleuven.be/ina.dejaeger/N1V83S74)      
