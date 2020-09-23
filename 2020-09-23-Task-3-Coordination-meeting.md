@@ -37,7 +37,6 @@ Date: September 23, 2020, 4pm Brussels time (CET)_
 ## Minutes
 **Present:**
 * Ina De Jaeger 
-* Dirk Saelens
 * Arash Erfani
 * Enora Garreau
 * Tohid Jafarinejad
@@ -46,6 +45,7 @@ Date: September 23, 2020, 4pm Brussels time (CET)_
 
 **Excused:** 
 * Alessandro Maccarini
+* Dirk Saelens
 
 
 
