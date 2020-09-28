@@ -77,7 +77,7 @@ Date: September 23, 2020, 4pm Brussels time (CET)_
 - The IDEAS library solar azimuth and zenith angles should be revised - Arash
 - Proposal: double check the radiation results for each of the simulation tools with IEA SHC Task 44 - Clemens 
 - Important to mention if software has passed BESTEST, if so, then it is an issue of input parameters
-- Counter proposal: the aim of going through solar radiation in both TRNSYS and the IDEAS library was to just pin point the discrepancies not verifying the radiation calculations - Ina
+- Counter proposal: the aim of going through solar radiation in both TRNSYS and the IDEAS library was to just pinpoint the discrepancies not verifying the radiation calculations - Ina
 - Enora tried to model the office building, but not yet finished
 
 ### Update on networks
