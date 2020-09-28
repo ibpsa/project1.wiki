@@ -50,7 +50,18 @@ Date: September 23, 2020, 4pm Brussels time (CET)_
 
 
 ### Update on buildings
+- Preparation of schedule of breakout sessions next expert meeting
+- The discrepancies between TRNSYS and the IDEAS library was on the ground of the predefined solar zenith and azimuth angle for the calculations - Arash
+- The IDEAS library solar azimuth and zenith angles should be revised - Arash
+- Proposal: double check the radiation results for each of the simulation tools with IEA SHC Task 44 - Clemens 
+- Counter proposal: the aim of going through solar radiation in both TRNSYS and the IDEAS library was to just pin point the discrepancies not verifying the radiation calculations - Ina
+- Enora tried to model the office building 
 
 ### Update on networks
+- It has been proposed to use a more detailed pipe for the network - Clemens
+- Defining new KPIs for the network performance - Clemens
+- The issue of not having the return temperature for modeling the substation was pointed out - Clemens
+- Asking for Filip's expert opinions and guidelines for modeling the network and the way it should be coupled to the buildings within a district - Hicham
 
 ### Action points
+- The DESTEST platform was chosen it will be developed - Tohid 
