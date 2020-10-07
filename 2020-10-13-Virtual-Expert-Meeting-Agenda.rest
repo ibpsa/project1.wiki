@@ -19,6 +19,10 @@ One tap mobile
 
 +496950502596,,93202329611#,,,,,,0#,,892119# Germany
 
+Important information for Zoom Log-in names:
+
+- `Information for Participants <https://github.com/ibpsa/project1/blob/master/meetings/2020-10-13-expert-meeting-virtual/IBPSA_P1_Breakout_sessions_Participants_login_information.pdf>`_
+- `Information for Work Package Leaders <https://github.com/ibpsa/project1/blob/master/meetings/2020-10-13-expert-meeting-virtual/IBPSA_P1_Breakout_sessions_WP_Leaders_login_information.pdf>`_  
 ---------------------------------
 
 Slides will be available at https://github.com/ibpsa/project1/tree/master/meetings/2020-10-13-expert-meeting-virtual.
