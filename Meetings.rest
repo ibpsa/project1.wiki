@@ -54,7 +54,7 @@ Workshops
 
 Coordination Meetings
 =====================
-
+* `WP2.2 Coordination meeting, November 10, 2020 <https://github.com/ibpsa/project1/wiki/2020-11-10-Task2.2-Coordination-Meeting>`_
 * `WP3 Application Coordination meeting, September 23, 2020 <2020-09-23-Task-3-Coordination-Meeting>`_
 * `Task and work package leaders, September 21, 2020, 8-9am Pacific <2020-09-21-task-wp-leaders>`_
 * `WP 1.1 Modelica library development, September 15, 2020, 8-9am Pacific <2020-09-15-library-development>`_
