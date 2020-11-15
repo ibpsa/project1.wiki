@@ -64,9 +64,12 @@ Aspects treated:
   * Common exercise with RBC – small ‘competition’ with small presentation per group
 
 * Follow-up: Off-line competition afterwards, result to be submitted within 1 month (support should be available – available time slots where people can sign up), and organize an on-line feedback session with recognition for the ‘winner’
-  * Catering: water/coffee
-  * Duration: 9h - 12h30 or 14h-17h30
-  * Number of participants: 5 - 30
+
+* Catering: water/coffee
+
+* Duration: 9h - 12h30 or 14h-17h30
+
+* Number of participants: 5 - 30
 
 * Action: 
   * Dave & Javier make proposal
