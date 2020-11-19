@@ -55,6 +55,9 @@ Workshops
 Coordination Meetings
 =====================
 
+* `WP 1.1 Modelica library development, February 22, 2021, 8-9am Pacific <2020-02-22-library-development>`_
+* `WP 1.1 Modelica library development, January 15, 2021, 8-9am Pacific <2021-01-15-library-development>`_
+* `WP 1.1 Modelica library development, December 11, 2020, 8-9am Pacific <2020-12-11-library-development>`_
 * `WP1.2 Coordination Meeting - November 13, 2020 <WP1.2-Coordination-Meeting---November-13,-2020>`_
 * `WP2.2 Coordination meeting, November 10, 2020 <https://github.com/ibpsa/project1/wiki/2020-11-10-Task2.2-Coordination-Meeting>`_
 * `WP3 Application Coordination meeting, September 23, 2020 <2020-09-23-Task-3-Coordination-Meeting>`_
