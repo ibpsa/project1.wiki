@@ -55,7 +55,7 @@ Workshops
 Coordination Meetings
 =====================
 
-* `WP 1.1 Modelica library development, February 22, 2021, 8-9am Pacific <2020-02-22-library-development>`_
+* `WP 1.1 Modelica library development, February 22, 2021, 8-9am Pacific <2021-02-22-library-development>`_
 * `WP 1.1 Modelica library development, January 15, 2021, 8-9am Pacific <2021-01-15-library-development>`_
 * `WP 1.1 Modelica library development, December 11, 2020, 8-9am Pacific <2020-12-11-library-development>`_
 * `WP1.2 Coordination Meeting - November 13, 2020 <WP1.2-Coordination-Meeting---November-13,-2020>`_
