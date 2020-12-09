@@ -21,6 +21,12 @@ Or Telephone:
 Agenda
 ------
 
+Updates to CI testing (Michael)
+
+Dymola 2021x and MSL 4.0.0 (Michael)
+
+New state selection (Michael)
+
 Refrigerant media (Christian Vering)
 
 Ethylene Glycol (Massimo)
@@ -32,8 +38,6 @@ Simplified door model (Michael)
 CONTAM-style models (Klaas)
 
 Update on geothermal models (Massimo)
-
-Dymola 2021x and MSL 4.0.0 (Michael)
 
 Visual enhancements of PartialTwoPort
 
@@ -49,6 +53,21 @@ Participants
 Minutes
 =======
 
+Updates to CI testing
+---------------------
+
+https://github.com/ibpsa/modelica-ibpsa/pull/1430
+
+Dymola 2021x and MSL 4.0.0
+--------------------------
+
+xxx
+
+New state selection
+-------------------
+
+https://github.com/ibpsa/modelica-ibpsa/pull/1413
+
 
 Refrigerant media
 -----------------
@@ -63,7 +82,7 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1410
 Steam media
 -----------
 
-xxx
+https://github.com/ibpsa/modelica-ibpsa/issues/1389
 
 Simplified door model
 ---------------------
@@ -81,11 +100,6 @@ Update on geothermal models (Massimo)
 
 xxx
 
-
-Dymola 2021x and MSL 4.0.0
---------------------------
-
-xxx
 
 
 Visual enhancements of PartialTwoPort
@@ -115,9 +129,6 @@ Michael to open issue about one port sensors (resolved, https://github.com/ibpsa
 Christian to work with Massimo on seeing what borefield measurement data Aachen
 could be providing.
 --> BS Publication in planning
-
-Michael to open ticket to use a scope such as shown in the top graphic of
-issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
 
 Klaas to make pull request for new air flow models.
 
