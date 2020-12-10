@@ -29,6 +29,8 @@ New state selection (Michael)
 
 Refrigerant media (Christian Vering)
 
+Steady-state sensors (Antoine Gautier)
+
 Ethylene Glycol (Massimo)
 
 Steam media (Michael)
@@ -73,6 +75,14 @@ Refrigerant media
 -----------------
 
 xxx
+
+Steady-state sensors
+--------------------
+
+Issue at
+https://github.com/ibpsa/modelica-ibpsa/issues/1406
+and benchmarks at
+https://github.com/lbl-srg/modelica-buildings/pull/2185
 
 Ethylene glycol
 ---------------
