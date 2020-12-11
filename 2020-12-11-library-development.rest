@@ -25,6 +25,8 @@ Updates to CI testing (Michael)
 
 Dymola 2021x and MSL 4.0.0 (Michael)
 
+Cooling coil (Donghun)
+
 New state selection (Michael)
 
 Refrigerant media (Christian Vering)
@@ -49,8 +51,14 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-| xxx
-| xxx
+| Massimo Cimmino
+| Antoine Gautier
+| Katy Hinkelman
+| Donghun Kim
+| Klaas de Jonge
+| Filip Jorissen
+| Michael Wetter
+
 
 Minutes
 =======
@@ -59,22 +67,46 @@ Updates to CI testing
 ---------------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1430
+To be merged once tests pass.
 
 Dymola 2021x and MSL 4.0.0
 --------------------------
 
-xxx
+IDEAS is probably staying with MSL 3.2.3 for quite a while.
+Also JModelica would at some point need to be updated to MSL 4.0.0.
+
+For now, keep at MSL 3.2.3.
+
+In a few months, revisit. May make maintenance branch with MSL 3.2.3 dependency,
+or could update BuildingsPy so it downgrades from 4.0.0 to 3.2.3 during merging (or the other way around) as an
+option (would need testing).
+
+
+Cooling coil
+------------
+
+Antoine and Donghun present new wet coil model, and its validation
+against the IBPSA wet coil model (that is in PR).
+
+Needs some feedback from Filip as the IBPSA model also has some discrepancy
+at the design conditions for some cases.
+
+IBPSA model is faster than fuzzy model, need some analysis if fuzzy model
+can be made faster by avoiding some calculations if they are not needed.
+Consider using Dymola's block timer for profiling.
+
 
 New state selection
 -------------------
 
+Ongoing analysis,
 https://github.com/ibpsa/modelica-ibpsa/pull/1413
 
 
 Refrigerant media
 -----------------
 
-xxx
+No discussion.
 
 Steady-state sensors
 --------------------
@@ -84,6 +116,8 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1406
 and benchmarks at
 https://github.com/lbl-srg/modelica-buildings/pull/2185
 
+OK to merge if tests pass.
+
 Ethylene glycol
 ---------------
 
@@ -92,7 +126,12 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1410
 Steam media
 -----------
 
-https://github.com/ibpsa/modelica-ibpsa/issues/1389
+Katy implemented a steam model for low/medium pressures steam heating systems,
+https://github.com/ibpsa/modelica-ibpsa/issues/1389.
+
+Uses linear or quadratic property functions for thermodynamic properties.
+
+Next step is to do system simulation models.
 
 Simplified door model
 ---------------------
@@ -103,13 +142,16 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1353
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+Klaas made PR with additional models and refactored other models.
+Needs review. Model names should be made clearer (than what CONTAM is using now)
+and consistent with other models used in IBPSA.
+
+Not clear if complexity of having either mass or volume flow is justified.
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
-
+No discussion.
 
 
 Visual enhancements of PartialTwoPort
@@ -124,17 +166,15 @@ No work yet.
 Progress on pull requests
 -------------------------
 
-xxx
+No discussion.
 
 New action items
 ================
 
-xxx
+For airflow models, make PR against a new branch.
 
 Previous action items
 =====================
-
-Michael to open issue about one port sensors (resolved, https://github.com/ibpsa/modelica-ibpsa/issues/1399)
 
 Christian to work with Massimo on seeing what borefield measurement data Aachen
 could be providing.
