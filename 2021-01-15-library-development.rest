@@ -21,6 +21,10 @@ Or Telephone:
 Agenda
 ------
 
+Cooling coil (Donghun)
+
+New state selection (Michael)
+
 Refrigerant media (Christian Vering)
 
 Ethylene Glycol (Massimo)
@@ -32,8 +36,6 @@ Simplified door model (Michael)
 CONTAM-style models (Klaas)
 
 Update on geothermal models (Massimo)
-
-Dymola 2021x and MSL 4.0.0 (Michael)
 
 Visual enhancements of PartialTwoPort
 
@@ -50,40 +52,59 @@ Minutes
 =======
 
 
+Cooling coil
+------------
+
+xxx
+
+New state selection
+-------------------
+
+Ongoing analysis,
+https://github.com/ibpsa/modelica-ibpsa/pull/1413
+
+
 Refrigerant media
 -----------------
 
-xxx
+No discussion.
 
 Ethylene glycol
 ---------------
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1410
+This has been merged on 1/6/21.
 
 Steam media
 -----------
 
-xxx
+Katy implemented a steam model for low/medium pressures steam heating systems,
+https://github.com/ibpsa/modelica-ibpsa/issues/1389.
+
+Uses linear or quadratic property functions for thermodynamic properties.
+
+Next step is to do system simulation models.
 
 Simplified door model
 ---------------------
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1353
+and
+https://github.com/ibpsa/modelica-ibpsa/pull/1438
 
 
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+Klaas made https://github.com/ibpsa/modelica-ibpsa/pull/1437
+with additional models and refactored other models.
+Needs review. Model names should be made clearer (than what CONTAM is using now)
+and consistent with other models used in IBPSA.
+
+Not clear if complexity of having either mass or volume flow is justified.
 
 Update on geothermal models (Massimo)
 -------------------------------------
-
-xxx
-
-
-Dymola 2021x and MSL 4.0.0
---------------------------
 
 xxx
 
@@ -110,14 +131,9 @@ xxx
 Previous action items
 =====================
 
-Michael to open issue about one port sensors (resolved, https://github.com/ibpsa/modelica-ibpsa/issues/1399)
-
 Christian to work with Massimo on seeing what borefield measurement data Aachen
 could be providing.
 --> BS Publication in planning
-
-Michael to open ticket to use a scope such as shown in the top graphic of
-issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
 
 Klaas to make pull request for new air flow models.
 
