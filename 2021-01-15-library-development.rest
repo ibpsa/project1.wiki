@@ -45,8 +45,12 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-| xxx
-| xxx
+| Massimo Cimmino
+| Donghun Kim
+| Antoine Gautier
+| Filip Jorissen
+| Michael Wetter
+
 
 Minutes
 =======
@@ -55,7 +59,8 @@ Minutes
 Cooling coil
 ------------
 
-xxx
+What's left: nominal UA calculation, ensuring relative humidity is not above 100%, eliminite iterations.
+Should have a pull request by the end of January.
 
 New state selection
 -------------------
@@ -106,7 +111,9 @@ Not clear if complexity of having either mass or volume flow is justified.
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
+Work in progress towards a BS'21 paper.
+
+Work is ongoing to speed up current calculation and scales to larger borefields.
 
 
 Visual enhancements of PartialTwoPort
@@ -121,19 +128,15 @@ No work yet.
 Progress on pull requests
 -------------------------
 
-xxx
+Michael to go through issues and maybe mark as "won't fix" and close for now to keep it more manageable.
 
 New action items
 ================
 
-xxx
+Michael to go through issues and maybe mark as "won't fix" and close for now to keep it more manageable.
 
 Previous action items
 =====================
-
-Christian to work with Massimo on seeing what borefield measurement data Aachen
-could be providing.
---> BS Publication in planning
 
 Klaas to make pull request for new air flow models.
 
