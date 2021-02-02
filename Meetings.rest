@@ -55,6 +55,7 @@ Workshops
 Coordination Meetings
 =====================
 
+* `WP3 Application Coordination meeting, February 15, 2021 <2021-02-15-Task-3-Coordination-Meeting>`_
 * `WP1.2 Coordination Meeting - January 20, 2021 <WP1.2-Coordination-Meeting---January-20,-2021>`_
 * `WP2.2 Coordination Meeting, December 15, 2020 <https://github.com/ibpsa/project1/wiki/2020-12-15-Task2.2-Coordination-Meeting>`_
 * `WP1.2 Coordination Meeting - December 9, 2020 <WP1.2-Coordination-Meeting---December-9,-2020>`_
