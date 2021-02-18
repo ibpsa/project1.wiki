@@ -21,13 +21,13 @@ Or Telephone:
 Agenda
 ------
 
+Creation of reduced order building models (Alessandro Maccharini)
+
 Refrigerant media (Christian Vering)
 
 Ethylene Glycol (Massimo)
 
 Steam media (Michael)
-
-Simplified door model (Michael)
 
 CONTAM-style models (Klaas)
 
@@ -64,11 +64,6 @@ Steam media
 -----------
 
 xxx
-
-Simplified door model
----------------------
-
-https://github.com/ibpsa/modelica-ibpsa/issues/1353
 
 
 CONTAM-style models (Klaas)
@@ -110,14 +105,7 @@ xxx
 Previous action items
 =====================
 
-Michael to open issue about one port sensors (resolved, https://github.com/ibpsa/modelica-ibpsa/issues/1399)
-
-Christian to work with Massimo on seeing what borefield measurement data Aachen
-could be providing.
---> BS Publication in planning
-
-Michael to open ticket to use a scope such as shown in the top graphic of
-issue https://github.com/ibpsa/modelica-ibpsa/issues/1280
+Michael to go through issues and maybe mark as "won't fix" and close for now to keep it more manageable.
 
 Klaas to make pull request for new air flow models.
 
