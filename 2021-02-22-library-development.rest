@@ -43,44 +43,79 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-| xxx
-| xxx
+| Massimo Cimmino
+| Antoine Gautier
+| Katy Hinkelman
+| Filip Jorissen
+| Moritz Lauster
+| Alessandro Maccarini
+| Nick Novelli
+| Christian Vehring
+| Fabian Wuellhorst
 
 Minutes
 =======
+
+Reduced order models
+--------------------
+
+ROM building model from ISO 13790 (from Aalborg University).
+5R1C model. ISO standard states it is meant for monthly simulation,
+not for hourly.
+
+VDI 6007 uses 7R2C, with different capacity for internal walls.
+
+Applicable to situations that have fewer data than what is needed for TEASER.
+
+Has implemented model in Modelica; Model needs about 15 parameters.
+
+Uses Blender for model authoring, with BAGEL add on (Blender-based Automatic Generation
+of Energy Loads), via Mustache template.
+
+Maybe want to consider adding inputs for latent and sensible load,
+which was added later to current ROM model in IBPSA.
+
+Alessandro can start implementation on IBPSA library.
 
 
 Refrigerant media
 -----------------
 
-xxx
+Refrigerants is in review process.
+
+For VCLib, is in progress. Uses performance maps with 1st order dynamics.
 
 Ethylene glycol
 ---------------
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1410
+Now on the master branch.
 
 Steam media
 -----------
 
-xxx
+No update for this meeting.
 
 
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+PR https://github.com/ibpsa/modelica-ibpsa/pull/1437 is ready to merge
+and then review for later merge to master.
+
+Massimo to make first review.
+
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
+No update to show yet on implementation of new method for borefields.
 
 
 Dymola 2021x and MSL 4.0.0
 --------------------------
 
-xxx
+Dymola 2021x works if MSL 3.2.3 is copied.
 
 
 Visual enhancements of PartialTwoPort
@@ -95,12 +130,12 @@ No work yet.
 Progress on pull requests
 -------------------------
 
-xxx
+No discussion.
 
 New action items
 ================
 
-xxx
+Michael to schedule next calls.
 
 Previous action items
 =====================
