@@ -1,0 +1,86 @@
+Agenda
+======
+
+Time: May 7 and May 12, 2021, 7am-11am  Pacific Daylight Time
+
+Registration is required by April 30, 2021, using this `form <https://docs.google.com/forms/d/e/1FAIpQLSd95AxEGNEL_ieLfHw3_KFt3jf8UlWvj2SqY6ckR51q4xsBFg/viewform>`_.
+
+Location: Web meeting.
+
+URL To be added.
+
+Important information for Zoom Log-in names:
+
+- `Information for Participants <https://github.com/ibpsa/project1/blob/master/meetings/2020-10-13-expert-meeting-virtual/IBPSA_P1_Breakout_sessions_Participants_login_information.pdf>`_
+- `Information for Work Package Leaders <https://github.com/ibpsa/project1/blob/master/meetings/2020-10-13-expert-meeting-virtual/IBPSA_P1_Breakout_sessions_WP_Leaders_login_information.pdf>`_
+---------------------------------
+
+Slides will be available at https://github.com/ibpsa/project1/tree/master/meetings/2021-05-07-expert-meeting-virtual.
+
+`Breakout group agenda <https://docs.google.com/spreadsheets/d/1-1ghV84lgOqZivRmQN9-vQ6KzcyXTfeV7jtgbhPjsGM/edit#gid=421244930>`_.
+
+Day 1 - May 7, 2021
+-------------------
+
+7:00 Brief overview and logistics (Michael Wetter, Christoph van Treeck, Avichal Malhotra)
+
+     Zoom setup, breakout rooms, participant names.
+
+7:20 *Presentations from activities, recent work and overview of this meetings breakout groups* (each 10 min plus 5 questions, 5 min buffer)
+
+* WP 1.1 Modelica library for design and operation (Michael Wetter)
+* WP 1.2 Model Predictive Control (Lieve Helsen and David Blum)
+* WP 2.1 City Quarter Information Modeling (Gerald Schweiger)
+* WP 2.2 BIM (Christoph van Treeck)
+* WP 3.1 District energy DESTEST (Dirk Saelens)
+* WP 3.2 Application (Alessandro Maccarini)
+
+Overview of `breakout groups <https://docs.google.com/spreadsheets/d/1-1ghV84lgOqZivRmQN9-vQ6KzcyXTfeV7jtgbhPjsGM/edit#gid=421244930>`_.
+
+8:55 Project 1 publications
+
+* Text for `acknowledgement <Acknowledgement>`_ section.
+
+9:00 Break
+
+9:10 Breakout groups 1
+
+10:00 Short break and switch to next breakout groups
+
+10:05 Breakout groups 2
+
+11:00 Breakout groups adjourn
+
+Day 2 - May 12, 2021
+--------------------
+
+7:00 Organization of the day (Michael Wetter and Christoph van Treeck)
+
+7:10 Special session (TBD)
+
+     xxx
+
+8:10 Break and switch to breakout groups
+
+8:15 Breakout groups 3, breakout groups may discuss data-driven approaches in their work packages
+
+9:00 Short break and switch to next breakout groups
+
+9:05 Breakout groups 4
+
+9:50 Break and switch to main meeting
+
+10:00 Brief report from breakout groups, and next steps (5 min each, 40 min total includes 10 min buffer)
+
+* WP 1.1 Modelica library for design and operation (Michael Wetter)
+* WP 1.2 Model Predictive Control (Lieve Helsen and David Blum)
+* WP 2.1 City Quarter Information Modeling (Gerald Schweiger)
+* WP 2.2 BIM (Christoph van Treeck)
+* WP 3.1 District energy DESTEST (Dirk Saelens)
+* WP 3.2 Application (Alessandro Maccarini)
+
+10:40 Planning of next expert meeting
+
+10:45 Feedback and next steps
+
+11:00 Adjourn
