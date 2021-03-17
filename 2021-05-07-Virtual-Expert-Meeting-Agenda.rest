@@ -5,9 +5,13 @@ Time: May 7 and May 12, 2021, 7am-11am  Pacific Daylight Time
 
 Registration is required by April 30, 2021, using this `form <https://docs.google.com/forms/d/e/1FAIpQLSd95AxEGNEL_ieLfHw3_KFt3jf8UlWvj2SqY6ckR51q4xsBFg/viewform>`_.
 
-Location: Web meeting.
-
-URL To be added.
+Location: Web meeting via Zoom.
+Link: https://rwth.zoom.us/j/96846626522?pwd=V2hrdFJBQ21XUEVmREM5TVpFekplZz09
+```
+Meeting-ID: 968 4662 6522
+Passcode: 919394
+Search for local connection option: https://rwth.zoom.us/u/ab2ajjHoTW
+```
 
 Important information for Zoom Log-in names:
 
