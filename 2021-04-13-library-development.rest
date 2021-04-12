@@ -21,6 +21,8 @@ Or Telephone:
 Agenda
 ------
 
+Break-out sessions for Expert Meeting
+
 Creation of reduced order building models (Alessandro Maccharini)
 
 Refrigerant media (Christian Vering)
@@ -53,6 +55,11 @@ Participants
 
 Minutes
 =======
+
+Breakout sessions for Expert Meeting
+------------------------------------
+
+Agenda at https://github.com/ibpsa/project1/wiki/2021-05-07-Virtual-Expert-Meeting-Agenda
 
 Reduced order models
 --------------------
