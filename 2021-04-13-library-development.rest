@@ -33,7 +33,7 @@ CONTAM-style models (Klaas)
 
 Update on geothermal models (Massimo)
 
-Dymola 2021x and MSL 4.0.0 (Michael)
+Dymola 2022 and MSL 4.0.0 (Michael)
 
 Visual enhancements of PartialTwoPort
 
@@ -87,8 +87,8 @@ Update on geothermal models (Massimo)
 
 xxx
 
-Dymola 2021x and MSL 4.0.0
---------------------------
+Dymola 2022 and MSL 4.0.0
+-------------------------
 
 xxx
 
