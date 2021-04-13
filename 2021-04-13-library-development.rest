@@ -45,13 +45,12 @@ Participants
 
 | Massimo Cimmino
 | Antoine Gautier
-| Katy Hinkelman
+| Klaas de Jonge
 | Filip Jorissen
-| Moritz Lauster
 | Alessandro Maccarini
 | Nick Novelli
-| Christian Vehring
-| Fabian Wuellhorst
+| Michael Wetter
+
 
 Minutes
 =======
@@ -64,33 +63,39 @@ Agenda at https://github.com/ibpsa/project1/wiki/2021-05-07-Virtual-Expert-Meeti
 Reduced order models
 --------------------
 
-xxx
+Development in progress.
+Put it into `IBPSA.ThermalZones`.
 
 Refrigerant media
 -----------------
 
-xxx
+No update.
 
 
 Steam media
 -----------
 
-xxx
+No update.
 
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+Reviewed by Massimo and updated by Klass afterwards.
+New pull request issued that had Massimo's comments addressed.
+Next is for Klaas to clean up graphics, then to make final review and make sure naming conventions are followed and pending comments addressed.
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
+No update to discuss.
 
 Dymola 2022 and MSL 4.0.0
 -------------------------
 
-xxx
+Tested IBPSA library with beta3 with MSL 3.2.3.
+Wait with update to MSL 4.0.0 until fall when OCT also ships with MSL 4.0.0.
+
+Michael to update reference results to Dymola 2022 once the final release is out, but using MSL 3.2.3.
 
 Visual enhancements of PartialTwoPort
 -------------------------------------
@@ -104,19 +109,17 @@ No work yet.
 Progress on pull requests
 -------------------------
 
-xxx
+No update needed now other than processing the airflow models (above).
 
 New action items
 ================
 
-xxx
+Next time decide whether `Buidings.Occupants` should be moved to `IBPSA` or https://github.com/ibpsa/modelica-ibpsa/issues/1040 be closed.
+
+All: Let Michael know additional topics for breakout sessions.
 
 Previous action items
 =====================
-
-Michael to go through issues and maybe mark as "won't fix" and close for now to keep it more manageable.
-
-Klaas to make pull request for new air flow models.
 
 Fluid Property models (RWTH)
 RWTH intern development of R134a, R410A, R32, R407C, R290 and R744 merge in December, Paper in March
