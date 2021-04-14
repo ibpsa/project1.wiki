@@ -26,6 +26,7 @@ Agenda
 2. Keynote
 3. Finalize agenda https://github.com/ibpsa/project1/wiki/2021-05-07-Virtual-Expert-Meeting-Agenda
 4. Breakout groups and topics, in particular joint sessions
+5. Discussion about follow on project starting in summer 2022
 
 Participants
 ============
@@ -52,6 +53,11 @@ xxx
 
 Breakout groups and topics, in particular joint sessions
 --------------------------------------------------------
+
+xxx
+
+Discussion about follow on project starting in summer 2022
+----------------------------------------------------------
 
 xxx
 
