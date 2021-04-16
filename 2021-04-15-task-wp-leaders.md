@@ -23,7 +23,7 @@ Agenda
 ------
 
 1. Update about registrations
-2. Keynote
+2. Panel discussion
 3. Finalize agenda https://github.com/ibpsa/project1/wiki/2021-05-07-Virtual-Expert-Meeting-Agenda
 4. Breakout groups and topics, in particular joint sessions
 5. Discussion about follow on project starting in summer 2022
@@ -31,37 +31,56 @@ Agenda
 Participants
 ============
 
-*to be updated*
+ * David Blum
+ * Jerome Frisch
+ * James O'Donnell
  * Lieve Helsen
  * Dirk Saelens
  * Alessandro Maccarini
+ * Filip Jorissen
  * Michael Wetter
 
 Minutes
 =======
 
 
-Keynote
--------
+Panel discussion at Expert Meeting
+----------------------------------
 
-xxx
+We will do a special session with mechanical designers who are using or have
+been using Modelica. The goal of the session is to understand the needs and barriers
+for further use of Modelica by the building design community (mechanical engineers).
+How can Modelica create more impact in this user segment?
+Invite about 5 practitioners and discuss their experience, perception and needs.
+Write a set of questions and share prior to the meeting with the panel.
+Filip, Dirk, Gerald and Michael to develop set of questions.
+
+Another option, which we may discuss at a future meetings, is the use of
+BIM for HVAC and controls, and the relation between BIM and semantic modeling
+as the latter has significant momentum for controls, diagnostics and energy informatics
+use cases.
 
 Finalize agenda
 ---------------
 
-xxx
+Remove one break out group and expand panel discussion to about 2 hours.
 
 Breakout groups and topics, in particular joint sessions
 --------------------------------------------------------
 
-xxx
+All WP leaders to fill in breakout sessions.
 
 Discussion about follow on project starting in summer 2022
 ----------------------------------------------------------
 
-xxx
+Michael to add a section in Expert Meeting to discuss interest of
+participants to actively contribute to a future project.
+It will be important to expand the core contributors to have a larger group
+of people provide active contributions.
 
 New action items
 ================
 
-xxx
+Filip, Dirk, Gerald and Michael to develop set of questions for panel discussion.
+
+Michael to send registration reminder.
