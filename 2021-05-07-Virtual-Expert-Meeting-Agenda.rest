@@ -60,9 +60,7 @@ Day 2 - May 12, 2021
 
 7:00 Organization of the day (Michael Wetter and Christoph van Treeck)
 
-7:10 Special session about needs for increased adoption of Modelica by buildings community, in particular design firms
-
-     xxx
+7:10 Panel discussion about needs for increased adoption of Modelica by buildings community, in particular design firms
 
 9:00 Short break and switch to next breakout groups
 
@@ -70,7 +68,7 @@ Day 2 - May 12, 2021
 
 9:50 Break and switch to main meeting
 
-10:00 Brief report from breakout groups, and next steps (5 min each, 40 min total includes 10 min buffer)
+10:00 Brief report from breakout groups, and next steps (5 min each, 35 min total includes 5 min buffer)
 
 * WP 1.1 Modelica library for design and operation (Michael Wetter)
 * WP 1.2 Model Predictive Control (Lieve Helsen and David Blum)
@@ -79,8 +77,8 @@ Day 2 - May 12, 2021
 * WP 3.1 District energy DESTEST (Dirk Saelens)
 * WP 3.2 Application (Alessandro Maccarini)
 
-10:40 Planning of next expert meeting
+10:35 Planning of next expert meeting, discussion of possible continuation after summer 2022
 
-10:45 Feedback and next steps
+10:55 Next steps
 
 11:00 Adjourn
