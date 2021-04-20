@@ -15,7 +15,7 @@ Minutes taken by:	Lieve Helsen (KU Leuven)
 
 # **3. AGENDA and REPORT**
 
-MARCH 1
+April 19
 1.	Emulators
 2.	BOPTEST trials
 3.	BOPTEST journal paper
