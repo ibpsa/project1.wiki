@@ -26,14 +26,12 @@ Agenda
 Participants
 ============
 
-*to be updated*
  * David Blum
- * Jerome Frisch
- * James O'Donnell
  * Lieve Helsen
  * Dirk Saelens
  * Alessandro Maccarini
  * Filip Jorissen
+ * Christoph van Treeck
  * Michael Wetter
 
 Minutes
@@ -42,10 +40,35 @@ Minutes
 Discussion about follow on project starting in summer 2022
 ----------------------------------------------------------
 
-Large project vs small tasks vs standing project committees (such as for Modelica IBPSA Library or BOPTEST?
+Large project vs small tasks vs standing project committees (such as for Modelica IBPSA Library or BOPTEST)?
+
+Some continuation seem to be necessairy.
+Project should have clear goal, which would need to be developed.
+Christoph and Michael would be fine with being a usual member rather than leader of a new project.
+Longer meetings or smaller projects to avoid parallel streams may be better.
+
+Need to identify what projects have funding and which should be combined?
+Need to identify champion.
+
+Maybe have focused applications that use underlying technology, such as
+ - AI/ML for ...
+ - MPC deployment ...
+ - Modelica for industrial applications ...
+
+
 
 Duration.
 
 Who may lead it?
 
 Other items?
+
+Next:
+=====
+
+Mid September next call. Lieve to send doodle.
+
+What projects would we suggest?
+Who would champion them?
+Would IBPSA Board organize coordination across conference?
+What should be spined out into separate Standing Projects?
