@@ -14,7 +14,7 @@
 Date: July 1, 2021, 4pm Brussels time (CET)_
 
 ## Agenda
-- WP 3.1
+- WP 3.1 - Buildings
   * Office building description should be further fortified - Arash & Alessandro
 
   * Ventilation rate (airtightness), windows glazing, shading - climate (Maybe cooling), set-point temperature, sccupancy profile (schedule) would be discussed - Arash & Alessandro
