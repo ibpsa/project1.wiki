@@ -30,13 +30,7 @@ Join on your computer or mobile app
 
 ## Minutes
 **Present:**
-* Enora Garreau
-* Tohid Jafarinejad
-* Hicham Johra
-* Alessandro Maccarini
+
 
 **Excused:** 
-* Ina De Jaeger
-* Dirk Saelens
-* Michael Mans
-* Arash Erfani
+
