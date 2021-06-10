@@ -11,7 +11,7 @@
 
 # Task 3 Coordination Meeting
 
-Date: February 15, 2021, 4pm Brussels time (CET)_
+Date: July 2, 2021, 4pm Brussels time (CET)_
 
 ## Agenda
 - WP 3.1 - DHN
