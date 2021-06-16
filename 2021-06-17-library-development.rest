@@ -21,17 +21,21 @@ Or Telephone:
 Agenda
 ------
 
+Continuation in July 2022 (Michael)
+
 Creation of reduced order building models (Alessandro Maccharini)
+
+Steam model (Michael)
+
+Plug flow pipe (Baptiste)
 
 Refrigerant media (Christian Vering)
 
-Steam media (Michael)
+Filter for movers and actuators (Michael)
 
 CONTAM-style models (Klaas)
 
 Update on geothermal models (Massimo)
-
-Dymola 2021x and MSL 4.0.0 (Michael)
 
 Visual enhancements of PartialTwoPort
 
@@ -41,6 +45,7 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
+*to be updated*
 | Massimo Cimmino
 | Antoine Gautier
 | Katy Hinkelman
@@ -54,21 +59,40 @@ Participants
 Minutes
 =======
 
+Continuation in July 2022
+-------------------------
+
+xxx
+
 Reduced order models
 --------------------
 
 xxx
+
+Steam model
+-----------
+
+https://github.com/ibpsa/modelica-ibpsa/pull/1395
+
+Is 2nd review from non-LBL needed?
+
+Plug flow pipe
+--------------
+
+https://github.com/ibpsa/modelica-ibpsa/issues/1494
+
 
 Refrigerant media
 -----------------
 
 xxx
 
+Filter for movers and actuators
+-------------------------------
 
-Steam media
------------
+https://github.com/ibpsa/modelica-ibpsa/issues/1498
 
-xxx
+xxxx
 
 CONTAM-style models (Klaas)
 ---------------------------
@@ -80,10 +104,6 @@ Update on geothermal models (Massimo)
 
 xxx
 
-Dymola 2021x and MSL 4.0.0
---------------------------
-
-xxx
 
 Visual enhancements of PartialTwoPort
 -------------------------------------
