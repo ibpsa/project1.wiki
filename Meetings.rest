@@ -59,6 +59,7 @@ Workshops
 
 Coordination Meetings
 =====================
+* `WP 1.2 Coordination Meeting - July 12, 2021 <WP1.2-Coordination-Meeting---July-12,-2021>`
 * `WP 3.1 DHN Coordination meeting, July 2, 2021 <2021-07-02-Task-3-DHN-Coordination-Meeting>`_
 * `WP 3.1 Buildings Coordination meeting, July 1, 2021 <2021-07-01-Task-3-Buildings-Coordination-Meeting>`_
 * `Task and work package leaders, June 7, 2021, 8-9am Pacific <2021-06-07-task-wp-leaders>`_
