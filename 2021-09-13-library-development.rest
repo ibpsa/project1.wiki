@@ -23,6 +23,8 @@ Agenda
 
 Continuation in July 2022 (Michael)
 
+Modelica challenge problems (Michael)
+
 Creation of reduced order building models (Alessandro Maccharini)
 
 Plug flow pipe (Baptiste)
@@ -41,6 +43,7 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
+*To be updated*
 | Massimo Cimmino
 | Klaas de Jonge
 | Antoine Gautier
@@ -54,6 +57,11 @@ Minutes
 
 Continuation in July 2022
 -------------------------
+
+xxx
+
+Modelica challenge problems
+---------------------------
 
 xxx
 
