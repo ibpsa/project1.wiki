@@ -65,7 +65,7 @@ Workshops
 Coordination Meetings
 =====================
 
-
+* `WP 1.2 Coordination Meeting - September 10, 2021 <WP1.2-Coordination-Meeting---September-10,-2021>`_
 * `WP 1.1 Modelica library development, November 9, 2021, 8-9am Pacific <2021-11-09-library-development>`_
 * `WP 1.1 Modelica library development, October 12, 2021, 8-9am Pacific <2021-10-12-library-development>`_
 * `Task and work package leaders, October 5, 2021, 7-8am Pacific <2021-10-05-task-wp-leaders>`_
