@@ -21,8 +21,8 @@ Or Telephone:
 Agenda
 ------
 
-1. Discussion about follow on project starting in summer 2022
 1. Organize expert meeting.
+1. Discussion about follow on project starting in summer 2022
 
 Participants
 ============
@@ -39,6 +39,19 @@ Participants
 
 Minutes
 =======
+
+Organize Expert Meeting
+-----------------------
+
+Main agenda.
+
+Panel discussion/invited talk.
+
+Breakout sessions.
+
+Zoom.
+
+Registration status.
 
 Discussion about follow on project starting in summer 2022
 ----------------------------------------------------------
