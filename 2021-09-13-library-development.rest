@@ -43,14 +43,15 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-*To be updated*
-| Massimo Cimmino
 | Klaas de Jonge
 | Antoine Gautier
+| Jelger Jansen
 | Filip Jorissen
 | Alessandro Maccarini
-| Nick Novelli
-| Baptiste Ravache
+| Yash Shukla
+| Christian Vering
+| Zhe Wang
+
 
 Minutes
 =======
@@ -58,40 +59,54 @@ Minutes
 Continuation in July 2022
 -------------------------
 
-xxx
+To be discussed with WP leader, Library development should be continued
+if core library developers agrees.
+
+Expert Meeting
+--------------
+
+Breakout session agenda has been update.
+Everyone should add topics they want to discuss so that we can update the timing
+and coordinate with other work packages.
 
 Modelica challenge problems
 ---------------------------
 
-xxx
+Michael to share git repository with WP 1.1 for review.
 
 Reduced order models
 --------------------
 
-xxx
+Will have option to model fluid volume.
+Alessandro to make PR when model is ready.
+
+Boundary condition model
+------------------------
+
+Michael to review PR.
 
 Plug flow pipe
 --------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1503
 
-xxx
 
 Refrigerant media
 -----------------
 
-xxx
+Fabian from Aachen to present at the Expert Meeting.
+Please make a PR with the model for review prior to the Expert Meeting.
 
 
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+Michael to review and merge https://github.com/ibpsa/modelica-ibpsa/pull/1500
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
-Will soon start on implementation in Modelica for new transfer functions.
+No discussion.
 
 
 Visual enhancements of PartialTwoPort
@@ -111,12 +126,18 @@ Ongoing.
 New action items
 ================
 
-None.
+Michael to review and merge
+https://github.com/ibpsa/modelica-ibpsa/pull/1500
+https://github.com/ibpsa/modelica-ibpsa/pull/1517
+https://github.com/ibpsa/modelica-ibpsa/pull/1503
+
+
 
 Previous action items
 =====================
 
-Klaas to make pull request for new air flow models. Ongoing.
+Klaas to make pull request for new air flow models.
+Next: Michael to review https://github.com/ibpsa/modelica-ibpsa/pull/1500
 
 Fluid Property models (RWTH)
 RWTH intern development of R134a, R410A, R32, R407C, R290 and R744 merge in December, Paper in March
