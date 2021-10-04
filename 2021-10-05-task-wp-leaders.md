@@ -22,7 +22,8 @@ Agenda
 ------
 
 1. Organize expert meeting.
-1. Discussion about follow on project starting in summer 2022
+1. Zoom setup.
+1. Discussion about follow on project starting in summer 2022.
 
 Participants
 ============
