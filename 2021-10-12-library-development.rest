@@ -21,6 +21,8 @@ Or Telephone:
 Agenda
 ------
 
+Break-out session for Expert Meeting (Michael)
+
 Continuation in July 2022 (Michael)
 
 Creation of reduced order building models (Alessandro Maccharini)
@@ -41,6 +43,8 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
+*to be updated*
+
 | Massimo Cimmino
 | Klaas de Jonge
 | Antoine Gautier
@@ -51,6 +55,11 @@ Participants
 
 Minutes
 =======
+
+Breakout sessions for Expert Meeting
+------------------------------------
+
+xxx
 
 Continuation in July 2022
 -------------------------
