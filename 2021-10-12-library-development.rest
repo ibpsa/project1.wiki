@@ -43,15 +43,10 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-*to be updated*
-
 | Massimo Cimmino
-| Klaas de Jonge
-| Antoine Gautier
 | Filip Jorissen
-| Alessandro Maccarini
-| Nick Novelli
 | Baptiste Ravache
+| Yash Shukla
 
 Minutes
 =======
@@ -59,41 +54,42 @@ Minutes
 Breakout sessions for Expert Meeting
 ------------------------------------
 
-xxx
+Updated agenda, see https://docs.google.com/spreadsheets/d/1okZVOU5cKnlNU77mPSg4MITaUYyR86nfl__EK-ciokg/edit#gid=421244930
 
 Continuation in July 2022
 -------------------------
 
-xxx
+Consider standing project committee to continue development of library, maybe with
+bi-monthly meeting, and meetings at International IBPSA Conferences.
 
 Reduced order models
 --------------------
 
-xxx
+No discussion, Alessandro won't be able to join.
 
 Plug flow pipe
 --------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1503
 
-xxx
+Merged to master.
 
 Refrigerant media
 -----------------
 
-xxx
+No discussion.
 
 
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+No update from Klaas.
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
 Will soon start on implementation in Modelica for new transfer functions.
-
+Massimo to open issue and start with implementation in Modelica.
 
 Visual enhancements of PartialTwoPort
 -------------------------------------
@@ -108,6 +104,15 @@ Progress on pull requests
 -------------------------
 
 Ongoing.
+
+Michael to merge https://github.com/ibpsa/modelica-ibpsa/pull/1520 (BESTEST and air mass)
+
+Michael to finalize https://github.com/ibpsa/modelica-ibpsa/pull/1523 (PID controllers)
+
+Other items
+-----------
+
+Leuven has open source tool for design of borefields, GHE tool, https://github.com/wouterpeere/GHEtool
 
 New action items
 ================
