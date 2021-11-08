@@ -25,7 +25,7 @@ Continuation in July 2022 (Michael)
 
 Creation of reduced order building models (Alessandro Maccharini)
 
-Plug flow pipe (Baptiste)
+Modelica Challenge Problems (Michael)
 
 Refrigerant media (Christian Vering)
 
@@ -62,23 +62,22 @@ Reduced order models
 
 xxx
 
-Plug flow pipe
---------------
+Modelica Challenge Problems
+---------------------------
 
-https://github.com/ibpsa/modelica-ibpsa/pull/1503
-
-xxx
+xxxx
 
 Refrigerant media
 -----------------
 
-xxx
-
+https://github.com/ibpsa/modelica-ibpsa/issues/1093
+and
+https://github.com/ibpsa/modelica-ibpsa/pull/1180
 
 CONTAM-style models (Klaas)
 ---------------------------
 
-xxx
+https://github.com/ibpsa/modelica-ibpsa/pull/1500
 
 Update on geothermal models (Massimo)
 -------------------------------------
