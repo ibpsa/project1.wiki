@@ -44,11 +44,10 @@ Participants
 ============
 
 | Massimo Cimmino
-| Klaas de Jonge
-| Antoine Gautier
+| Hongxiang Casper Fu
+| Sang Ham
 | Filip Jorissen
 | Alessandro Maccarini
-| Nick Novelli
 | Baptiste Ravache
 | Laura Maier
 | Fabian Wüllhorst
@@ -59,12 +58,16 @@ Minutes
 Continuation in July 2022
 -------------------------
 
-xxx
+Christian expressed commitment of Aachen to continue.
+
+Filip to check with Lieve regarding IDEAS.
+
 
 Reduced order models
 --------------------
 
-xxx
+Added ISO models, finalizing it is in progress.
+
 
 Setting final massDynamic = energyDynamics?
 -------------------------------------------
@@ -72,10 +75,12 @@ Setting final massDynamic = energyDynamics?
 See also
 https://github.com/ibpsa/modelica-ibpsa/issues/1542
 
+See issue notes.
+
 Modelica Challenge Problems
 ---------------------------
 
-xxxx
+Michael to update and post it.
 
 Refrigerant media
 -----------------
@@ -84,12 +89,15 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1093
 and
 https://github.com/ibpsa/modelica-ibpsa/pull/1180
 
+Laura and Fabian to talk to Christian about finalizing it.
+
 
 CONTAM-style models (Klaas)
 ---------------------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1500
 
+Michael to do review.
 
 Update on geothermal models (Massimo)
 -------------------------------------
@@ -124,3 +132,12 @@ Previous action items
 =====================
 
 Klaas to make pull request for new air flow models. Ongoing.
+
+Filip to check with Lieve regarding IDEAS for next project phase.
+
+Michael to review air flow models.
+
+Laura and Fabian to talk to Christian about finishing https://github.com/ibpsa/modelica-ibpsa/pull/1180
+
+Michael to post Modelica challenge problems.
+
