@@ -25,6 +25,8 @@ Continuation in July 2022 (Michael)
 
 Creation of reduced order building models (Alessandro Maccharini)
 
+Setting final massDynamic = energyDynamics? (Michael)
+
 Modelica Challenge Problems (Michael)
 
 Refrigerant media (Christian Vering): 01/22
@@ -64,22 +66,30 @@ Reduced order models
 
 xxx
 
+Setting final massDynamic = energyDynamics?
+-------------------------------------------
+
+See also
+https://github.com/ibpsa/modelica-ibpsa/issues/1542
+
 Modelica Challenge Problems
 ---------------------------
 
 xxxx
 
-Refrigerant media (01/22)
+Refrigerant media
 -----------------
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1093
 and
 https://github.com/ibpsa/modelica-ibpsa/pull/1180
 
+
 CONTAM-style models (Klaas)
 ---------------------------
 
 https://github.com/ibpsa/modelica-ibpsa/pull/1500
+
 
 Update on geothermal models (Massimo)
 -------------------------------------
