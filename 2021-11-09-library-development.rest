@@ -27,7 +27,7 @@ Creation of reduced order building models (Alessandro Maccharini)
 
 Modelica Challenge Problems (Michael)
 
-Refrigerant media (Christian Vering)
+Refrigerant media (Christian Vering): 01/22
 
 CONTAM-style models (Klaas)
 
@@ -48,6 +48,8 @@ Participants
 | Alessandro Maccarini
 | Nick Novelli
 | Baptiste Ravache
+| Laura Maier
+| Fabian Wüllhorst
 
 Minutes
 =======
@@ -67,7 +69,7 @@ Modelica Challenge Problems
 
 xxxx
 
-Refrigerant media
+Refrigerant media (01/22)
 -----------------
 
 https://github.com/ibpsa/modelica-ibpsa/issues/1093
@@ -102,13 +104,13 @@ Ongoing.
 New action items
 ================
 
-None.
+Models from Aachen for IBPSA Library as presented in the expert meeting:
+- PV + Battery (Laura Maier)
+- Heat pump model for dynamic investigations (Fabian Wüllhorst)
+- Perhaps: Underfloor heating model (Stephan Göbel)
+
 
 Previous action items
 =====================
 
 Klaas to make pull request for new air flow models. Ongoing.
-
-Fluid Property models (RWTH)
-RWTH intern development of R134a, R410A, R32, R407C, R290 and R744 merge in December, Paper in March
-Are there further fluid models of interest? We can add some more due to master's thesis.
