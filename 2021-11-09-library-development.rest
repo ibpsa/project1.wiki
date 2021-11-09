@@ -105,9 +105,9 @@ New action items
 ================
 
 Models from Aachen for IBPSA Library as presented in the expert meeting:
-- PV + Battery (Laura Maier)
-- Heat pump model for dynamic investigations (Fabian Wüllhorst)
-- Perhaps: Underfloor heating model (Stephan Göbel)
+| - PV + Battery (Laura Maier)
+| - Heat pump model for dynamic investigations (Fabian Wüllhorst)
+| - Perhaps: Underfloor heating model (Stephan Göbel)
 
 
 Previous action items
