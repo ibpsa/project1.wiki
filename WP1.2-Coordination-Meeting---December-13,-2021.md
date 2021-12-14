@@ -86,8 +86,7 @@ Minutes taken by:	Lieve Helsen (KU Leuven)
 
     a. Initiatives for joint papers
 
-        i. Application oriented paper - BOPTEST trials paper. Aim: showing the capabilities of the framework. Which test cases to be included? Now mainly test results from BESTEST hydronic HP case, which is an important limitation. We need to extend to a full matrix: different controllers being tested on different test cases (hydronic and air-based). Too early now. Let’s take the time needed to learn and to improve.
-Who takes the lead? Javier
+        i. Application oriented paper - BOPTEST trials paper. Aim: showing the capabilities of the framework. Which test cases to be included? Now mainly test results from BESTEST hydronic HP case, which is an important limitation. We need to extend to a full matrix: different controllers being tested on different test cases (hydronic and air-based). Too early now. Let’s take the time needed to learn and to improve. Who takes the lead? Javier
 
     b. Where have we seen BOPTEST popping up?
 
