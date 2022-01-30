@@ -107,7 +107,7 @@ https://github.com/ibpsa/modelica-ibpsa/pull/1500
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
+Issue https://github.com/ibpsa/modelica-ibpsa/issues/1577.
 
 
 Visual enhancements of PartialTwoPort
