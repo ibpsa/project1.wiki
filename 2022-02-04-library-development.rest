@@ -23,6 +23,8 @@ Agenda
 
 Continuation in July 2022 (Michael)
 
+Expert Meeting breakout groups
+
 New Models from Aachen for IBPSA Library (Laura, Fabian, Stephan)
 
 Creation of reduced order building models (Alessandro Maccharini)
@@ -45,16 +47,14 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-*to be updated*
-
 | Massimo Cimmino
 | Hongxiang Casper Fu
-| Sang Ham
+| Kathrin Hinkelman
+| Nick Long
 | Filip Jorissen
-| Alessandro Maccarini
-| Baptiste Ravache
-| Laura Maier
-| Fabian Wüllhorst
+| Kushagra Mathur
+| Christoph Nytsch-Geusen
+| Michael Wetter
 
 Minutes
 =======
@@ -62,8 +62,14 @@ Minutes
 Continuation in July 2022
 -------------------------
 
-xxx
+Michael to write proposal for IBPSA Board.
+Filip to get back to Michael regarding IDEAS.
 
+Expert Meeting breakout groups
+------------------------------
+
+Updated agenda.
+Massimo to check with Aziz about VRF models.
 
 New Models from Aachen for IBPSA Library
 ----------------------------------------
@@ -75,7 +81,7 @@ New Models from Aachen for IBPSA Library
 Reduced order models
 --------------------
 
-xxx
+Alessandro is working on it, not yet ready for an update.
 
 
 Setting final massDynamic = energyDynamics?
@@ -88,7 +94,7 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1542
 Modelica Challenge Problems
 ---------------------------
 
-xxx
+Michael to work on.
 
 Refrigerant media
 -----------------
@@ -96,6 +102,8 @@ Refrigerant media
 https://github.com/ibpsa/modelica-ibpsa/issues/1093
 and
 https://github.com/ibpsa/modelica-ibpsa/pull/1180
+
+No discussion.
 
 
 CONTAM-style models (Klaas)
@@ -108,6 +116,9 @@ Update on geothermal models (Massimo)
 -------------------------------------
 
 Issue https://github.com/ibpsa/modelica-ibpsa/issues/1577.
+
+Massimo works on implementation of new borefield calculation that uses
+the grouping of boreholes.
 
 
 Visual enhancements of PartialTwoPort
@@ -127,13 +138,11 @@ Ongoing.
 New action items
 ================
 
-xxx
+No new action items.
 
 
 Previous action items
 =====================
-
-Klaas to make pull request for new air flow models. Ongoing.
 
 Filip to check with Lieve regarding IDEAS for next project phase.
 
