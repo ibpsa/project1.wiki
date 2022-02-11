@@ -30,13 +30,13 @@ Agenda
 Participants
 ============
 
-*to be updated*
  * David Blum
  * Jerome Frisch
  * James O'Donnell
  * Lieve Helsen
  * Dirk Saelens
  * Alessandro Maccarini
+ * Christoph van Treeck
  * Filip Jorissen
  * Michael Wetter
 
@@ -47,24 +47,52 @@ Minutes
 Panel discussion at Expert Meeting
 ----------------------------------
 
-xxx
+What can we do to make Modelica more used by academia and industry.
+
+The modeler profile of a Modelica modeler who also understands the required mechanical engineering, controls etc is not scalable. We need a huge slate of people even in academia, which is not available.
+Also model developers are hard to find and fund.
+
+What could be strategies? What is missing?
+
+How can we improve teaching Modelica in education to grow new people that eventually implement them
+in their tool chains.
+
+How can we get to more tailored user interfaces? What should be separation
+between user-facing tools and underlying models and libraries?
+
+Table the above for an in-person meeting.
+
+
+What can we learn from other industries? Invite an external speaker?
+Luigi about electrical engineering and deployment. How to get it accepted, how to communicate advantages, how to get over legacy?
 
 Finalize agenda
 ---------------
 
-xxx
+Agenda finalized, except for panel presentation.
 
 Breakout groups and topics, in particular joint sessions
 --------------------------------------------------------
 
 xxx
 
+Future meeting
+--------------
+
+Either in person or online?
+Dublin would work best the week prior to Sept 12, 2022. (Week of Sept 5 would work best, and this is labor day in the US.)
+
+Let's see next few weeks how Corona is developing. Could also consider going to US.
+
 Discussion about follow on project starting in summer 2022
 ----------------------------------------------------------
 
-xxx
+WP 1.1 is working on continuations.
+So is 1.2.
 
 New action items
 ================
 
-xxx
+Michael update breakout session schedule.
+
+Michael to follow up with Luigi.
