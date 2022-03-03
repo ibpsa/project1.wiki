@@ -21,7 +21,7 @@ Or Telephone:
 Agenda
 ------
 
-Continuation in July 2022 (Michael)
+Discuss continuation proposal (Michael)
 
 New Models from Aachen for IBPSA Library (Laura, Fabian, Stephan)
 
@@ -59,10 +59,10 @@ Participants
 Minutes
 =======
 
-Continuation in July 2022
--------------------------
+Continuation Proposal
+---------------------
 
-xxx
+See https://github.com/ibpsa/project1/blob/master/reports/2022-wp_1_1_continuation/build/latex/ibpsa_modelica.pdf
 
 
 New Models from Aachen for IBPSA Library
@@ -98,12 +98,6 @@ and
 https://github.com/ibpsa/modelica-ibpsa/pull/1180
 
 
-CONTAM-style models (Klaas)
----------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1500
-
-
 Update on geothermal models (Massimo)
 -------------------------------------
 
@@ -133,11 +127,11 @@ xxx
 Previous action items
 =====================
 
-Klaas to make pull request for new air flow models. Ongoing.
+Klaas to make pull request for new air flow models. Merged.
+
+Michael to review air flow models (https://github.com/ibpsa/modelica-ibpsa/pull/1500). Merged.
 
 Filip to check with Lieve regarding IDEAS for next project phase.
-
-Michael to review air flow models (https://github.com/ibpsa/modelica-ibpsa/pull/1500)
 
 Laura and Fabian to talk to Christian about finishing https://github.com/ibpsa/modelica-ibpsa/pull/1180
 
