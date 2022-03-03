@@ -23,6 +23,8 @@ Agenda
 
 Discuss continuation proposal (Michael)
 
+Expert Meeting Break-out Sessions (Michael)
+
 New Models from Aachen for IBPSA Library (Laura, Fabian, Stephan)
 
 Creation of reduced order building models (Alessandro Maccharini)
@@ -64,6 +66,11 @@ Continuation Proposal
 
 See https://github.com/ibpsa/project1/blob/master/reports/2022-wp_1_1_continuation/build/latex/ibpsa_modelica.pdf
 
+
+Expert Meeting Break-out Sessions
+---------------------------------
+
+See link at https://github.com/ibpsa/project1/wiki/2022-03-28-Virtual-Expert-Meeting-Agenda
 
 New Models from Aachen for IBPSA Library
 ----------------------------------------
