@@ -58,13 +58,13 @@ Day 2 - March 30, 2022
 
 7:00 Organization of the day (Michael Wetter and Christoph van Treeck)
 
-7:10 Panel discussion (TBD)
+7:10 Invited presentation and discussion:
+     Luigi Vanfretti, 
+     `Overcoming Resistance to Change: 10 years of development of the Modelica-based OpenIPSL library for electrical power grid simulation <https://docs.google.com/document/d/1VnLMNqU8FtNcsUBJwLrQPhvhRoGQts21lSy5-b42chs/edit>`_
 
-xxx
+8:40 Short break
 
-9:00 Short break
-
-9:05 Break-out session
+8:45 Break-out session
 
 10:30 Concluding remarks of previous session
 
