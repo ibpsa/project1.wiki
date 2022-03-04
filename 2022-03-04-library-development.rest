@@ -47,16 +47,16 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-*to be updated*
-
 | Massimo Cimmino
-| Hongxiang Casper Fu
-| Sang Ham
+| Kashugra Mathur
+| Yash Shukla
+| Hongxiang (Casper) Fu
 | Filip Jorissen
+| Klaas de Jonge
 | Alessandro Maccarini
-| Baptiste Ravache
-| Laura Maier
-| Fabian Wüllhorst
+| Christoph Nytsch-Geusen
+| Christian Vering
+| Kathryn Hinkelman
 
 Minutes
 =======
@@ -75,14 +75,16 @@ See link at https://github.com/ibpsa/project1/wiki/2022-03-28-Virtual-Expert-Mee
 New Models from Aachen for IBPSA Library
 ----------------------------------------
 
-| PV + Battery (Laura Maier)
+| PV + Battery (Laura Maier, Christoph Nytsch-Geusen)
 | Heat pump model for dynamic investigations (Fabian Wüllhorst)
 | Perhaps: Underfloor heating model (Stephan Göbel)
+
+Laura and Christoph to meet on Tuesday to discuss model integration.
 
 Reduced order models
 --------------------
 
-xxx
+No activities, will be picked up in March.
 
 
 Setting final massDynamic = energyDynamics?
@@ -91,11 +93,13 @@ Setting final massDynamic = energyDynamics?
 See also
 https://github.com/ibpsa/modelica-ibpsa/issues/1542
 
+In progress, see notes in issue.
+
 
 Modelica Challenge Problems
 ---------------------------
 
-xxx
+No update.
 
 Refrigerant media
 -----------------
@@ -104,11 +108,13 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1093
 and
 https://github.com/ibpsa/modelica-ibpsa/pull/1180
 
+Christian to work on it.
+
 
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
+No update.
 
 
 Visual enhancements of PartialTwoPort
@@ -128,7 +134,7 @@ Ongoing.
 New action items
 ================
 
-xxx
+None.
 
 
 Previous action items
@@ -138,7 +144,7 @@ Klaas to make pull request for new air flow models. Merged.
 
 Michael to review air flow models (https://github.com/ibpsa/modelica-ibpsa/pull/1500). Merged.
 
-Filip to check with Lieve regarding IDEAS for next project phase.
+Filip to check with Lieve regarding IDEAS for next project phase. Done.
 
 Laura and Fabian to talk to Christian about finishing https://github.com/ibpsa/modelica-ibpsa/pull/1180
 
