@@ -31,12 +31,8 @@ Agenda
 Participants
 ============
 
-*to be updated*
  * David Blum
- * Jerome Frisch
- * James O'Donnell
  * Lieve Helsen
- * Dirk Saelens
  * Alessandro Maccarini
  * Filip Jorissen
  * Michael Wetter
@@ -44,28 +40,35 @@ Participants
 Minutes
 =======
 
+Update about registrations
+--------------------------
+
+24 registrations. Deadline for registration is March 18.
+
+Michael send a reminder about registration.
 
 Panel discussion at Expert Meeting
 ----------------------------------
 
-xxx
+Luigi Vanretti confirmed.
+Break out sessions are expanded, see google sheet.
 
 Finalize agenda
 ---------------
 
-xxx
+Agenda is finalized.
 
 Breakout groups and topics, in particular joint sessions
 --------------------------------------------------------
 
-xxx
+WP leaders to finalized breakout sessions this week.
 
 Discussion about follow on project starting in summer 2022
 ----------------------------------------------------------
 
-xxx
+Proposals for BOPTEST and Modelica IBPSA Library development in progress.
 
 New action items
 ================
 
-xxx
+Michael to send reminder about registration.
