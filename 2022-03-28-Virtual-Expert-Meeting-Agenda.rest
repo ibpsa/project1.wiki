@@ -62,13 +62,12 @@ Day 2 - March 30, 2022
      Luigi Vanfretti, 
      `Overcoming Resistance to Change: 10 years of development of the Modelica-based OpenIPSL library for electrical power grid simulation <https://docs.google.com/document/d/1VnLMNqU8FtNcsUBJwLrQPhvhRoGQts21lSy5-b42chs/edit>`_
 
-8:40 Short break
+8:55 Short break
 
-8:45 Break-out session
+9:00 Break-out session
 
-10:30 Concluding remarks of previous session
-
-10:35 Planning of next expert meeting and final report about Project 1.
+10:45 Concluding remarks of previous session
+      Planning of next meetings and final report about Project 1.
 
 10:55 Next steps
 
