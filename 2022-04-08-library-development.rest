@@ -27,13 +27,11 @@ New Models from Aachen for IBPSA Library (Laura, Fabian, Stephan)
 
 Creation of reduced order building models (Alessandro Maccharini)
 
-Setting final massDynamic = energyDynamics? (Michael)
+Weekly schedule
 
 Modelica Challenge Problems (Michael)
 
 Refrigerant media (Christian Vering)
-
-CONTAM-style models (Klaas)
 
 Update on geothermal models (Massimo)
 
@@ -78,11 +76,11 @@ Reduced order models
 xxx
 
 
-Setting final massDynamic = energyDynamics?
--------------------------------------------
+Weekly schedule
+---------------
 
 See also
-https://github.com/ibpsa/modelica-ibpsa/issues/1542
+https://github.com/ibpsa/modelica-ibpsa/issues/1601
 
 
 Modelica Challenge Problems
@@ -96,12 +94,6 @@ Refrigerant media
 https://github.com/ibpsa/modelica-ibpsa/issues/1093
 and
 https://github.com/ibpsa/modelica-ibpsa/pull/1180
-
-
-CONTAM-style models (Klaas)
----------------------------
-
-https://github.com/ibpsa/modelica-ibpsa/pull/1500
 
 
 Update on geothermal models (Massimo)
@@ -132,12 +124,6 @@ xxx
 
 Previous action items
 =====================
-
-Klaas to make pull request for new air flow models. Ongoing.
-
-Filip to check with Lieve regarding IDEAS for next project phase.
-
-Michael to review air flow models (https://github.com/ibpsa/modelica-ibpsa/pull/1500)
 
 Laura and Fabian to talk to Christian about finishing https://github.com/ibpsa/modelica-ibpsa/pull/1180
 
