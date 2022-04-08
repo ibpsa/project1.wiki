@@ -27,6 +27,8 @@ New Models from Aachen for IBPSA Library (Laura, Fabian, Stephan)
 
 Creation of reduced order building models (Alessandro Maccharini)
 
+State variables (Michael)
+
 Weekly schedule
 
 Modelica Challenge Problems (Michael)
@@ -74,6 +76,12 @@ Reduced order models
 --------------------
 
 xxx
+
+State variables
+---------------
+
+Update to MSL 4, and run experiments.
+See https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
 
 Weekly schedule
