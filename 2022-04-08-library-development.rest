@@ -45,16 +45,11 @@ Progress on pull requests, https://github.com/ibpsa/modelica-ibpsa/pulls
 Participants
 ============
 
-*to be updated*
-
-| Massimo Cimmino
 | Hongxiang Casper Fu
-| Sang Ham
+| Kathryn Hinkelman
 | Filip Jorissen
 | Alessandro Maccarini
-| Baptiste Ravache
-| Laura Maier
-| Fabian Wüllhorst
+| Christian Vering
 
 Minutes
 =======
@@ -62,7 +57,7 @@ Minutes
 Continuation in July 2022
 -------------------------
 
-xxx
+No update from IBPSA.
 
 
 New Models from Aachen for IBPSA Library
@@ -72,10 +67,14 @@ New Models from Aachen for IBPSA Library
 | Heat pump model for dynamic investigations (Fabian Wüllhorst)
 | Perhaps: Underfloor heating model (Stephan Göbel)
 
+No update to discuss.
+
 Reduced order models
 --------------------
 
-xxx
+Close to having a PR.
+Need to apply naming convention.
+
 
 State variables
 ---------------
@@ -83,6 +82,7 @@ State variables
 Update to MSL 4, and run experiments.
 See https://github.com/ibpsa/modelica-ibpsa/issues/1412
 
+See also https://tlk-energy.de/blog-en/energy-balance-thermodynamics
 
 Weekly schedule
 ---------------
@@ -94,7 +94,7 @@ https://github.com/ibpsa/modelica-ibpsa/issues/1601
 Modelica Challenge Problems
 ---------------------------
 
-xxx
+Contribute challenge problems if there are good cases from the respective libraries.
 
 Refrigerant media
 -----------------
@@ -107,7 +107,7 @@ https://github.com/ibpsa/modelica-ibpsa/pull/1180
 Update on geothermal models (Massimo)
 -------------------------------------
 
-xxx
+No update.
 
 
 Visual enhancements of PartialTwoPort
@@ -127,14 +127,13 @@ Ongoing.
 New action items
 ================
 
-xxx
+Contribute challenge problems if there are good cases from the respective libraries.
+
 
 
 Previous action items
 =====================
 
-Laura and Fabian to talk to Christian about finishing https://github.com/ibpsa/modelica-ibpsa/pull/1180
-
-Michael to post Modelica challenge problems.
+Michael to post Modelica challenge problems. -- posted
 
 
