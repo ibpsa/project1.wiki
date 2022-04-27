@@ -70,6 +70,7 @@ Workshops
 Coordination Meetings
 =====================
 
+* `WP 1.2 Coordination Meeting - April 26, 2022 <WP1.2-Coordination-Meeting---April-26,-2022>`_
 * `WP 1.2 Coordination Meeting - March 8, 2022 <WP1.2-Coordination-Meeting---March-8,-2022>`_
 * `WP 1.2 Coordination Meeting - January 18, 2022 <WP1.2-Coordination-Meeting---January-18,-2022>`_
 * `WP 1.1 Modelica library development, April 8, 2022, 8-9am Pacific <2022-04-08-library-development>`_
